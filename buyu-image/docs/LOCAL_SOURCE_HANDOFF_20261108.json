@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-08T08:09:52.588216+00:00",
+  "repository": "https://github.com/lhl-java/buyu-image",
+  "priorVerifiedCommit": "1f604a11c22c4a39e5394f216f0b08f6d3a505f9",
+  "priorTree": "33b889c42172eaf3daa83a173b2a493a47face72",
+  "purpose": "Retain source/provenance and current publication evidence before authorized local directory removal",
+  "originalPublishedResourceBytesRetained": true,
+  "priorBlobCount": 7477,
+  "supplementaryFiles": [
+    {
+      "file": "buyu-image/docs/GAME_ART_STATUS.json",
+      "bytes": 223370,
+      "sha256": "2e64447fb39086a123040eb812f065d1ec1d265460555fb50028952d7346ebfc"
+    },
+    {
+      "file": "buyu-image/docs/PUBLIC_CONTENT_AUDIT_CURRENT.json",
+      "bytes": 327,
+      "sha256": "4f4894e1379a7580e1f1e0314cddb1a27308e19898f9e9a53595f62ec5365fc5"
+    },
+    {
+      "file": "buyu-image/docs/PUBLIC_UPLOAD_RECEIPT_CURRENT.json",
+      "bytes": 2499,
+      "sha256": "b80175be2a16fa9a3caeee1aa58bad5de7580b37dc1db3f08c5d597f02a62ee2"
+    },
+    {
+      "file": "buyu-image/docs/publication-verification-20261106.json",
+      "bytes": 1521,
+      "sha256": "3792e2bc8b3dd612330141dacdf03556d348171ed0324824de9b9948da95fae4"
+    }
+  ],
+  "reviewedLocalExclusions": [
+    "motion-jobs are unsubmitted video plans superseded by docs/ANIMATION_FRAME_CONTRACT.md and the adopted native frames",
+    "docs/PUBLIC_RELEASE_MANIFEST.json is an obsolete release manifest, current complete immutable manifest exists at repository root",
+    "tmp caches, duplicate frozen release copies, downloaded ZIPs and reproducible Unity Library/Temp/Logs"
+  ],
+  "artAcceptanceUnchanged": true,
+  "entry": "unity/BuyuClient",
+  "priorManifestsKeepTheirOriginalFixedBatchMeaning": true
+}
