@@ -27,4 +27,4 @@ Unity实际核对955张导入贴图（924资源＋31设计图）、924个Sprite�
 
 31张整屏继续作为美术/布局参考，正式透明素材、字体与运行状态独立接入；旧整屏中的示例文案不作为业务数据。完整联网客户端、声音、商业化系统、商店宣传与Standalone构建不在本批美术合同内。
 
-发布目的地为[lhl-java/luhailong-python](https://github.com/lhl-java/luhailong-python)的buyu-image目录。最新冻结文件清单位于仓库根PUBLIC_RELEASE_MANIFEST.json；本机独立下载回执为PUBLIC_UPLOAD_RECEIPT_CURRENT.json，Push后单独保存。历史225项基线回执不证明本次上传。
+发布目的地为[lhl-java/buyu-image](https://github.com/lhl-java/buyu-image)的buyu-image目录。原始冻结文件清单位于仓库根PUBLIC_RELEASE_MANIFEST.json；独立下载回执PUBLIC_UPLOAD_RECEIPT_CURRENT.json保留原始固定批次含义。后续接续记录见[本次审核交接](CONTINUATION_REVIEW_20261111.json)，不回填或改写历史验收。历史225项基线回执不证明后续上传。

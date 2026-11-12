@@ -2,6 +2,8 @@
 
 最终状态和输入SHA256在[UNITY_FINAL_ACCEPTANCE.json](../UNITY_FINAL_ACCEPTANCE.json)。[AGENT_VISUAL_REVIEW.json](AGENT_VISUAL_REVIEW.json)记录root agent实际查看范围、修正和限制，没有声称人类手动验收。
 
+2026-11-11接续已完成新机导入/编译及89片段批量PlayMode技术复验。修正后的总览与10张新机渲染样本组成[本次待用户审核批次](revalidation-20261111/index.html)，检查详情及固定文件哈希见[接续交接](../CONTINUATION_REVIEW_20261111.json)。新批次视觉结论待用户确认，保留原首发美术的有效历史验收；不使用Computer Use代审。
+
 - unity-import.json：实际Unity导入/编译后的1087项技术检查，955贴图、924Sprite、89clip、31设计图、8类22状态与2字体。
 - runtime-all-89.json：实际PlayMode覆盖全部89clip所有帧，检查loop回绕/单次完成与回调。
 - runtime-fx-boss-supplement.json：完整16帧FX联系图和固定整只Boss视窗。

@@ -1,0 +1,1462 @@
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-11-12T04:48:36.129469+00:00",
+  "clientBatchDate": "2026-11-11",
+  "clientTimezone": "America/New_York",
+  "repository": "https://github.com/lhl-java/buyu-image",
+  "baseCommit": "b61ffd305e8233911313a7adc04a3504c60f4aee",
+  "status": "pending_user_visual_review",
+  "userVisualApproval": false,
+  "scope": "Existing first-release 2D art contract; overview caption repair and new-machine technical/runtime revalidation. No new art scope or production game client is claimed.",
+  "reviewEntry": "docs/acceptance/revalidation-20261111/index.html",
+  "userInstruction": {
+    "verbatim": [
+      "不要用computer use",
+      "告诉我审核就行"
+    ],
+    "computerUseAllowed": false,
+    "alternativeGuiAutomationAllowed": false,
+    "visualApprovalOwner": "user",
+    "reviewPrompt": "请审核这一批",
+    "handoffRule": "Prepare complete previews, preserve valid historical acceptance, mark new output pending; file/data checks may continue.",
+    "timeline": "The command-line Unity export was already running when this instruction arrived; it was allowed to finish as a file export. No subsequent GUI automation was performed."
+  },
+  "changes": [
+    "Rebuilt the 5-scene/36-fish overview with the shipped Noto font and removed the obsolete unfinished-motion caption.",
+    "Overview completion text is only shown when all frozen production inputs still match.",
+    "Recorded user prohibition on Computer Use and corrected publication handoff links/frozen-batch meaning."
+  ],
+  "productionInputs": {
+    "manifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+    "manifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+    "expected": 1237,
+    "verified": 1237,
+    "mismatches": [],
+    "sourcePngOrRuntimeCodeChanged": false,
+    "priorArtAcceptancePreserved": true,
+    "historicalAcceptedAt": "2026-10-30T04:07:09.085600+00:00"
+  },
+  "newMachineTechnicalRevalidation": {
+    "unityVersion": "6000.6.0f1",
+    "unityRevision": "f7f8ed4d1e24",
+    "graphicsRenderer": "NVIDIA GeForce GTX 1050 Ti",
+    "graphicsApi": "Direct3D 12",
+    "importReport": "docs/acceptance/revalidation-20261111/unity-import.json",
+    "importReportSha256": "ca12dbd3ddf804785d56fcb782e5a135e7c9727e3d28f6e312ec7cdc52d604a5",
+    "technicalImportPassed": true,
+    "counts": {
+      "assetsExpected": 924,
+      "assetsObserved": 924,
+      "assetsPassed": 924,
+      "staticAndFxAssetsExpected": 276,
+      "staticAndFxAssetsObserved": 276,
+      "nativeFrameAssetsExpected": 648,
+      "nativeFrameAssetsObserved": 648,
+      "nativeClipsExpected": 81,
+      "nativeClipsObserved": 81,
+      "nativeFramesExpected": 648,
+      "nativeFramesObserved": 648,
+      "nativeLoopClipsExpected": 40,
+      "nativeLoopClipsObserved": 40,
+      "nativeSingleShotClipsExpected": 41,
+      "nativeSingleShotClipsObserved": 41,
+      "fxClipsExpected": 8,
+      "fxClipsObserved": 8,
+      "fxFramesExpected": 128,
+      "fxFramesObserved": 128,
+      "clipsPassed": 89,
+      "screensExpected": 31,
+      "screensObserved": 31,
+      "screensPassed": 31,
+      "uiFamiliesExpected": 8,
+      "uiFamiliesObserved": 8,
+      "uiFamiliesPassed": 8,
+      "uiStatesExpected": 22,
+      "uiStatesObserved": 22,
+      "uiStatesPassed": 22,
+      "fontsExpected": 2,
+      "fontsPassed": 2,
+      "sampleGlyphsPerFont": 57,
+      "textureLoadsVerified": 955,
+      "spritesVerified": 924,
+      "checks": 1087,
+      "errors": 0
+    },
+    "runtimeReport": "docs/acceptance/revalidation-20261111/runtime.json",
+    "runtimeReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+    "actualPlayMode": true,
+    "actualGraphicsRendered": true,
+    "runtimeProcessExitCode": 0,
+    "clipsPassed": 89,
+    "uiPointerChecks": 16,
+    "cannonMuzzleSamples": 18,
+    "captureEvents": 1,
+    "errors": [],
+    "grantsNewVisualApproval": false,
+    "editorStartupObservations": [
+      "Editor Search indexation raised ArgumentOutOfRangeException before the art runtime routine; retained as a startup observation, not silently described as a completely clean Editor log.",
+      "UnityConnect production-config request timed out; local art import and PlayMode completed successfully."
+    ],
+    "commands": [
+      "Unity.exe -batchmode -projectPath buyu-image/unity/BuyuClient -executeMethod Buyu.Editor.BuyuArtValidation.ValidateAll -logFile <project Logs>/NewMachineImport_20261111.log",
+      "Unity.exe -batchmode -projectPath buyu-image/unity/BuyuClient -executeMethod Buyu.Editor.BuyuRuntimeAcceptanceEntry.Run -logFile <project Logs>/NewMachineRuntime_20261111.log"
+    ]
+  },
+  "durableRenderSamples": [
+    {
+      "file": "docs/acceptance/revalidation-20261111/motion/09-caidie-swim.jpg",
+      "sha256": "5986deef8b572029cc3d8aac950abbb1ffea6bc16e964ee9f37bbaa88e73ad86",
+      "width": 2048,
+      "height": 768,
+      "format": "JPEG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/09-caidie-swim.jpg",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "09 彩蝶鱼游动",
+      "checklist": "检查鳍尾相位、脸部身份及末帧接首帧；实速请用动作审阅台。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/motion/13-yunwengui-swim.jpg",
+      "sha256": "d1d0888bc38badf8896650dd8477b55020c62fbe2aa37e10d20a0e66e59ea985",
+      "width": 2048,
+      "height": 768,
+      "format": "JPEG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/13-yunwengui-swim.jpg",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "13 云纹龟游动",
+      "checklist": "检查前后鳍交替、壳体根点和循环接点。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/motion/35-longwang-attack.jpg",
+      "sha256": "91ae4868444fcfbadc0b6912d908a5da5acaa7dbb16e56fc7acbad2fe782f958",
+      "width": 2048,
+      "height": 768,
+      "format": "JPEG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/35-longwang-attack.jpg",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "35 龙王攻击",
+      "checklist": "检查整只身体、长尾和须完整，攻击起止与其他动作的尺度一致。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/motion/dao-child-celebrate.jpg",
+      "sha256": "c5893cd442ae36fa653af35c794e2186ce598d50ae39ba5872e29fbb9312f787",
+      "width": 2048,
+      "height": 768,
+      "format": "JPEG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/dao-child-celebrate.jpg",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "道童庆祝",
+      "checklist": "检查脸、手、法器连续性和固定脚底根点。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/motion/fx-guard.jpg",
+      "sha256": "e4a5a2d16c5f2e3472cc507740d271e80a572f8adffb7404386483ffd99e9e6b",
+      "width": 2048,
+      "height": 1536,
+      "format": "JPEG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-guard.jpg",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "护持 FX",
+      "checklist": "检查16帧展开、峰值和消散；持续护罩使用清单指定峰值层。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/ui/primary.png",
+      "sha256": "73154e494616a52f57ac7962ca6a6482ed55e91270602ad99ce64113bbe045b8",
+      "width": 1920,
+      "height": 1080,
+      "format": "PNG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/primary.png",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "主按钮状态",
+      "checklist": "检查固定文字区、按下和选中效果及禁用态文字可读性。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/ui/slider-thumb.png",
+      "sha256": "788a33d9ea52ac90f4424907e23377175603a15a9126e7d8b7b386186c7f0294",
+      "width": 1920,
+      "height": 1080,
+      "format": "PNG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/slider-thumb.png",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "太极滑块两态",
+      "checklist": "检查两态叠合、尺寸和透明边缘。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/cannons/hulu-angle-60.png",
+      "sha256": "78c84751e32de8a11a9e110e3ebd402fc42f882ae85ed419fd5fc0ea9a2fbe5b",
+      "width": 1920,
+      "height": 1080,
+      "format": "PNG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hulu-angle-60.png",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "葫芦炮旋转 60°",
+      "checklist": "红点为登记炮口，检查点位与炮管开口；十字为检查叠层。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/fishing-before.png",
+      "sha256": "97564e015d2f919631812b98e95973bb0eda7cf5e9953acf47869ed99fd1fee8",
+      "width": 1920,
+      "height": 1080,
+      "format": "PNG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/fishing-before.png",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "捕鱼演示：发射前",
+      "checklist": "检查场景铺满、鱼与炮台大小以及炮台完整入镜。"
+    },
+    {
+      "file": "docs/acceptance/revalidation-20261111/fishing-after.png",
+      "sha256": "5ee800f3407857837dad55f7723d40dc28ba8cab898dc8e25a8ed005b624840f",
+      "width": 1920,
+      "height": 1080,
+      "format": "PNG",
+      "reviewStatus": "pending_user_review",
+      "newGeneration": false,
+      "operation": "Unmodified copy of deterministic Unity PlayMode render/contact sheet; no image model call.",
+      "tool": "Unity Editor 6000.6.0f1 (f7f8ed4d1e24)",
+      "sourceReport": "docs/acceptance/revalidation-20261111/runtime.json",
+      "sourceReportSha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+      "rawRenderFile": "unity/BuyuClient/Logs/RuntimeAcceptance/fishing-after.png",
+      "productionInputManifest": "docs/UNITY_FINAL_ACCEPTANCE.json",
+      "productionInputManifestSha256": "f972088da321c40551ec5eaae82db1374c21293979ca2ebfbd63acdb17155975",
+      "title": "捕鱼演示：捕获后",
+      "checklist": "检查捕获前后画面与帧表现；静态截图不能替代实速审阅。"
+    }
+  ],
+  "rawExportDisposition": {
+    "directory": "unity/BuyuClient/Logs/RuntimeAcceptance",
+    "fileCount": 165,
+    "bytes": 94339688,
+    "allRawRendersCommitted": false,
+    "note": "Full raw exports remain in ignored local Logs; only reports and 10 clearly identified samples are retained in Git. Runtime report raw capture paths resolve under this local directory.",
+    "artifacts": [
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hanjing-angle--60.png",
+        "bytes": 177036,
+        "sha256": "8ba7ae272242af0e500c14ff56cb78ad0e1d9a2dcff919bf6cb9113126404669",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hanjing-angle-0.png",
+        "bytes": 176990,
+        "sha256": "8297b2829bd4b5e7a8c413182bb3277598d62c5cce9651b33bfa8d880f0f1999",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hanjing-angle-60.png",
+        "bytes": 176887,
+        "sha256": "668deabe3168fa692865f5cacb5536ae86c4e1ec806839d3080519fb398eb095",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hanjing.png",
+        "bytes": 176990,
+        "sha256": "8297b2829bd4b5e7a8c413182bb3277598d62c5cce9651b33bfa8d880f0f1999",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hulu-angle--60.png",
+        "bytes": 185519,
+        "sha256": "092ad45a835d35dfa518bee373e6f18d8b3f13f68d951ddc656b94c8a34d2ec1",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hulu-angle-0.png",
+        "bytes": 184810,
+        "sha256": "4224b06a12aa9657541700e3e086619edb7772a3090443d59266c062e51073b7",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hulu-angle-60.png",
+        "bytes": 185376,
+        "sha256": "78c84751e32de8a11a9e110e3ebd402fc42f882ae85ed419fd5fc0ea9a2fbe5b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/hulu.png",
+        "bytes": 184810,
+        "sha256": "4224b06a12aa9657541700e3e086619edb7772a3090443d59266c062e51073b7",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/leizhen-angle--60.png",
+        "bytes": 176833,
+        "sha256": "26ccadef11201d029637b80aacbef333057e7c4f9b6fbb60ad06817c8704c0bf",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/leizhen-angle-0.png",
+        "bytes": 179005,
+        "sha256": "287fed7c06c9a27d4adca87cb1da49c4d1d2aa9415583b883620a48022d69788",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/leizhen-angle-60.png",
+        "bytes": 179450,
+        "sha256": "edb83fa2876eeaabdea825f63930bc2f3ff1fbfb418eaa5a76f1cb3fb53a6cbe",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/leizhen.png",
+        "bytes": 179005,
+        "sha256": "287fed7c06c9a27d4adca87cb1da49c4d1d2aa9415583b883620a48022d69788",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/lianhua-angle--60.png",
+        "bytes": 188820,
+        "sha256": "5f131db1e97382581c1b7d9959d7a03bfd5888e6c805b0aa13373694717d84f8",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/lianhua-angle-0.png",
+        "bytes": 188780,
+        "sha256": "fc26ac84d9ecdd5b22e74c337810e9c5042449e3709e777f51468c8668b7273e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/lianhua-angle-60.png",
+        "bytes": 188783,
+        "sha256": "1a48e7f2a43cc3426b7a8a4e8738dbcce3abb9cec0b0af4ddaa3eef9384cceb2",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/lianhua.png",
+        "bytes": 188780,
+        "sha256": "fc26ac84d9ecdd5b22e74c337810e9c5042449e3709e777f51468c8668b7273e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/longyu-angle--60.png",
+        "bytes": 182266,
+        "sha256": "2759d6373ab3fb553055f2c5b69239f35eaec16268aba50856974ee0625d939b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/longyu-angle-0.png",
+        "bytes": 181202,
+        "sha256": "0dcaa838715c820fc0b792dd854809b1c184f6d1c3795c7e0998ff46d3e6d5f8",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/longyu-angle-60.png",
+        "bytes": 178859,
+        "sha256": "64826124502845ffda7620532f5213e0339b5193eaa348df70a476be7c61ae4b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/longyu.png",
+        "bytes": 181202,
+        "sha256": "0dcaa838715c820fc0b792dd854809b1c184f6d1c3795c7e0998ff46d3e6d5f8",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/yunwen-angle--60.png",
+        "bytes": 192242,
+        "sha256": "5cc5098434fb0ee67216464c8f6fbb92f3695bbb3c3d954af7ff3e1e1ab1d031",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/yunwen-angle-0.png",
+        "bytes": 192234,
+        "sha256": "056d681529c561df50c55f8afe3957b582cf9d7911ff38f494786c4d2b52572f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/yunwen-angle-60.png",
+        "bytes": 191743,
+        "sha256": "b50e64e5c36dc999bb756b82bed13152d1eacf9ef1a0ef3ccff7230db6f6ddab",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/cannons/yunwen.png",
+        "bytes": 192234,
+        "sha256": "056d681529c561df50c55f8afe3957b582cf9d7911ff38f494786c4d2b52572f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/fishing-after.png",
+        "bytes": 2779744,
+        "sha256": "5ee800f3407857837dad55f7723d40dc28ba8cab898dc8e25a8ed005b624840f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/fishing-before.png",
+        "bytes": 2784423,
+        "sha256": "97564e015d2f919631812b98e95973bb0eda7cf5e9953acf47869ed99fd1fee8",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/01-qingqi-capture.jpg",
+        "bytes": 71558,
+        "sha256": "152c5145020c58cd81f034eafa2b67b6fe3d4030fdb28ceae92f1c39ae9e6e48",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/01-qingqi-swim.jpg",
+        "bytes": 68503,
+        "sha256": "30ba573c9a5441345814145d419b20358a2745bea71e7e4b24941417774f4a93",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/02-jinwei-capture.jpg",
+        "bytes": 66674,
+        "sha256": "596912bb348df1088413fbb585089876329afc3acf519e92b01837e56d54e3fe",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/02-jinwei-swim.jpg",
+        "bytes": 66600,
+        "sha256": "f9b088290f4612bd35c6530a314adbb77f495fa6dd103514309b367ff89ab7fe",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/03-chiyu-capture.jpg",
+        "bytes": 69808,
+        "sha256": "149d1f1b1ca7d96f62b973e78a3c0d637ffa0048193903e0de11b40ad71ecea3",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/03-chiyu-swim.jpg",
+        "bytes": 71757,
+        "sha256": "3277955787683933d194b6c3e2733a5fddf1b6251322986e29f288c6fbbf93c3",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/04-shenxian-capture.jpg",
+        "bytes": 62024,
+        "sha256": "95cb328b2a18bff62cb41459739c073d2b9114957501512c12d0b813a1d2ad24",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/04-shenxian-swim.jpg",
+        "bytes": 61857,
+        "sha256": "7f11092a9517a60c2dea91b800070ff7d80c2ea97cad9cbbf480c393a77e83be",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/05-hetun-capture.jpg",
+        "bytes": 66399,
+        "sha256": "e0ee6e2281adac6ad58112810f69306a52809dc922cdb5a951dab3e8c74dd921",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/05-hetun-swim.jpg",
+        "bytes": 65511,
+        "sha256": "a9dcae8a5fb6f5182ddd72015acc4885eaa43dfbb8d43ae5376629ddb7b6c77b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/06-haima-capture.jpg",
+        "bytes": 48635,
+        "sha256": "e4ede8ef2b6d7738be99652499265b6d98f1e3f1cad033efaa16c0058a07daff",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/06-haima-swim.jpg",
+        "bytes": 48135,
+        "sha256": "91346a9789277736283764b0e2c074af2801ee1a4cc2f02c935d35efea89768e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/07-zihai-capture.jpg",
+        "bytes": 64131,
+        "sha256": "e8b6fa80ee7fe7b870e3658d58fea1508faee4cbd642af58db473cddeb6bf694",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/07-zihai-swim.jpg",
+        "bytes": 63893,
+        "sha256": "6d5f347c00d9612f217e0e59fda6451b79767b14a388590f84060c046a1cddf9",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/08-lanbian-capture.jpg",
+        "bytes": 65862,
+        "sha256": "70a91751c8d3d05d57a77509ad51bb8d0d7c58a54e9c6455013de16c42686d85",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/08-lanbian-swim.jpg",
+        "bytes": 67166,
+        "sha256": "fc24439520929b3d1b557eb4eb4b30bb3bff7689b65e5e59d261d42d08bc301e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/09-caidie-capture.jpg",
+        "bytes": 64250,
+        "sha256": "52f10936829b9e3e6bbcb506cc9dcecae024e3ce24cc68c9fa6e2a636188df9d",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/09-caidie-swim.jpg",
+        "bytes": 66080,
+        "sha256": "5986deef8b572029cc3d8aac950abbb1ffea6bc16e964ee9f37bbaa88e73ad86",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/10-qingya-capture.jpg",
+        "bytes": 65319,
+        "sha256": "5565621872358e00d0937440b86245e3fb9d605a27c5e8d6a55f2631cd37bccf",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/10-qingya-swim.jpg",
+        "bytes": 65793,
+        "sha256": "403702265cff4c2fc95723e74f81b4a178f7125716804e80baba33263da2ec54",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/11-yinlin-capture.jpg",
+        "bytes": 62853,
+        "sha256": "2c1c074bcf651e9ac2668548251fdf23e9581d5923e8a8d61141bdb9c9882f16",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/11-yinlin-swim.jpg",
+        "bytes": 62414,
+        "sha256": "f3545fa003ec3cb3fc52f352684e3884e9dcaa6bf0d5c2abadb024c9179aa818",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/12-yuewei-capture.jpg",
+        "bytes": 61615,
+        "sha256": "75e0c6ce27371452aaeb86b24767c0fa6c7ac8f00f532f5f118b1d1adc1957ca",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/12-yuewei-swim.jpg",
+        "bytes": 59915,
+        "sha256": "39dda4c20a102eaea83ade89f19a3cf3ee20f45a62fa88744ceb45aa1407d7d9",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/13-yunwengui-capture.jpg",
+        "bytes": 114482,
+        "sha256": "5e7c7d40be68fee64b66fb62c2cc31a0baba3e15dfd632f35948c25a58c8ddc5",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/13-yunwengui-swim.jpg",
+        "bytes": 113118,
+        "sha256": "d1d0888bc38badf8896650dd8477b55020c62fbe2aa37e10d20a0e66e59ea985",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/14-huanyue-capture.jpg",
+        "bytes": 104370,
+        "sha256": "3bd5ff0f7c448bdd78d9975d3879f090076263c2b203c120d49bc3ce235a9671",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/14-huanyue-swim.jpg",
+        "bytes": 96681,
+        "sha256": "3c5159d68eb21dbcaa86ca3e359241ece84c9e057f4de737ff8d6e54f9e9455d",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/15-lanray-capture.jpg",
+        "bytes": 94815,
+        "sha256": "e65f87e55a620547532dcc119a3e036381004d96662a04ab0063d9db58589bee",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/15-lanray-swim.jpg",
+        "bytes": 87004,
+        "sha256": "082011d91b828339558b2c523167f706a503bc6e3284a2db2a72ea828ed5da03",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/16-shiziyu-capture.jpg",
+        "bytes": 125757,
+        "sha256": "ace08c81d8fb4fc12c3a9b462b9052da7ed2643e676405af1673845000d955ba",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/16-shiziyu-swim.jpg",
+        "bytes": 125227,
+        "sha256": "6ca8cf9e304b2fe3a101feb0783fa4a5214feec5b235a88eec2323c689def59a",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/17-shanhuyu-capture.jpg",
+        "bytes": 112018,
+        "sha256": "339dc1e2698bfb804ed09fa54257b3f2757ddf4200c7df00f54b945f00d634ca",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/17-shanhuyu-swim.jpg",
+        "bytes": 107945,
+        "sha256": "87172eedec136094ec5a4eb2fff611ea1cfd41352fb97ea6337ee7418630a072",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/18-qinglong-capture.jpg",
+        "bytes": 111354,
+        "sha256": "f291b1b551e27db96b5ffcce0defb102df8888cbda2a9f251ac40db31e86ed83",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/18-qinglong-swim.jpg",
+        "bytes": 108469,
+        "sha256": "ec51bdfdfb56b62e0982f4cedc970b2c548ada17a16881c67912f45e0b6dc873",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/19-lingjinli-capture.jpg",
+        "bytes": 130306,
+        "sha256": "819bfcf4d5851c0ccc13c98ccc1c7c47ca586ddaf8c9e47470c91b0c64102279",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/19-lingjinli-swim.jpg",
+        "bytes": 123021,
+        "sha256": "2830616c814f6862f6180344d3a2087e5a6825292b59468209b1e474043f22c1",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/20-yuban-capture.jpg",
+        "bytes": 125182,
+        "sha256": "905cde4afaa6cc28f02a8f196367e9dd56848d3858a2aaacca0657e893f4db88",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/20-yuban-swim.jpg",
+        "bytes": 124253,
+        "sha256": "01dc59928716c7257e9560ff87dfb5ebdc2ffd40c8890c5057f880438757c34e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/21-haiqiu-capture.jpg",
+        "bytes": 119640,
+        "sha256": "659c1dbce0d915f2de0aa9b8c746a28a2ba5369720bfcc2ea518640fbacfaa61",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/21-haiqiu-swim.jpg",
+        "bytes": 121099,
+        "sha256": "5448f9c8f7177e35b7e1e4bdf5cd45cbdc3c5aba858421873a0a2e8ffc733ffd",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/22-bailian-capture.jpg",
+        "bytes": 113162,
+        "sha256": "7de304b7f2617b30ff3722b23f2a7f1d835e6a9275f09fffa759512a0eff6867",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/22-bailian-swim.jpg",
+        "bytes": 109391,
+        "sha256": "89a7e42a4a112c0fbc65490901001a33c355068c000aa69b1f4510c9015ff9de",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/23-liuguang-capture.jpg",
+        "bytes": 114629,
+        "sha256": "ff53a3821eeb595421c288d6d78947be21fe7a98994aa3948cc3091637a52dd7",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/23-liuguang-swim.jpg",
+        "bytes": 110367,
+        "sha256": "ea75cd213e681a9395c9c887a8c3a7e6c8c79cda8895bd24bfbaf60f9133e4d0",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/24-jindun-capture.jpg",
+        "bytes": 129341,
+        "sha256": "d1c1ef6264d5529c8428687f4c30dea8884cb4bca6aef8af030f22d2629d0f85",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/24-jindun-swim.jpg",
+        "bytes": 126536,
+        "sha256": "7882f1e9f7bf7c0c12677c11e9fe812918a240a00df2dab058b2d7c14b0d413f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/25-yexing-capture.jpg",
+        "bytes": 151323,
+        "sha256": "25f1b9b09c4da6b137ae3dc77be2d9f3f2071c6903e105e7280b092f2619e7b5",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/25-yexing-swim.jpg",
+        "bytes": 156334,
+        "sha256": "c5279b0ab12f39c9b51ad975b26b0703c2568c6584013aa976d8b85dac93ac27",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/26-moyu-capture.jpg",
+        "bytes": 155751,
+        "sha256": "982126663aabe3416c68e93c69c9f00b368e1c5e2fb6e43d22d2590246a7350c",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/26-moyu-swim.jpg",
+        "bytes": 165806,
+        "sha256": "dc6d40ad8234f4694fa9c0520a4926aff1eae36dc308333091191d62d9eec434",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/27-yingguang-capture.jpg",
+        "bytes": 105220,
+        "sha256": "a6100dbc13bef839fb4c8536629923fecd6d3482dc7de79a18431ace97d2062a",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/27-yingguang-swim.jpg",
+        "bytes": 107401,
+        "sha256": "c727b5b7064c497d11f2b0872053a478fb5d728810f889aa9a25cec18edb1461",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/28-shenhai-capture.jpg",
+        "bytes": 162847,
+        "sha256": "0a6991a1faa3c4ac52e6193e95f411a4cc49e540e4fc29bb07f18e9d2b68f187",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/28-shenhai-swim.jpg",
+        "bytes": 164077,
+        "sha256": "3496c56ec6089fc8b60d4d6735d9f80528a72e84cbf1a40164b9a2c629f35aa2",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/29-hailong-capture.jpg",
+        "bytes": 166209,
+        "sha256": "b6ee73c25abc53c69c2d1f7e2a22d51e6c6d6ac793b4536c2d2490209e75438e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/29-hailong-swim.jpg",
+        "bytes": 167388,
+        "sha256": "bd6eb2ea7cce5c895a7a07799dca063f808efae91554dde374a41367501676e5",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/30-jinjia-capture.jpg",
+        "bytes": 177758,
+        "sha256": "75a94406df2e20c8f4d17a5238e967008970f33bd475ab301c028ac283dea5b8",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/30-jinjia-swim.jpg",
+        "bytes": 187002,
+        "sha256": "b9c15efe489af17c3cb966d043a5d2f5826d60c60cce2c9a6a507aa381708772",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/31-bingjing-capture.jpg",
+        "bytes": 135816,
+        "sha256": "343e1896c1f54f34a9ec015a410e64968cccada4162434c2d629e58e6e280d2d",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/31-bingjing-swim.jpg",
+        "bytes": 142526,
+        "sha256": "370eb03fdf26730aa00248b14926f23155f8691d30c25304db967676b9512eb7",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/32-honglian-capture.jpg",
+        "bytes": 127986,
+        "sha256": "caf1317dea6c3243a430866e46d6ba902bffe84d009ebf3d743931894bc1bd2a",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/32-honglian-swim.jpg",
+        "bytes": 137896,
+        "sha256": "3cb61aacb4df80ead84f40324f22f5f0717a3ebed01acf9d1841edf0ca8deffb",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/33-xuanwu-capture.jpg",
+        "bytes": 150521,
+        "sha256": "943d684199b7abc2d3adf3fc37a22f6318191204560075266a05ee116266fb73",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/33-xuanwu-swim.jpg",
+        "bytes": 153567,
+        "sha256": "3fa296e8be8a00c15937135cd8336c1b523365100df98b015cd141b04201072a",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/34-jinlongli-attack.jpg",
+        "bytes": 371439,
+        "sha256": "a39c9e4d73ee74d7d1d77956509c0dba40df03ef79d7bdd5ac7d3fafba78dad3",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/34-jinlongli-capture.jpg",
+        "bytes": 289527,
+        "sha256": "13d3229ff785f6ed0433704b30b5b1745afa482d3511d448fc291c5bdbb25552",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/34-jinlongli-enrage.jpg",
+        "bytes": 308714,
+        "sha256": "54e006017d9d6b36ca049e802189067a346db664fbcb780728ca849abdd264c2",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/34-jinlongli-swim.jpg",
+        "bytes": 301243,
+        "sha256": "3c80e5cd6764a727beb22f7eca0bd3b3b5e7bf267ae3058e0e35103f38166962",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/35-longwang-attack.jpg",
+        "bytes": 374005,
+        "sha256": "91ae4868444fcfbadc0b6912d908a5da5acaa7dbb16e56fc7acbad2fe782f958",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/35-longwang-capture.jpg",
+        "bytes": 239095,
+        "sha256": "425c30ead137e6df8685ceecaf341d8bb6ce0d9511c4509670179413f71e45f3",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/35-longwang-enrage.jpg",
+        "bytes": 377303,
+        "sha256": "6d99c569838165170c132bce831888cbb651985857cb9c02faf063ebef4f55b1",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/35-longwang-swim.jpg",
+        "bytes": 271216,
+        "sha256": "c78ab96fcbbc6bcd3a8b00a06cb87bd01543c5005d115b2f94e8f0e83b7a575b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/36-xuanjing-attack.jpg",
+        "bytes": 253554,
+        "sha256": "a0324f0f32519c7d4431c28e2c152c6c0c12804aa831df05cf217fc9ea1ca1fd",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/36-xuanjing-capture.jpg",
+        "bytes": 202092,
+        "sha256": "609c59da0fd141f6be22637fd3f5822abf43e7d820384b4fa2f8ab052e8d5df0",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/36-xuanjing-enrage.jpg",
+        "bytes": 237678,
+        "sha256": "66b72b297a1beab86a49de82b0f52dd544847de165dd63f48b34f5c3079d144f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/36-xuanjing-swim.jpg",
+        "bytes": 217889,
+        "sha256": "f9557e8746b13b732bd416b044a455b9356e8c97a07f51ec87a5e79f0a441b3b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/dao-child-celebrate.jpg",
+        "bytes": 281271,
+        "sha256": "c5893cd442ae36fa653af35c794e2186ce598d50ae39ba5872e29fbb9312f787",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/dao-child-idle.jpg",
+        "bytes": 273713,
+        "sha256": "a7ed1d21afd0aeb3f0fc3b1c0f32cb4f34817e0f3ccb1fea9e4ac542bfb0c5fb",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/dao-child-point.jpg",
+        "bytes": 264707,
+        "sha256": "eb30ca82f48454bc472056274c66174ca64eb1abbdbd07383a2b5bd73f62ed6c",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-capture.jpg",
+        "bytes": 133147,
+        "sha256": "cfd184d1b8bccd8c19cc0bebb8552f35513cb13ea48ef3f5587a9cb71c0bd36e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-gather.jpg",
+        "bytes": 104474,
+        "sha256": "33a26a4e41989e12314488a0563773faa3ac47d4206ca0ab342a70f6d91e058a",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-guard.jpg",
+        "bytes": 106494,
+        "sha256": "e4a5a2d16c5f2e3472cc507740d271e80a572f8adffb7404386483ffd99e9e6b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-hit.jpg",
+        "bytes": 148109,
+        "sha256": "3411f6d61e3348e174a86d31b3cae46b0de776882c9108f52a3e4a9c27499605",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-ice.jpg",
+        "bytes": 162268,
+        "sha256": "a334ab584b87ec0b6e3d6038ca951c1a2ee21b61c3a4d507e6f6dcb123e61e65",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-net.jpg",
+        "bytes": 162874,
+        "sha256": "ba030b41c184513718eaf3145f64169b2465bb463a10dcf9160d82be45927fac",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-surge.jpg",
+        "bytes": 130048,
+        "sha256": "a725c620f83d0939543f63056430b983832d51bc5b884dc544e29c2a4a9223ad",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/motion/fx-thunder.jpg",
+        "bytes": 154562,
+        "sha256": "de26b25e112c5c8e3ab05c4e96c1c2ffda9c6a2ad6dfc9681a54782b536dcc8e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/report.json",
+        "bytes": 37367,
+        "sha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/review-motion.png",
+        "bytes": 167496,
+        "sha256": "8d3f94c1a9ecb5149c6e46ca8cd34fb1a9f099d414272ad1b6327c91069503cf",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/01-start.png",
+        "bytes": 2324403,
+        "sha256": "478b5b31826295ab5c18c1b985af4d5e536c03a06ac88cf81f96b8e531322f39",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/02-loading.png",
+        "bytes": 2341544,
+        "sha256": "2e89f55d4ff92b3827aac0ab67879792c68b5de01d29248c87597a02d7e1a393",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/03-lobby.png",
+        "bytes": 2364843,
+        "sha256": "d46381c7a88fa830792c406a461207e349d53ce31e632fb83cddc4ef2d2dc50e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/04-rooms.png",
+        "bytes": 2139833,
+        "sha256": "401e1999edbf186076006e18fcef56341ab06cb3c7bb50ed10375d3284b0ea1e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/05-gameplay.png",
+        "bytes": 2268841,
+        "sha256": "7330c0a41035524b54f7175c9e31d44e796e32855f7fbc11f2e27c1cd8fff5ab",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/06-cannons.png",
+        "bytes": 2071518,
+        "sha256": "ec85f241da8919c79ea3efaa5abe2ccce134f159a5a90f6f7c0782ad65b1cfdc",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/07-upgrade.png",
+        "bytes": 2064204,
+        "sha256": "0317800f00c06083690c6dbb97279241c616047d390ebd07a8260a1d0fdaf8c6",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/08-skills.png",
+        "bytes": 2089818,
+        "sha256": "fb47f1596aa32811927e57f522e892d9192462bc5d8a51e2736dde14cdc0951a",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/09-encyclopedia.png",
+        "bytes": 2048671,
+        "sha256": "7c309e71a7ac3bc0295a1a0cd90031f921231f1d56cf3968bf56964711cde073",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/10-fish-detail.png",
+        "bytes": 2081033,
+        "sha256": "dadd8bea57a6db1e012b8751779b296722549d7349359d202750c2ae29f1eedd",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/11-bag.png",
+        "bytes": 2008451,
+        "sha256": "2eba1cbff7d9dc00bea18fe53639ede5bf492b10ab44d35755fcff4f4445f09f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/12-item-use.png",
+        "bytes": 1767626,
+        "sha256": "7d2966ea81f840e135930a6547fd8729b4a49437a004978a9aaae7f87f025651",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/13-tasks.png",
+        "bytes": 2072620,
+        "sha256": "de1985865157214ff2fc899d216072db68dff04580f0cc566297b9762212ce79",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/14-achievements.png",
+        "bytes": 2023310,
+        "sha256": "982ef741d087159ebc250199dc8fb34a21a6acc3ffa85d3155729a41f8f93962",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/15-signin.png",
+        "bytes": 2139811,
+        "sha256": "f4f7af6c7e932a0a2a51a0ff530bd31bf52b138553e09921381d41b86c00b198",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/16-events.png",
+        "bytes": 2186500,
+        "sha256": "487b73ed3aa96b1e2f9793f0091899ead8e03b8460c4f6acd09d078f06c8a108",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/17-event-detail.png",
+        "bytes": 2314388,
+        "sha256": "475b8450cb57f734882f8693ec426b695598bf51fce802e099ea753c8ce2275b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/18-shop.png",
+        "bytes": 2039976,
+        "sha256": "45db2c3487fab788bd39620f611b8a5abf109961b1ceba3fa9abe9f202921e10",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/19-purchase.png",
+        "bytes": 1913190,
+        "sha256": "9f92d037a6c2f61c742faccb5386a9ccf561e40d7c562c6b939759c82816659f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/20-mail.png",
+        "bytes": 1925032,
+        "sha256": "87a58f0f6fd9f64677b635565d2e2ea70bc07a9d2901f0acc2bfab14a1ab4403",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/21-friends.png",
+        "bytes": 2076596,
+        "sha256": "6a67064400811e74f66e7e820faef1ed3c2df1e2cad514fbd89ff2778553a61f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/22-ranking.png",
+        "bytes": 2113207,
+        "sha256": "798c7769e024485a8f8a725e45121c0a1bce4bf96188a4be22d9610cad4f1d64",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/23-profile.png",
+        "bytes": 2159285,
+        "sha256": "c2b2b201aab249cca859a64b3e623afe308514088b813022d32ff19a5e3005a1",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/24-settings.png",
+        "bytes": 1969584,
+        "sha256": "460f31ec411a7c3233425990e89a741ee94f4e029a90e7b7956404ca2f43ba1e",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/25-help.png",
+        "bytes": 2204652,
+        "sha256": "7edcde581a3d86f2044393735f28b5728d76e006825b27164272748691ee2757",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/26-settlement.png",
+        "bytes": 2092358,
+        "sha256": "a6c9d87fc4299660b7fb00698eb10954838c11a3c1fa9a8b7a68400aa2040e93",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/27-rewards.png",
+        "bytes": 2020153,
+        "sha256": "c691a979cf4b7074ede6aef086b0579befd8e9a47e8f4b1f13c58561e3c0d2e5",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/28-hud-overlays.png",
+        "bytes": 2466846,
+        "sha256": "df3dc3cf2a12f0ab86b6599c245ef6a2bffac23fb489b47a51a1e122c236cbee",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/29-dialogs.png",
+        "bytes": 2145029,
+        "sha256": "16b932ea2933486a4413b7be697019768eee43ffdf35afd720e31cca4b4f7b56",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/30-empty-states.png",
+        "bytes": 2179685,
+        "sha256": "5359f01686d76207dbc4b78b78bc9721a42d5ae645a020d16de3cdd2f9064196",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/screens/31-components.png",
+        "bytes": 1958620,
+        "sha256": "8d3a3ac684230172ba98421076894b852a792d7132023ab22a4e67e950f0594f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-panels-list-row-1200.png",
+        "bytes": 260042,
+        "sha256": "15e32504c7804bd1e8fc91cc8cd183d1576dfa9de2c869153b4fe31af489d8ed",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-panels-list-row-640.png",
+        "bytes": 221959,
+        "sha256": "083449a7182d871709ceda127016da16d80701da9e8d499cf2eb89db034d103b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-panels-list-row-960.png",
+        "bytes": 245297,
+        "sha256": "da4f2eb10c96ab712d47d5dda6ddf210534495f04a24608149bced67b908cbec",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-panels-tooltip-panel-1200.png",
+        "bytes": 349472,
+        "sha256": "09624ff8d47d2a4477eb7b8b14309ea03bfe6c8b69ea167bcaae3463b10b2cd1",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-panels-tooltip-panel-640.png",
+        "bytes": 285402,
+        "sha256": "de8e87d0933e2db8d9c658f1555fad0877cc4096fd090b95b0a3980caaa4bc15",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-panels-tooltip-panel-960.png",
+        "bytes": 324251,
+        "sha256": "bf70685786e35dcbb62e6cf25f582d3d9865f96a7a8cb64e449f7903b5fce207",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-runtime-panel-panel-runtime-1200.png",
+        "bytes": 903024,
+        "sha256": "7b997762db1e26a25e784e9baeca509fd21f9a8ec72b00bcd7692bb14690267f",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-runtime-panel-panel-runtime-640.png",
+        "bytes": 601546,
+        "sha256": "b4d230a2aeb91570d3d8a933961af1704fa151f9c3528dd38402366c329ddeaa",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/stretch/ui-runtime-panel-panel-runtime-960.png",
+        "bytes": 786317,
+        "sha256": "c8c6f584b1c6d9e7dda571c11fab345a57a60d5661500d88b4ae488bf896308b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/checkbox.png",
+        "bytes": 163119,
+        "sha256": "66788c8ec8a42c18fd593e2180c93cfb24cd7664c11c9d595b13aaf97d097271",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/close.png",
+        "bytes": 173323,
+        "sha256": "3489c5ab4aae3ba60ba1817b9f0a5904e7ae66834f8cf6266b20c26d8943868b",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/primary.png",
+        "bytes": 503906,
+        "sha256": "73154e494616a52f57ac7962ca6a6482ed55e91270602ad99ce64113bbe045b8",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/secondary.png",
+        "bytes": 430868,
+        "sha256": "840fac5dd962b9fea4be43eead3025c53d674af625eb7fe92fc3550a4eef1a28",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/slider-thumb.png",
+        "bytes": 163983,
+        "sha256": "788a33d9ea52ac90f4424907e23377175603a15a9126e7d8b7b386186c7f0294",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/slot.png",
+        "bytes": 319435,
+        "sha256": "3a6fc18458d7a8c0812fb9b47d6b8ed41eb55bf108cb38e2ceedfef461e9e0ab",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/tab.png",
+        "bytes": 304668,
+        "sha256": "56338070547d402f39dcaaa2fe305e0a6885d0870c3e324219b9dd7230018566",
+        "retainedInGit": false
+      },
+      {
+        "file": "unity/BuyuClient/Logs/RuntimeAcceptance/ui/toggle.png",
+        "bytes": 186794,
+        "sha256": "130d0699b505bf22c0369809b5a90b37990ebafe826b9c878aad5d87fb8c6778",
+        "retainedInGit": false
+      }
+    ]
+  },
+  "externalReference": {
+    "incomingDirectoryPresent": false,
+    "verifiedSourceClient": null,
+    "verifiedSourceClientVersion": null,
+    "missingInput": "Source game client/package with reliable identity/version evidence; no commercial title or version is inferred.",
+    "existingReliableReferences": [
+      "designs/mail-ui-v1/01-mail-event.png",
+      "designs/team-ui-v2/team-ui-v2.png"
+    ]
+  },
+  "publication": {
+    "originalFrozenManifestPreserved": "PUBLIC_RELEASE_MANIFEST.json",
+    "fixedFilesExcludingThisSelfReferentialRecord": [
+      {
+        "file": "README.md",
+        "bytes": 667,
+        "sha256": "41b3a5357e13b64a0e183575e11ecfb9ed13ecfdf4c0edc6deb3c2a9ce2e044b"
+      },
+      {
+        "file": "buyu-image/AGENTS.md",
+        "bytes": 4137,
+        "sha256": "c323f132a3bddd80251df5a814d35f28f1f1a946bfedaa9dde097f88a7bcea0f"
+      },
+      {
+        "file": "buyu-image/README.md",
+        "bytes": 3319,
+        "sha256": "a0d9219bca154d00a05530f2313eb50208caa58d30912f3925a502adfee94698"
+      },
+      {
+        "file": "buyu-image/docs/GAME_ART_DELIVERY.md",
+        "bytes": 2544,
+        "sha256": "abdfae51fd1995787f8369ef17277a68f7ef9fbf3563edfd4ddc07e342c739c3"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/README.md",
+        "bytes": 1812,
+        "sha256": "5ac4408912f608409f099ae2d6c2b20be93344e8d1e056c95d8b6ca015ab71d8"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/cannons/hulu-angle-60.png",
+        "bytes": 185376,
+        "sha256": "78c84751e32de8a11a9e110e3ebd402fc42f882ae85ed419fd5fc0ea9a2fbe5b"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/cannons/hulu-angle-60.png.generation.json",
+        "bytes": 878,
+        "sha256": "a06e91fb3419d36c9351c10bac72e768897fa070db9529e8fa172cd636e21c60"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/fishing-after.png",
+        "bytes": 2779744,
+        "sha256": "5ee800f3407857837dad55f7723d40dc28ba8cab898dc8e25a8ed005b624840f"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/fishing-after.png.generation.json",
+        "bytes": 862,
+        "sha256": "b0faf4e6f951eba3ed288ba2aeebed24bd41c52fe5231836722af903a89aafe2"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/fishing-before.png",
+        "bytes": 2784423,
+        "sha256": "97564e015d2f919631812b98e95973bb0eda7cf5e9953acf47869ed99fd1fee8"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/fishing-before.png.generation.json",
+        "bytes": 864,
+        "sha256": "23a4bfec0513c3c33a28619b5eb93194570c3bcb0632c3bd800bb71b76c68cc1"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/index.html",
+        "bytes": 4878,
+        "sha256": "063bbf646f990af00300547ea59933ea93641571875d72526bde5b4f88957f34"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/09-caidie-swim.jpg",
+        "bytes": 66080,
+        "sha256": "5986deef8b572029cc3d8aac950abbb1ffea6bc16e964ee9f37bbaa88e73ad86"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/09-caidie-swim.jpg.generation.json",
+        "bytes": 878,
+        "sha256": "b8960e1bafac6cb3a9d672cfd46468739a4114dd2f124dcdaecf2e4b9197e975"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/13-yunwengui-swim.jpg",
+        "bytes": 113118,
+        "sha256": "d1d0888bc38badf8896650dd8477b55020c62fbe2aa37e10d20a0e66e59ea985"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/13-yunwengui-swim.jpg.generation.json",
+        "bytes": 884,
+        "sha256": "95575d327ad51c8860142dfb73c137e274d7ecf500a37cf7f78430572ba1abee"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/35-longwang-attack.jpg",
+        "bytes": 374005,
+        "sha256": "91ae4868444fcfbadc0b6912d908a5da5acaa7dbb16e56fc7acbad2fe782f958"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/35-longwang-attack.jpg.generation.json",
+        "bytes": 886,
+        "sha256": "30f7fe94bce23e30b5181947fa46e331bb7e54c30fe105e368c0d6435e7a83fd"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/dao-child-celebrate.jpg",
+        "bytes": 281271,
+        "sha256": "c5893cd442ae36fa653af35c794e2186ce598d50ae39ba5872e29fbb9312f787"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/dao-child-celebrate.jpg.generation.json",
+        "bytes": 888,
+        "sha256": "d60b7c3a78aa80b4fd7dc6d55d57e3ad5cab13f22250ac3447a11329d1658aae"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/fx-guard.jpg",
+        "bytes": 106494,
+        "sha256": "e4a5a2d16c5f2e3472cc507740d271e80a572f8adffb7404386483ffd99e9e6b"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/motion/fx-guard.jpg.generation.json",
+        "bytes": 867,
+        "sha256": "2c39e5c1baefe0b746acd9afc6158d1d1afb7c229eeff0d2c1619daa8fb392da"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/runtime.json",
+        "bytes": 37367,
+        "sha256": "4717b2c886a64f88593099b652991ae07ca47d28bdd74a5fc278a85e969b150f"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/ui/primary.png",
+        "bytes": 503906,
+        "sha256": "73154e494616a52f57ac7962ca6a6482ed55e91270602ad99ce64113bbe045b8"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/ui/primary.png.generation.json",
+        "bytes": 856,
+        "sha256": "96560558e098eb18fe7df8b2a346a31c09cee71ef983052cb29bb4f683015ee9"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/ui/slider-thumb.png",
+        "bytes": 163983,
+        "sha256": "788a33d9ea52ac90f4424907e23377175603a15a9126e7d8b7b386186c7f0294"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/ui/slider-thumb.png.generation.json",
+        "bytes": 866,
+        "sha256": "dd77c1a0d311c5604cb36e2eaeaa46d2f14f3c0fa6f437d4ba9177b2a0589afb"
+      },
+      {
+        "file": "buyu-image/docs/acceptance/revalidation-20261111/unity-import.json",
+        "bytes": 169835,
+        "sha256": "ca12dbd3ddf804785d56fcb782e5a135e7c9727e3d28f6e312ec7cdc52d604a5"
+      },
+      {
+        "file": "buyu-image/gallery/game-art-overview.jpg",
+        "bytes": 474923,
+        "sha256": "10b3123f8e1f315d0c3bd56670c6d8c638b397df17b16ca7bb88b7ae2b9c0f35"
+      },
+      {
+        "file": "buyu-image/gallery/game-art-overview.jpg.generation.json",
+        "bytes": 10318,
+        "sha256": "62ab11b144ce791a8f0071090f6abb2f00b73b85911bea31dd58920107e03f4f"
+      },
+      {
+        "file": "buyu-image/tools/Build-GameArtOverview.py",
+        "bytes": 2742,
+        "sha256": "f7ba0b2db2d883530a2040657d4b496615f3a82d3306694fd84b58699927fec5"
+      }
+    ],
+    "recordIntegrity": "This record is bound by its Git blob in the resulting commit, avoiding a recursive self-hash.",
+    "pushReceipt": "Recorded separately in ignored tmp/public-release/ after push; no force or history rewrite."
+  },
+  "remaining": [
+    "User review of this batch",
+    "Source-client identity/version and any resulting contract comparison after reliable input arrives"
+  ]
+}

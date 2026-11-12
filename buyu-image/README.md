@@ -10,6 +10,7 @@
 - [独立素材与动作审阅台](assets-preview/index.html)，无需服务器；支持筛选、逐帧、明暗叠底和炮台旋转。
 - [31项UI完整图集](gallery/index.html)、[界面资源映射](docs/UI_RUNTIME_ART_MAP.md)。
 - [交付说明](docs/GAME_ART_DELIVERY.md)、[实际状态](docs/GAME_ART_STATUS.json)、[逐项画面与报告](docs/acceptance/README.md)。
+- [本次接续审核交接](docs/CONTINUATION_REVIEW_20261111.json)：新机技术复验与总览文字修正，视觉结果待用户审核。
 
 ## 交付内容
 
@@ -21,8 +22,10 @@
 
 ## 上传与接手
 
-公开仓库：[lhl-java/luhailong-python](https://github.com/lhl-java/luhailong-python)，项目位于buyu-image。当前冻结包通过 [PUBLIC_RELEASE_MANIFEST.json](../PUBLIC_RELEASE_MANIFEST.json) 核对每个文件；实际远端提交及下载验收以本地docs/PUBLIC_UPLOAD_RECEIPT_CURRENT.json为准，该回执在Push后产生，不递归收入本次提交。旧225项批次回执继续作为历史证据。
+公开仓库：[lhl-java/buyu-image](https://github.com/lhl-java/buyu-image)，项目位于buyu-image。原始冻结包通过 [PUBLIC_RELEASE_MANIFEST.json](../PUBLIC_RELEASE_MANIFEST.json) 核对每个文件；原始上传及下载回执保存在docs/PUBLIC_UPLOAD_RECEIPT_CURRENT.json，其固定提交不代表后续分支HEAD。后续修改及审核状态见上方接续交接，旧225项批次回执继续作为历史证据。
 
 新电脑保留整个buyu-image结构，先读 [长期指令](AGENTS.md)、[美术定调](docs/ART_DIRECTION.md)和[模型记录政策](docs/IMAGE_MODEL_POLICY.md)，确认邮件/组队两主参考实际存在。实际图像工具未披露的型号/质量保持未确认，不把配置目标写成已锁定结果。
 
 后续参考素材放 [references/incoming](references/incoming/) 下对应ui/characters/fish/cannons/requirements目录。制作工具会在验收输入完全未变时复用已通过状态；修改PNG、时序、根点、尺寸或接入代码后必须复验受影响项。
+
+用户要求不使用 Computer Use 或替代界面自动化。新预览批次先交用户审核；技术检查通过不代替用户对画风、实速动作和界面效果的确认。
