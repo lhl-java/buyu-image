@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/cannon-rage-energy-fill",
+  "name": "仙炮狂暴蓄力槽填充条",
+  "file": "assets/ui/multiplayer-v1/cannon-rage-energy-fill.png",
+  "sha256": "409e432d8f4fca35e75f46edd7ccb60e71922101671bb3409db5909f4a27a3c4",
+  "width": 1248,
+  "height": 240,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/cannon-rage-energy-fill.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/bar-fills.png",
+      "sha256": "436ce06b979da123268ac3e7e0b13ab0b21f392b4d188524e8ac06ded660afd8",
+      "nativeSize": [
+        2172,
+        724
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/bar-fills.png.generation.json"
+    },
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+      "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "registered_downscale_to_channel",
+    "sourceRect": [
+      61,
+      432,
+      2109,
+      519
+    ],
+    "nativePieceAlphaBBox": [
+      3,
+      5,
+      2046,
+      83
+    ],
+    "targetSize": [
+      848,
+      44
+    ],
+    "canvasOffset": [
+      201,
+      119
+    ],
+    "resampler": "LANCZOS RGBA",
+    "resized": true,
+    "upscaled": false
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    1248,
+    240
+  ],
+  "logicalRoot": [
+    624.0,
+    120.0
+  ],
+  "displaySize": [
+    299,
+    57
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      201,
+      119,
+      1049,
+      162
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 78,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "fillRect": [
+    201,
+    119,
+    1049,
+    163
+  ],
+  "clipDirection": "left_to_right",
+  "sharedDisplayScale": 0.23958333333333334
+}

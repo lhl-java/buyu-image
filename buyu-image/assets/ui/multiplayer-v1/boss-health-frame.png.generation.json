@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/boss-health-frame",
+  "name": "Boss 血条底框",
+  "file": "assets/ui/multiplayer-v1/boss-health-frame.png",
+  "sha256": "29edd108d1bc29bf0f26cdb07b5ac0f2577ba24f03d8c057da00ba8d5e7ed4f0",
+  "width": 1248,
+  "height": 240,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/boss-health-frame.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+      "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "registered_native_crop_with_recess_backing",
+    "sourceRect": [
+      29,
+      26,
+      1225,
+      212
+    ],
+    "canvasOffset": [
+      26,
+      27
+    ],
+    "resizedSource": false,
+    "upscaled": false,
+    "shapeBackingColor": "#321419"
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    1248,
+    240
+  ],
+  "logicalRoot": [
+    624.0,
+    120.0
+  ],
+  "displaySize": [
+    374,
+    72
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      33,
+      35,
+      1215,
+      208
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 32,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "fillRect": [
+    214,
+    134,
+    1035,
+    170
+  ],
+  "textAlign": "center",
+  "contentRect": [
+    234,
+    132,
+    1015,
+    172
+  ],
+  "sharedDisplayScale": 0.29967948717948717
+}

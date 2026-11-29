@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "icons/multiplayer-v1/teammate-disconnected",
+  "localId": "teammate-disconnected",
+  "category": "icons",
+  "multiplayerGroup": "status",
+  "name": "队友断线标记",
+  "file": "assets/icons/multiplayer-v1/teammate-disconnected.png",
+  "generationRecord": "assets/icons/multiplayer-v1/teammate-disconnected.png.generation.json",
+  "sha256": "4e46f4ea73fdd3a71b831741151116eae082f087cff89e2279c3fbfd29002a52",
+  "generatedAt": "2026-11-28T22:29:27.967900-05:00",
+  "width": 640,
+  "height": 640,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+      "sha256": "f719acb1b321f39b619e4a28d2f737548bb4bbe0f3486203cd518831ddfaaf5a",
+      "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_and_integer_register",
+    "grid": {
+      "rows": 1,
+      "cols": 3,
+      "index": 0
+    },
+    "sourceRect": [
+      103,
+      145,
+      598,
+      609
+    ],
+    "sourceRectFormat": "left_top_right_bottom_exclusive",
+    "nativeContentSize": [
+      495,
+      464
+    ],
+    "drawOffset": [
+      72,
+      86
+    ],
+    "alphaCleanup": "Alpha <=3 set to zero; every RGBA pixel with Alpha >3 preserved",
+    "resized": false,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "rootPixels": [
+    320,
+    320
+  ],
+  "displaySize": [
+    42,
+    42
+  ],
+  "registeredAlphaBBox": [
+    72,
+    86,
+    567,
+    550
+  ],
+  "registeredMinMargin": 72,
+  "technicalQa": {
+    "trueAlpha": true,
+    "allFourRuntimeEdgesTransparent": true,
+    "sourceCellEdgeMaxAllowedAlpha": 3,
+    "nonzeroAlphaBbox": [
+      72,
+      86,
+      567,
+      550
+    ],
+    "sourceRGBAUnchangedWhereAlphaGt3": true
+  },
+  "status": "candidate_pending_user_visual_review",
+  "tool": "Pillow + NumPy",
+  "route": "derived_raster_slice",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+  "visualReview": {
+    "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+    "result": "agent_static_review_complete_user_approval_pending",
+    "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。断开的双环以灰色圆徽和橙色故障记号区分。"
+  }
+}

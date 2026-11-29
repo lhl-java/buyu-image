@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/table-bounty-plaque",
+  "name": "全桌悬赏挂牌底框",
+  "file": "assets/ui/multiplayer-v1/table-bounty-plaque.png",
+  "sha256": "0e4c5a19a72d7f94f53b43e8873ad4db22093524034bf775ab6f269a71d3e560",
+  "width": 641,
+  "height": 337,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/table-bounty-plaque.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+      "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_padding",
+    "sourceRect": [
+      319,
+      485,
+      936,
+      798
+    ],
+    "padding": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "resized": false,
+    "upscaled": false,
+    "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    641,
+    337
+  ],
+  "logicalRoot": [
+    320.5,
+    168.5
+  ],
+  "displaySize": [
+    256,
+    135
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      17,
+      17,
+      623,
+      319
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 17,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "contentRect": [
+    82,
+    114,
+    560,
+    197
+  ],
+  "textAlign": "left",
+  "columns": [
+    "目标鱼",
+    "悬赏奖励"
+  ]
+}

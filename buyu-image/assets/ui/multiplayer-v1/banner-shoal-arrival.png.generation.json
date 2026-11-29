@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/banner-shoal-arrival",
+  "name": "鱼潮阵型来袭横幅",
+  "file": "assets/ui/multiplayer-v1/banner-shoal-arrival.png",
+  "sha256": "5b1c911b4547eb09a1e7ad0403afd9aac115007e68cc93d0b7dc6bbbb82aa389",
+  "width": 1969,
+  "height": 326,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/banner-shoal-arrival.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/arrival-banners.png",
+      "sha256": "89cfb4e5147afccef044eebd0d5c6ba9099c70c8fe886adb3a862263e72fb2d6",
+      "nativeSize": [
+        2172,
+        724
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/arrival-banners.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_padding",
+    "sourceRect": [
+      118,
+      21,
+      2055,
+      315
+    ],
+    "padding": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "resized": false,
+    "upscaled": false,
+    "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    1969,
+    326
+  ],
+  "logicalRoot": [
+    984.5,
+    163.0
+  ],
+  "displaySize": [
+    1064,
+    176
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      22,
+      22,
+      1947,
+      305
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 21,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "contentRect": [
+    502,
+    126,
+    1468,
+    244
+  ],
+  "textAlign": "center",
+  "dynamicLabels": [
+    "八卦灵阵",
+    "双龙戏珠",
+    "锦鲤长河",
+    "灵龟护阵"
+  ]
+}

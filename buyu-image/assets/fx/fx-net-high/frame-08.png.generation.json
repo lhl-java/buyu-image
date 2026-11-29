@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-08",
+  "name": "frame-08",
+  "file": "assets/fx/fx-net-high/frame-08.png",
+  "sha256": "4e5071009f9abbca613de4b6827dcbcd47bc77797c866f69c6a1b736bc572f44",
+  "width": 394,
+  "height": 394,
+  "format": "RGBA PNG",
+  "nativeSource": "designs/multiplayer-v1/fx-net-high/fx-net-high.png",
+  "derivedFrom": [
+    {
+      "file": "designs/multiplayer-v1/fx-net-high/fx-net-high.png",
+      "sha256": "a2c551422dc8c51532280637dd189fd0541baa7e279ad230d00a186e7f33fba8",
+      "generationRecord": "designs/multiplayer-v1/fx-net-high/fx-net-high.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_cell_crop_integer_registration",
+    "sourceRectLTRB": [
+      0,
+      627,
+      314,
+      940
+    ],
+    "sourceCellSize": [
+      314,
+      313
+    ],
+    "sourcePointInCellPixels": [
+      158,
+      149
+    ],
+    "offsetInExportCanvasPixels": [
+      39,
+      48
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 19,
+      "preserveAtOrAbove": 39,
+      "rgbaZeroAtAlphaZero": true,
+      "frameOpacity": 0.88,
+      "localMatte": null
+    },
+    "resized": false,
+    "resample": null,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    197,
+    197
+  ],
+  "displaySize": [
+    288,
+    288
+  ],
+  "status": "art_qa_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "qa": {
+    "boundsAlphaGt3": [
+      64,
+      64,
+      328,
+      329
+    ],
+    "marginsLTRB": [
+      64,
+      64,
+      66,
+      65
+    ],
+    "marginRatioLTRB": [
+      0.16244,
+      0.16244,
+      0.16751,
+      0.16497
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 222,
+    "transparentPixelCount": 115905,
+    "translucentPixelCount": 39331
+  },
+  "animation": {
+    "frameIndex": 8,
+    "durationMs": 62.5,
+    "root": [
+      0.5,
+      0.5
+    ],
+    "loop": false,
+    "frames": 16
+  }
+}

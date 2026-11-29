@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/seat-self-halo",
+  "name": "本机座位高亮光环",
+  "file": "assets/ui/multiplayer-v1/seat-self-halo.png",
+  "sha256": "3d9eec9f6317b7af21f8727b9aef1f0cdfcf8c06297330f53c8b6b76ca79f932",
+  "width": 708,
+  "height": 318,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/seat-self-halo.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/rings-and-seat.png",
+      "sha256": "ff42ac8b2fdad808341d19ec5331c5ba5e11714c75ae0dd327ba8a08831a2011",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/rings-and-seat.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_padding",
+    "sourceRect": [
+      49,
+      699,
+      721,
+      981
+    ],
+    "padding": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "resized": false,
+    "upscaled": false,
+    "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    708,
+    318
+  ],
+  "logicalRoot": [
+    354.0,
+    159.0
+  ],
+  "displaySize": [
+    349,
+    157
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      24,
+      23,
+      685,
+      295
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 23,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "centerTransparent": true
+}

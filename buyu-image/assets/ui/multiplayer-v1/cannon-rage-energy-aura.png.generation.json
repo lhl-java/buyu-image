@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/cannon-rage-energy-aura",
+  "name": "蓄满狂暴态边框光效",
+  "file": "assets/ui/multiplayer-v1/cannon-rage-energy-aura.png",
+  "sha256": "d9cea27068fd2e02e96bd198b8565c39abc132e1501968b311b8ea648bc4f835",
+  "width": 1248,
+  "height": 240,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/cannon-rage-energy-aura.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+      "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "actual_frame_outline_glow",
+    "sourceFrame": "assets/ui/multiplayer-v1/cannon-rage-energy-frame.png",
+    "color": "#9bffbd",
+    "registration": "same canvas, root and offset as cannon-rage-energy-frame",
+    "resized": false,
+    "upscaled": false
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    1248,
+    240
+  ],
+  "logicalRoot": [
+    624.0,
+    120.0
+  ],
+  "displaySize": [
+    299,
+    57
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      32,
+      20,
+      1216,
+      216
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 20,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "blend": "straight_alpha",
+  "sharedDisplayScale": 0.23958333333333334
+}

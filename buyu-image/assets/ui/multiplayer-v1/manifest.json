@@ -1,0 +1,2466 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1",
+  "status": "candidate_pending_user_visual_review",
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/banner-shoal-arrival",
+      "name": "鱼潮阵型来袭横幅",
+      "file": "assets/ui/multiplayer-v1/banner-shoal-arrival.png",
+      "sha256": "5b1c911b4547eb09a1e7ad0403afd9aac115007e68cc93d0b7dc6bbbb82aa389",
+      "width": 1969,
+      "height": 326,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/banner-shoal-arrival.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/arrival-banners.png",
+          "sha256": "89cfb4e5147afccef044eebd0d5c6ba9099c70c8fe886adb3a862263e72fb2d6",
+          "nativeSize": [
+            2172,
+            724
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/arrival-banners.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_padding",
+        "sourceRect": [
+          118,
+          21,
+          2055,
+          315
+        ],
+        "padding": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1969,
+        326
+      ],
+      "logicalRoot": [
+        984.5,
+        163.0
+      ],
+      "displaySize": [
+        1064,
+        176
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          22,
+          22,
+          1947,
+          305
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 21,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "contentRect": [
+        502,
+        126,
+        1468,
+        244
+      ],
+      "textAlign": "center",
+      "dynamicLabels": [
+        "八卦灵阵",
+        "双龙戏珠",
+        "锦鲤长河",
+        "灵龟护阵"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/banner-boss-arrival",
+      "name": "Boss 来袭警示横幅",
+      "file": "assets/ui/multiplayer-v1/banner-boss-arrival.png",
+      "sha256": "7e236afc4f250dde88881d70898c3376ed38f245dd2890499356b5b1ee30a882",
+      "width": 2031,
+      "height": 324,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/banner-boss-arrival.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/arrival-banners.png",
+          "sha256": "89cfb4e5147afccef044eebd0d5c6ba9099c70c8fe886adb3a862263e72fb2d6",
+          "nativeSize": [
+            2172,
+            724
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/arrival-banners.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_padding",
+        "sourceRect": [
+          87,
+          379,
+          2086,
+          671
+        ],
+        "padding": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        2031,
+        324
+      ],
+      "logicalRoot": [
+        1015.5,
+        162.0
+      ],
+      "displaySize": [
+        1097,
+        175
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          20,
+          23,
+          2010,
+          302
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 20,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "contentRect": [
+        489,
+        123,
+        1552,
+        245
+      ],
+      "textAlign": "center",
+      "dynamicLabels": [
+        "龙王海龙",
+        "金龙锦鲤",
+        "玄海巨鲸"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/table-bounty-plaque",
+      "name": "全桌悬赏挂牌底框",
+      "file": "assets/ui/multiplayer-v1/table-bounty-plaque.png",
+      "sha256": "0e4c5a19a72d7f94f53b43e8873ad4db22093524034bf775ab6f269a71d3e560",
+      "width": 641,
+      "height": 337,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/table-bounty-plaque.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+          "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_padding",
+        "sourceRect": [
+          319,
+          485,
+          936,
+          798
+        ],
+        "padding": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        641,
+        337
+      ],
+      "logicalRoot": [
+        320.5,
+        168.5
+      ],
+      "displaySize": [
+        256,
+        135
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          17,
+          17,
+          623,
+          319
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 17,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "contentRect": [
+        82,
+        114,
+        560,
+        197
+      ],
+      "textAlign": "left",
+      "columns": [
+        "目标鱼",
+        "悬赏奖励"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/chat-bubble",
+      "name": "同桌喊话聊天气泡底框",
+      "file": "assets/ui/multiplayer-v1/chat-bubble.png",
+      "sha256": "50325a2370e206a1a2350a1ca3233eab15ff26c0be161dd857b3e46c35468774",
+      "width": 1069,
+      "height": 238,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/chat-bubble.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+          "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_padding",
+        "sourceRect": [
+          102,
+          829,
+          1151,
+          1047
+        ],
+        "padding": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1069,
+        238
+      ],
+      "logicalRoot": [
+        534.5,
+        119.0
+      ],
+      "displaySize": [
+        321,
+        71
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          15,
+          15,
+          1055,
+          223
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 14,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "nineSlice": [
+        583,
+        65,
+        115,
+        62
+      ],
+      "contentRect": [
+        76,
+        62,
+        989,
+        147
+      ],
+      "textAlign": "left",
+      "nineSliceCoordinateSystem": "source_pixels_LTRB",
+      "nineSliceTip": "非对称切区，尾尖落在固定左下切块。建议边角缩放 0.3，最小宽 210 px，高 39 px。"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/seat-self-badge",
+      "name": "本机“我”身份角标底图",
+      "file": "assets/ui/multiplayer-v1/seat-self-badge.png",
+      "sha256": "d12eb2359bf5bcc10a32e225c9e59110a883dfc3f6e7ca3280ffd80a26edba97",
+      "width": 545,
+      "height": 145,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/seat-self-badge.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+          "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_padding",
+        "sourceRect": [
+          366,
+          1087,
+          887,
+          1208
+        ],
+        "padding": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        545,
+        145
+      ],
+      "logicalRoot": [
+        272.5,
+        72.5
+      ],
+      "displaySize": [
+        120,
+        32
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          17,
+          16,
+          528,
+          128
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 16,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "contentRect": [
+        114,
+        38,
+        432,
+        105
+      ],
+      "textAlign": "center",
+      "dynamicLabels": [
+        "我"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-dial-ring",
+      "name": "Boss 共斗胜利／大奖爆金转盘底座环",
+      "file": "assets/ui/multiplayer-v1/jackpot-dial-ring.png",
+      "sha256": "9d629c4a08341198ef7b3303c44de164b887a4d1f3307c01718a73da5a77b088",
+      "width": 706,
+      "height": 703,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-dial-ring.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/rings-and-seat.png",
+          "sha256": "ff42ac8b2fdad808341d19ec5331c5ba5e11714c75ae0dd327ba8a08831a2011",
+          "nativeSize": [
+            1536,
+            1024
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/rings-and-seat.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_padding",
+        "sourceRect": [
+          431,
+          0,
+          1101,
+          667
+        ],
+        "padding": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        706,
+        703
+      ],
+      "logicalRoot": [
+        353.0,
+        351.5
+      ],
+      "displaySize": [
+        530,
+        528
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          24,
+          23,
+          682,
+          679
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 23,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "contentRect": [
+        172,
+        174,
+        531,
+        528
+      ],
+      "centerTransparent": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/seat-self-halo",
+      "name": "本机座位高亮光环",
+      "file": "assets/ui/multiplayer-v1/seat-self-halo.png",
+      "sha256": "3d9eec9f6317b7af21f8727b9aef1f0cdfcf8c06297330f53c8b6b76ca79f932",
+      "width": 708,
+      "height": 318,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/seat-self-halo.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/rings-and-seat.png",
+          "sha256": "ff42ac8b2fdad808341d19ec5331c5ba5e11714c75ae0dd327ba8a08831a2011",
+          "nativeSize": [
+            1536,
+            1024
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/rings-and-seat.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_padding",
+        "sourceRect": [
+          49,
+          699,
+          721,
+          981
+        ],
+        "padding": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        708,
+        318
+      ],
+      "logicalRoot": [
+        354.0,
+        159.0
+      ],
+      "displaySize": [
+        349,
+        157
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          24,
+          23,
+          685,
+          295
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 23,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "centerTransparent": true
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/seat-empty-pedestal",
+      "name": "空座位占位底盘",
+      "file": "assets/ui/multiplayer-v1/seat-empty-pedestal.png",
+      "sha256": "7fee93c669ec9217aa40629cf1f5b5a49ae35175931af45b1d329c5964ca19fd",
+      "width": 712,
+      "height": 311,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/seat-empty-pedestal.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/rings-and-seat.png",
+          "sha256": "ff42ac8b2fdad808341d19ec5331c5ba5e11714c75ae0dd327ba8a08831a2011",
+          "nativeSize": [
+            1536,
+            1024
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/rings-and-seat.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_padding",
+        "sourceRect": [
+          806,
+          703,
+          1482,
+          978
+        ],
+        "padding": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        712,
+        311
+      ],
+      "logicalRoot": [
+        356.0,
+        155.5
+      ],
+      "displaySize": [
+        342,
+        149
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          23,
+          25,
+          689,
+          286
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 23,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "contentRect": [
+        152,
+        89,
+        564,
+        197
+      ],
+      "hitRect": [
+        45,
+        43,
+        669,
+        267
+      ],
+      "dynamicLabels": [
+        "邀请道友"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/boss-health-frame",
+      "name": "Boss 血条底框",
+      "file": "assets/ui/multiplayer-v1/boss-health-frame.png",
+      "sha256": "29edd108d1bc29bf0f26cdb07b5ac0f2577ba24f03d8c057da00ba8d5e7ed4f0",
+      "width": 1248,
+      "height": 240,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/boss-health-frame.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+          "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_native_crop_with_recess_backing",
+        "sourceRect": [
+          29,
+          26,
+          1225,
+          212
+        ],
+        "canvasOffset": [
+          26,
+          27
+        ],
+        "resizedSource": false,
+        "upscaled": false,
+        "shapeBackingColor": "#321419"
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1248,
+        240
+      ],
+      "logicalRoot": [
+        624.0,
+        120.0
+      ],
+      "displaySize": [
+        374,
+        72
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          33,
+          35,
+          1215,
+          208
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 32,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "fillRect": [
+        214,
+        134,
+        1035,
+        170
+      ],
+      "textAlign": "center",
+      "contentRect": [
+        234,
+        132,
+        1015,
+        172
+      ],
+      "sharedDisplayScale": 0.29967948717948717
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/boss-health-fill",
+      "name": "Boss 血条填充条",
+      "file": "assets/ui/multiplayer-v1/boss-health-fill.png",
+      "sha256": "6792872eaa73cec127a07a3c021a70523208edf6eae68626125518a70b01f15f",
+      "width": 1248,
+      "height": 240,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/boss-health-fill.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/bar-fills.png",
+          "sha256": "436ce06b979da123268ac3e7e0b13ab0b21f392b4d188524e8ac06ded660afd8",
+          "nativeSize": [
+            2172,
+            724
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/bar-fills.png.generation.json"
+        },
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+          "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_downscale_to_channel",
+        "sourceRect": [
+          62,
+          203,
+          2110,
+          290
+        ],
+        "nativePieceAlphaBBox": [
+          2,
+          4,
+          2045,
+          84
+        ],
+        "targetSize": [
+          821,
+          36
+        ],
+        "canvasOffset": [
+          214,
+          134
+        ],
+        "resampler": "LANCZOS RGBA",
+        "resized": true,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1248,
+        240
+      ],
+      "logicalRoot": [
+        624.0,
+        120.0
+      ],
+      "displaySize": [
+        374,
+        72
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          214,
+          134,
+          1035,
+          169
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 71,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "fillRect": [
+        214,
+        134,
+        1035,
+        170
+      ],
+      "clipDirection": "left_to_right",
+      "sharedDisplayScale": 0.29967948717948717
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/cannon-rage-energy-frame",
+      "name": "仙炮狂暴蓄力槽底框",
+      "file": "assets/ui/multiplayer-v1/cannon-rage-energy-frame.png",
+      "sha256": "17deb0b5b29129150b6573c20b04154a24cd46bf4f2231f808a1fd17b2859234",
+      "width": 1248,
+      "height": 240,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/cannon-rage-energy-frame.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+          "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_native_crop",
+        "sourceRect": [
+          29,
+          258,
+          1225,
+          444
+        ],
+        "canvasOffset": [
+          26,
+          27
+        ],
+        "resizedSource": false,
+        "upscaled": false,
+        "shapeBackingColor": null
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1248,
+        240
+      ],
+      "logicalRoot": [
+        624.0,
+        120.0
+      ],
+      "displaySize": [
+        299,
+        57
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          48,
+          36,
+          1201,
+          201
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 36,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "fillRect": [
+        201,
+        119,
+        1049,
+        163
+      ],
+      "textAlign": "center",
+      "contentRect": [
+        221,
+        117,
+        1029,
+        165
+      ],
+      "sharedDisplayScale": 0.23958333333333334
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/cannon-rage-energy-fill",
+      "name": "仙炮狂暴蓄力槽填充条",
+      "file": "assets/ui/multiplayer-v1/cannon-rage-energy-fill.png",
+      "sha256": "409e432d8f4fca35e75f46edd7ccb60e71922101671bb3409db5909f4a27a3c4",
+      "width": 1248,
+      "height": 240,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/cannon-rage-energy-fill.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/bar-fills.png",
+          "sha256": "436ce06b979da123268ac3e7e0b13ab0b21f392b4d188524e8ac06ded660afd8",
+          "nativeSize": [
+            2172,
+            724
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/bar-fills.png.generation.json"
+        },
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+          "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_downscale_to_channel",
+        "sourceRect": [
+          61,
+          432,
+          2109,
+          519
+        ],
+        "nativePieceAlphaBBox": [
+          3,
+          5,
+          2046,
+          83
+        ],
+        "targetSize": [
+          848,
+          44
+        ],
+        "canvasOffset": [
+          201,
+          119
+        ],
+        "resampler": "LANCZOS RGBA",
+        "resized": true,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1248,
+        240
+      ],
+      "logicalRoot": [
+        624.0,
+        120.0
+      ],
+      "displaySize": [
+        299,
+        57
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          201,
+          119,
+          1049,
+          162
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 78,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "fillRect": [
+        201,
+        119,
+        1049,
+        163
+      ],
+      "clipDirection": "left_to_right",
+      "sharedDisplayScale": 0.23958333333333334
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/cannon-rage-energy-aura",
+      "name": "蓄满狂暴态边框光效",
+      "file": "assets/ui/multiplayer-v1/cannon-rage-energy-aura.png",
+      "sha256": "d9cea27068fd2e02e96bd198b8565c39abc132e1501968b311b8ea648bc4f835",
+      "width": 1248,
+      "height": 240,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/cannon-rage-energy-aura.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+          "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+          "nativeSize": [
+            1254,
+            1254
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "actual_frame_outline_glow",
+        "sourceFrame": "assets/ui/multiplayer-v1/cannon-rage-energy-frame.png",
+        "color": "#9bffbd",
+        "registration": "same canvas, root and offset as cannon-rage-energy-frame",
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1248,
+        240
+      ],
+      "logicalRoot": [
+        624.0,
+        120.0
+      ],
+      "displaySize": [
+        299,
+        57
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          32,
+          20,
+          1216,
+          216
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 20,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "blend": "straight_alpha",
+      "sharedDisplayScale": 0.23958333333333334
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/ice-frost-screen",
+      "name": "冰封全屏结霜边框叠层",
+      "file": "assets/ui/multiplayer-v1/ice-frost-screen.png",
+      "sha256": "e778cf80b99ef563e13bd5908d9fa65db521c4f32acbedec8321100ec5eb121e",
+      "width": 1920,
+      "height": 1080,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/ice-frost-screen.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/freeze-perimeter.png",
+          "sha256": "c3cdf5956a6429d7f35c20a8ade2e20b0b5a6b6ec962454093bcc491650469ec",
+          "nativeSize": [
+            1672,
+            941
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/freeze-perimeter.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "pixel_preserving_perimeter_registration_and_inner_alpha_feather",
+        "sourceSize": [
+          1672,
+          941
+        ],
+        "insertedColumns": [
+          [
+            550,
+            124
+          ],
+          [
+            1122,
+            124
+          ]
+        ],
+        "insertedRows": [
+          [
+            310,
+            69
+          ],
+          [
+            616,
+            70
+          ]
+        ],
+        "resized": false,
+        "upscaled": false,
+        "alphaCleanup": "feather tiny edge wisps near row 616 and fade toward the central clear rectangle"
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1920,
+        1080
+      ],
+      "logicalRoot": [
+        960.0,
+        540.0
+      ],
+      "displaySize": [
+        1920,
+        1080
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "edgeAlphaMax": 252,
+        "transparentBorderPx": 0,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "onscreen perimeter bleed"
+      },
+      "centerAlphaMax": 0,
+      "centerTransparentRect": [
+        192,
+        108,
+        1728,
+        972
+      ],
+      "layer": "screen_edge"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-0",
+      "name": "爆金数字 0",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-0.png",
+      "sha256": "8907bbc81a0bdec5f9286c7be355c79933a462d4c71d4c621bc649a13732853e",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-0.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          50,
+          42,
+          309,
+          332
+        ],
+        "pieceAlphaBBox": [
+          11,
+          9,
+          249,
+          282
+        ],
+        "canvasOffset": [
+          23,
+          30
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          23,
+          30,
+          261,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 23,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "0",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-1",
+      "name": "爆金数字 1",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-1.png",
+      "sha256": "cd6cbd3b25bd393656fda91d00cfa09f80f4b755a5c279552264db59770fb60c",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-1.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          390,
+          42,
+          582,
+          328
+        ],
+        "pieceAlphaBBox": [
+          7,
+          8,
+          182,
+          276
+        ],
+        "canvasOffset": [
+          54,
+          35
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          54,
+          35,
+          229,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 29,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "1",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-2",
+      "name": "爆金数字 2",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-2.png",
+      "sha256": "8e0abad4f1bdc6dc82c92f5d6da5ce07fc36563c1383bde1a21d1f6f8bef24a5",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-2.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          665,
+          42,
+          900,
+          330
+        ],
+        "pieceAlphaBBox": [
+          8,
+          8,
+          226,
+          278
+        ],
+        "canvasOffset": [
+          33,
+          33
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          33,
+          33,
+          251,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 29,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "2",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-3",
+      "name": "爆金数字 3",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-3.png",
+      "sha256": "6a030da2ca199d706b6643da3833406206cdd84ec1e98ce8b499caaddd028aa6",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-3.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          968,
+          42,
+          1205,
+          333
+        ],
+        "pieceAlphaBBox": [
+          8,
+          7,
+          228,
+          282
+        ],
+        "canvasOffset": [
+          32,
+          28
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          32,
+          28,
+          252,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 28,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "3",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-4",
+      "name": "爆金数字 4",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-4.png",
+      "sha256": "32fa5ef2a4a8d32611092fa78866aa620b98ae9081e0a1fb0685d678f4a5007d",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-4.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          47,
+          362,
+          305,
+          650
+        ],
+        "pieceAlphaBBox": [
+          6,
+          7,
+          249,
+          278
+        ],
+        "canvasOffset": [
+          20,
+          32
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          20,
+          32,
+          263,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 20,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "4",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-5",
+      "name": "爆金数字 5",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-5.png",
+      "sha256": "31b3ac431112ad388909ec3ef73c56145de5760d3e0e373aa443b0ac34af5b2b",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-5.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          353,
+          362,
+          592,
+          654
+        ],
+        "pieceAlphaBBox": [
+          12,
+          6,
+          230,
+          283
+        ],
+        "canvasOffset": [
+          33,
+          26
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          33,
+          26,
+          251,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 26,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "5",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-6",
+      "name": "爆金数字 6",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-6.png",
+      "sha256": "4c29e656c99c2b10e0ce7fecc4eb02460279ecd09b2e486688c8e4a4e23db0b6",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-6.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          655,
+          360,
+          905,
+          654
+        ],
+        "pieceAlphaBBox": [
+          8,
+          7,
+          242,
+          286
+        ],
+        "canvasOffset": [
+          25,
+          24
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          25,
+          24,
+          259,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 24,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "6",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-7",
+      "name": "爆金数字 7",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-7.png",
+      "sha256": "4af0827dff11932cb233059b3f3efb1fc8488f95881fc14fe9ba242fee2f1611",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-7.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          969,
+          363,
+          1216,
+          652
+        ],
+        "pieceAlphaBBox": [
+          8,
+          6,
+          240,
+          282
+        ],
+        "canvasOffset": [
+          26,
+          27
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          26,
+          27,
+          258,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 26,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "7",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-8",
+      "name": "爆金数字 8",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-8.png",
+      "sha256": "14ae800dbbd0b4e78e03526a668049008bb1b0a8162bcf426c2d9b9331aaf2da",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-8.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          48,
+          670,
+          296,
+          964
+        ],
+        "pieceAlphaBBox": [
+          6,
+          7,
+          239,
+          285
+        ],
+        "canvasOffset": [
+          25,
+          25
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          25,
+          25,
+          258,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 25,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "8",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-9",
+      "name": "爆金数字 9",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-9.png",
+      "sha256": "a21e28e51a3bcd872d71bb3c0404a43ea5281fc8896aa9e6fdbb74d012ac9b89",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-9.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          350,
+          671,
+          604,
+          963
+        ],
+        "pieceAlphaBBox": [
+          7,
+          7,
+          245,
+          284
+        ],
+        "canvasOffset": [
+          23,
+          26
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          23,
+          26,
+          261,
+          303
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 23,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "9",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-plus",
+      "name": "爆金数字 +",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-plus.png",
+      "sha256": "4de9eeecf8eaea527940dc3099a8ec952ed18b1205dcb52af902ed4603063082",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-plus.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          650,
+          687,
+          904,
+          944
+        ],
+        "pieceAlphaBBox": [
+          6,
+          8,
+          245,
+          250
+        ],
+        "canvasOffset": [
+          22,
+          45
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          22,
+          45,
+          261,
+          287
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 22,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "+",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-multiply",
+      "name": "爆金数字 ×",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-multiply.png",
+      "sha256": "c64e60fb493a6fff1721f80869de501e92704e288b1fb4d052bcca20074ca94d",
+      "width": 284,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-multiply.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          960,
+          690,
+          1215,
+          948
+        ],
+        "pieceAlphaBBox": [
+          7,
+          9,
+          248,
+          248
+        ],
+        "canvasOffset": [
+          21,
+          46
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        284,
+        332
+      ],
+      "logicalRoot": [
+        142.0,
+        166.0
+      ],
+      "displaySize": [
+        71.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          21,
+          46,
+          262,
+          285
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 21,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": "×",
+      "advancePx": 268,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-comma",
+      "name": "爆金数字 ,",
+      "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-comma.png",
+      "sha256": "7899f509464c544fbfb11a5991cd7222850cfd82d2cbc5da7f5af938d6ac2a70",
+      "width": 140,
+      "height": 332,
+      "format": "RGBA PNG",
+      "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-comma.png.generation.json",
+      "derivedAt": "2026-11-28T23:16:37-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+          "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+          "nativeSize": [
+            1261,
+            1247
+          ],
+          "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_baseline_registration",
+        "sourceRect": [
+          115,
+          1075,
+          231,
+          1222
+        ],
+        "pieceAlphaBBox": [
+          8,
+          9,
+          109,
+          141
+        ],
+        "canvasOffset": [
+          19,
+          192
+        ],
+        "resized": false,
+        "upscaled": false
+      },
+      "tool": "Pillow and NumPy art export",
+      "route": "derived_from_builtin_imagegen_sources",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        140,
+        332
+      ],
+      "logicalRoot": [
+        70.0,
+        166.0
+      ],
+      "displaySize": [
+        35.0,
+        83
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          19,
+          192,
+          120,
+          324
+        ],
+        "edgeAlphaMax": 0,
+        "transparentBorderPx": 8,
+        "blankPixelRgbMax": 0,
+        "edgePolicy": "fully transparent"
+      },
+      "glyph": ",",
+      "advancePx": 124,
+      "baselinePx": 303,
+      "uniformDisplayScale": 0.25
+    }
+  ],
+  "viewport": [
+    1920,
+    1080
+  ],
+  "coordinateSystem": "top-left; rectangles use [x0,y0,x1,y1)",
+  "sourceSizeAndScale": "Per item. Display sizes are proposed at the reference viewport.",
+  "jackpotTypeface": {
+    "baselinePx": 303,
+    "lineHeightPx": 332,
+    "digitAdvancePx": 268,
+    "glyphs": {
+      "0": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-0",
+        "advancePx": 268
+      },
+      "1": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-1",
+        "advancePx": 268
+      },
+      "2": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-2",
+        "advancePx": 268
+      },
+      "3": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-3",
+        "advancePx": 268
+      },
+      "4": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-4",
+        "advancePx": 268
+      },
+      "5": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-5",
+        "advancePx": 268
+      },
+      "6": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-6",
+        "advancePx": 268
+      },
+      "7": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-7",
+        "advancePx": 268
+      },
+      "8": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-8",
+        "advancePx": 268
+      },
+      "9": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-9",
+        "advancePx": 268
+      },
+      "+": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-plus",
+        "advancePx": 268
+      },
+      "×": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-multiply",
+        "advancePx": 268
+      },
+      ",": {
+        "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-comma",
+        "advancePx": 124
+      }
+    }
+  }
+}

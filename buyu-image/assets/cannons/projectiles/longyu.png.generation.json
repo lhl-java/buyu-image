@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "longyu",
+  "name": "龙吟炮",
+  "file": "assets/cannons/projectiles/longyu.png",
+  "sha256": "e63bdac39f95069df43983f43dd23013a79bb0da38aa7ae3fea860134389a3f9",
+  "width": 640,
+  "height": 640,
+  "format": "RGBA PNG",
+  "nativeSource": "designs/multiplayer-v1/longyu-projectile/longyu-projectile.png",
+  "derivedFrom": [
+    {
+      "file": "designs/multiplayer-v1/longyu-projectile/longyu-projectile.png",
+      "sha256": "48933f01432461e638089ec2688e2346f3414c16bcea5f18e3fb638a16175a7a",
+      "generationRecord": "designs/multiplayer-v1/longyu-projectile/longyu-projectile.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_cell_crop_integer_registration",
+    "sourceRectLTRB": [
+      380,
+      48,
+      874,
+      1180
+    ],
+    "sourceCellSize": [
+      494,
+      1132
+    ],
+    "sourcePointInCellPixels": [
+      247,
+      257
+    ],
+    "offsetInExportCanvasPixels": [
+      217,
+      91
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 16,
+      "preserveAtOrAbove": 36,
+      "rgbaZeroAtAlphaZero": true,
+      "frameOpacity": 1,
+      "localMatte": null
+    },
+    "resized": true,
+    "resample": {
+      "scale": 0.4166666666666667,
+      "filter": "premultiplied Lanczos"
+    },
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.309375
+  ],
+  "anchorPixels": [
+    320,
+    198
+  ],
+  "displaySize": [
+    62,
+    62
+  ],
+  "status": "art_qa_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "qa": {
+    "boundsAlphaGt3": [
+      246,
+      119,
+      394,
+      533
+    ],
+    "marginsLTRB": [
+      246,
+      119,
+      246,
+      107
+    ],
+    "marginRatioLTRB": [
+      0.38438,
+      0.18594,
+      0.38438,
+      0.16719
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPixelCount": 381491,
+    "translucentPixelCount": 27610
+  },
+  "forward": [
+    0,
+    -1
+  ],
+  "registrationSource": "config/cannon-registration.json",
+  "cannonId": "longyu",
+  "headAnchor": [
+    0.5,
+    0.309375
+  ],
+  "cannonMuzzlePixels": [
+    240,
+    36
+  ],
+  "selection": "forward-facing replacement",
+  "headAnchorNote": "弹头中轴上的画师登记点，归一化以左上为原点。"
+}

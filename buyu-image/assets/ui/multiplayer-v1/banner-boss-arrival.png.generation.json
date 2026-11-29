@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/banner-boss-arrival",
+  "name": "Boss 来袭警示横幅",
+  "file": "assets/ui/multiplayer-v1/banner-boss-arrival.png",
+  "sha256": "7e236afc4f250dde88881d70898c3376ed38f245dd2890499356b5b1ee30a882",
+  "width": 2031,
+  "height": 324,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/banner-boss-arrival.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/arrival-banners.png",
+      "sha256": "89cfb4e5147afccef044eebd0d5c6ba9099c70c8fe886adb3a862263e72fb2d6",
+      "nativeSize": [
+        2172,
+        724
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/arrival-banners.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_padding",
+    "sourceRect": [
+      87,
+      379,
+      2086,
+      671
+    ],
+    "padding": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "resized": false,
+    "upscaled": false,
+    "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    2031,
+    324
+  ],
+  "logicalRoot": [
+    1015.5,
+    162.0
+  ],
+  "displaySize": [
+    1097,
+    175
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      20,
+      23,
+      2010,
+      302
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 20,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "contentRect": [
+    489,
+    123,
+    1552,
+    245
+  ],
+  "textAlign": "center",
+  "dynamicLabels": [
+    "龙王海龙",
+    "金龙锦鲤",
+    "玄海巨鲸"
+  ]
+}

@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 1,
+  "id": "fx-muzzle-flash",
+  "source": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+  "sourceWidth": 1536,
+  "sourceHeight": 1024,
+  "output": "assets/fx/fx-muzzle-flash",
+  "canvas": [
+    576,
+    576
+  ],
+  "anchor": [
+    0.5,
+    0.8472222222222222
+  ],
+  "anchorPixels": [
+    288,
+    488
+  ],
+  "displaySize": [
+    112,
+    112
+  ],
+  "coordinateSystem": "画布左上像素坐标。正 x 向右，正 y 向下。",
+  "status": "art_qa_pending_user_review",
+  "sourceGrid": {
+    "rows": 2,
+    "cols": 3,
+    "cells": [
+      {
+        "frame": 0,
+        "sourceRectLTRB": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "meets12PercentSourceMargin": true,
+        "boundsAlphaGt3": [
+          223,
+          347,
+          295,
+          439
+        ],
+        "marginsLTRB": [
+          223,
+          347,
+          217,
+          73
+        ],
+        "marginRatioLTRB": [
+          0.43555,
+          0.67773,
+          0.42383,
+          0.14258
+        ],
+        "outerEdgeMaxAlpha": 1,
+        "maxAlpha": 250,
+        "transparentPixelCount": 208075,
+        "translucentPixelCount": 54069
+      },
+      {
+        "frame": 1,
+        "sourceRectLTRB": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "meets12PercentSourceMargin": false,
+        "boundsAlphaGt3": [
+          201,
+          28,
+          316,
+          440
+        ],
+        "marginsLTRB": [
+          201,
+          28,
+          196,
+          72
+        ],
+        "marginRatioLTRB": [
+          0.39258,
+          0.05469,
+          0.38281,
+          0.14062
+        ],
+        "outerEdgeMaxAlpha": 1,
+        "maxAlpha": 253,
+        "transparentPixelCount": 166778,
+        "translucentPixelCount": 95366
+      },
+      {
+        "frame": 2,
+        "sourceRectLTRB": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "meets12PercentSourceMargin": true,
+        "boundsAlphaGt3": [
+          144,
+          127,
+          355,
+          439
+        ],
+        "marginsLTRB": [
+          144,
+          127,
+          157,
+          73
+        ],
+        "marginRatioLTRB": [
+          0.28125,
+          0.24805,
+          0.30664,
+          0.14258
+        ],
+        "outerEdgeMaxAlpha": 1,
+        "maxAlpha": 253,
+        "transparentPixelCount": 130133,
+        "translucentPixelCount": 132011
+      },
+      {
+        "frame": 3,
+        "sourceRectLTRB": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "meets12PercentSourceMargin": true,
+        "boundsAlphaGt3": [
+          167,
+          100,
+          359,
+          406
+        ],
+        "marginsLTRB": [
+          167,
+          100,
+          153,
+          106
+        ],
+        "marginRatioLTRB": [
+          0.32617,
+          0.19531,
+          0.29883,
+          0.20703
+        ],
+        "outerEdgeMaxAlpha": 1,
+        "maxAlpha": 253,
+        "transparentPixelCount": 137678,
+        "translucentPixelCount": 124466
+      },
+      {
+        "frame": 4,
+        "sourceRectLTRB": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "meets12PercentSourceMargin": true,
+        "boundsAlphaGt3": [
+          218,
+          189,
+          298,
+          404
+        ],
+        "marginsLTRB": [
+          218,
+          189,
+          214,
+          108
+        ],
+        "marginRatioLTRB": [
+          0.42578,
+          0.36914,
+          0.41797,
+          0.21094
+        ],
+        "outerEdgeMaxAlpha": 1,
+        "maxAlpha": 246,
+        "transparentPixelCount": 178612,
+        "translucentPixelCount": 83532
+      },
+      {
+        "frame": 5,
+        "sourceRectLTRB": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "meets12PercentSourceMargin": true,
+        "boundsAlphaGt3": [
+          237,
+          303,
+          283,
+          401
+        ],
+        "marginsLTRB": [
+          237,
+          303,
+          229,
+          111
+        ],
+        "marginRatioLTRB": [
+          0.46289,
+          0.5918,
+          0.44727,
+          0.2168
+        ],
+        "outerEdgeMaxAlpha": 1,
+        "maxAlpha": 236,
+        "transparentPixelCount": 232522,
+        "translucentPixelCount": 29622
+      }
+    ]
+  },
+  "review": {
+    "sourceMarginReference": 0.12,
+    "sourceMarginWarnings": [
+      1
+    ],
+    "outputEdgeAlphaMax": 0,
+    "outputMinMarginRatio": 0.13194,
+    "distinctFrameHashes": 6
+  },
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "frame-00",
+      "name": "frame-00",
+      "file": "assets/fx/fx-muzzle-flash/frame-00.png",
+      "sha256": "62a5943647ffba190f8ac5d0211b15348193deb00499234789280763213a0f63",
+      "width": 576,
+      "height": 576,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+          "sha256": "21a63d481c9bf0188a6721b2c1843aa8d928a702f6e3ed604125521dd520f19c",
+          "generationRecord": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          255,
+          426
+        ],
+        "offsetInExportCanvasPixels": [
+          33,
+          62
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 3,
+          "preserveAtOrAbove": 10,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.8472222222222222
+      ],
+      "anchorPixels": [
+        288,
+        488
+      ],
+      "displaySize": [
+        112,
+        112
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          258,
+          412,
+          327,
+          499
+        ],
+        "marginsLTRB": [
+          258,
+          412,
+          249,
+          77
+        ],
+        "marginRatioLTRB": [
+          0.44792,
+          0.71528,
+          0.43229,
+          0.13368
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 250,
+        "transparentPixelCount": 328322,
+        "translucentPixelCount": 3454
+      },
+      "animation": {
+        "frameIndex": 0,
+        "durationMs": 20,
+        "root": [
+          0.5,
+          0.8472222222222222
+        ],
+        "loop": false,
+        "frames": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-01",
+      "name": "frame-01",
+      "file": "assets/fx/fx-muzzle-flash/frame-01.png",
+      "sha256": "d2c8ad7bae3464e8bc5739f4753d3f7cce5b0bc7c9380eb7a0fc31f44a95e356",
+      "width": 576,
+      "height": 576,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+          "sha256": "21a63d481c9bf0188a6721b2c1843aa8d928a702f6e3ed604125521dd520f19c",
+          "generationRecord": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          255,
+          426
+        ],
+        "offsetInExportCanvasPixels": [
+          33,
+          62
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 3,
+          "preserveAtOrAbove": 10,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.8472222222222222
+      ],
+      "anchorPixels": [
+        288,
+        488
+      ],
+      "displaySize": [
+        112,
+        112
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          235,
+          92,
+          346,
+          500
+        ],
+        "marginsLTRB": [
+          235,
+          92,
+          230,
+          76
+        ],
+        "marginRatioLTRB": [
+          0.40799,
+          0.15972,
+          0.39931,
+          0.13194
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 253,
+        "transparentPixelCount": 300034,
+        "translucentPixelCount": 31742
+      },
+      "animation": {
+        "frameIndex": 1,
+        "durationMs": 28,
+        "root": [
+          0.5,
+          0.8472222222222222
+        ],
+        "loop": false,
+        "frames": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-02",
+      "name": "frame-02",
+      "file": "assets/fx/fx-muzzle-flash/frame-02.png",
+      "sha256": "fe4227251ba3fc7b6dd2da6fb1c3fbc5c9e6df09320dc4a37621759d919b82bb",
+      "width": 576,
+      "height": 576,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+          "sha256": "21a63d481c9bf0188a6721b2c1843aa8d928a702f6e3ed604125521dd520f19c",
+          "generationRecord": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          253,
+          426
+        ],
+        "offsetInExportCanvasPixels": [
+          35,
+          62
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 3,
+          "preserveAtOrAbove": 10,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.8472222222222222
+      ],
+      "anchorPixels": [
+        288,
+        488
+      ],
+      "displaySize": [
+        112,
+        112
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          180,
+          191,
+          388,
+          499
+        ],
+        "marginsLTRB": [
+          180,
+          191,
+          188,
+          77
+        ],
+        "marginRatioLTRB": [
+          0.3125,
+          0.3316,
+          0.32639,
+          0.13368
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 253,
+        "transparentPixelCount": 299882,
+        "translucentPixelCount": 31894
+      },
+      "animation": {
+        "frameIndex": 2,
+        "durationMs": 33,
+        "root": [
+          0.5,
+          0.8472222222222222
+        ],
+        "loop": false,
+        "frames": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-03",
+      "name": "frame-03",
+      "file": "assets/fx/fx-muzzle-flash/frame-03.png",
+      "sha256": "914012496151dbd27ce1474019b112da90c873b9ca407977d324841aff273556",
+      "width": 576,
+      "height": 576,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+          "sha256": "21a63d481c9bf0188a6721b2c1843aa8d928a702f6e3ed604125521dd520f19c",
+          "generationRecord": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          253,
+          393
+        ],
+        "offsetInExportCanvasPixels": [
+          35,
+          95
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 3,
+          "preserveAtOrAbove": 10,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 0.88,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.8472222222222222
+      ],
+      "anchorPixels": [
+        288,
+        488
+      ],
+      "displaySize": [
+        112,
+        112
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          204,
+          198,
+          392,
+          499
+        ],
+        "marginsLTRB": [
+          204,
+          198,
+          184,
+          77
+        ],
+        "marginRatioLTRB": [
+          0.35417,
+          0.34375,
+          0.31944,
+          0.13368
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 223,
+        "transparentPixelCount": 309787,
+        "translucentPixelCount": 21989
+      },
+      "animation": {
+        "frameIndex": 3,
+        "durationMs": 35,
+        "root": [
+          0.5,
+          0.8472222222222222
+        ],
+        "loop": false,
+        "frames": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-04",
+      "name": "frame-04",
+      "file": "assets/fx/fx-muzzle-flash/frame-04.png",
+      "sha256": "c8c0406b336e14076c52cced2efe523c0ba4c71d484770beb4eea63e16c41ea7",
+      "width": 576,
+      "height": 576,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+          "sha256": "21a63d481c9bf0188a6721b2c1843aa8d928a702f6e3ed604125521dd520f19c",
+          "generationRecord": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          255,
+          391
+        ],
+        "offsetInExportCanvasPixels": [
+          33,
+          97
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 3,
+          "preserveAtOrAbove": 10,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 0.67,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.8472222222222222
+      ],
+      "anchorPixels": [
+        288,
+        488
+      ],
+      "displaySize": [
+        112,
+        112
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          254,
+          288,
+          329,
+          498
+        ],
+        "marginsLTRB": [
+          254,
+          288,
+          247,
+          78
+        ],
+        "marginRatioLTRB": [
+          0.44097,
+          0.5,
+          0.42882,
+          0.13542
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 165,
+        "transparentPixelCount": 326159,
+        "translucentPixelCount": 5617
+      },
+      "animation": {
+        "frameIndex": 4,
+        "durationMs": 33,
+        "root": [
+          0.5,
+          0.8472222222222222
+        ],
+        "loop": false,
+        "frames": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-05",
+      "name": "frame-05",
+      "file": "assets/fx/fx-muzzle-flash/frame-05.png",
+      "sha256": "9d2eec07cad61e2429c6fbe1dac564186209b53f66a5d0794f2e900140dce5a3",
+      "width": 576,
+      "height": 576,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+          "sha256": "21a63d481c9bf0188a6721b2c1843aa8d928a702f6e3ed604125521dd520f19c",
+          "generationRecord": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          253,
+          389
+        ],
+        "offsetInExportCanvasPixels": [
+          35,
+          99
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 3,
+          "preserveAtOrAbove": 10,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 0.39,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.8472222222222222
+      ],
+      "anchorPixels": [
+        288,
+        488
+      ],
+      "displaySize": [
+        112,
+        112
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          275,
+          403,
+          316,
+          498
+        ],
+        "marginsLTRB": [
+          275,
+          403,
+          260,
+          78
+        ],
+        "marginRatioLTRB": [
+          0.47743,
+          0.69965,
+          0.45139,
+          0.13542
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 92,
+        "transparentPixelCount": 330874,
+        "translucentPixelCount": 902
+      },
+      "animation": {
+        "frameIndex": 5,
+        "durationMs": 33,
+        "root": [
+          0.5,
+          0.8472222222222222
+        ],
+        "loop": false,
+        "frames": 6
+      }
+    }
+  ],
+  "animation": {
+    "order": "row-major",
+    "frames": 6,
+    "canvas": [
+      576,
+      576
+    ],
+    "root": [
+      0.5,
+      0.8472222222222222
+    ],
+    "rootPixels": [
+      288,
+      488
+    ],
+    "frameDurationsMs": [
+      20,
+      28,
+      33,
+      35,
+      33,
+      33
+    ],
+    "durationMs": 182,
+    "loop": false,
+    "forward": [
+      0,
+      -1
+    ],
+    "attachTo": {
+      "registrationSource": "config/cannon-registration.json",
+      "field": "muzzlePixels",
+      "cannonIds": [
+        "hulu",
+        "yunwen",
+        "lianhua",
+        "leizhen",
+        "hanjing",
+        "longyu"
+      ]
+    },
+    "files": [
+      "assets/fx/fx-muzzle-flash/frame-00.png",
+      "assets/fx/fx-muzzle-flash/frame-01.png",
+      "assets/fx/fx-muzzle-flash/frame-02.png",
+      "assets/fx/fx-muzzle-flash/frame-03.png",
+      "assets/fx/fx-muzzle-flash/frame-04.png",
+      "assets/fx/fx-muzzle-flash/frame-05.png"
+    ]
+  }
+}

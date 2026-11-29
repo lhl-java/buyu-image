@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "icons/multiplayer-v1/tactic-thumbs-up",
+  "localId": "tactic-thumbs-up",
+  "category": "icons",
+  "multiplayerGroup": "tactical",
+  "name": "漂亮点赞",
+  "file": "assets/icons/multiplayer-v1/tactic-thumbs-up.png",
+  "generationRecord": "assets/icons/multiplayer-v1/tactic-thumbs-up.png.generation.json",
+  "sha256": "1d213878cca39d9364a3bf9e8322b4bea496f6ac1768f80761921aa988d9ba6c",
+  "generatedAt": "2026-11-28T22:32:40.880104-05:00",
+  "width": 592,
+  "height": 592,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+      "sha256": "cabce2d709f9dbdf6b65fd5173b81121bf9007b4644c03a7d6521b894aaca704",
+      "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_and_integer_register",
+    "grid": {
+      "rows": 2,
+      "cols": 3,
+      "index": 2
+    },
+    "sourceRect": [
+      1026,
+      58,
+      1471,
+      501
+    ],
+    "sourceRectFormat": "left_top_right_bottom_exclusive",
+    "nativeContentSize": [
+      445,
+      443
+    ],
+    "drawOffset": [
+      73,
+      74
+    ],
+    "alphaCleanup": "名义分格线内侧 12px 内，有色光晕 Alpha<=32 线性退至零；其余 Alpha<=3 清零，Alpha>32 的 RGBA 保留原样。",
+    "resized": false,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "rootPixels": [
+    296,
+    296
+  ],
+  "displaySize": [
+    52,
+    52
+  ],
+  "registeredAlphaBBox": [
+    73,
+    74,
+    518,
+    517
+  ],
+  "registeredMinMargin": 73,
+  "technicalQa": {
+    "trueAlpha": true,
+    "allFourRuntimeEdgesTransparent": true,
+    "sourceCellEdgeMaxOriginalAlpha": 20,
+    "sourceCellEdgeMaxAllowedAlpha": 32,
+    "sourceGridBoundaryIncludedOnlySoftGlow": true,
+    "nonzeroAlphaBbox": [
+      73,
+      74,
+      518,
+      517
+    ],
+    "sourceRGBAUnchangedAboveAlpha": 32
+  },
+  "status": "candidate_pending_user_visual_review",
+  "tool": "Pillow + NumPy",
+  "route": "derived_raster_slice",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+  "visualReview": {
+    "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+    "result": "agent_static_review_complete_user_approval_pending",
+    "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。道童眨眼，举起拇指，金色短线强化表情。"
+  }
+}

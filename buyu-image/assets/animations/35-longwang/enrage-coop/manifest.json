@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": 1,
+  "output": "assets/animations/35-longwang/enrage-coop",
+  "source": [
+    "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+    "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png"
+  ],
+  "sourceEvidence": [
+    {
+      "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+      "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+      "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+    },
+    {
+      "file": "assets/animations/35-longwang/enrage/manifest.json",
+      "sha256": "600af40c84e18fddb53e2fc2960ec06add8c163d98980d2e241d1717e73bc344"
+    },
+    {
+      "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+      "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+      "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+    }
+  ],
+  "derivation": {
+    "existingReferenceClip": "35-longwang/enrage",
+    "newArt": "青玉回旋云气",
+    "bodyMotion": "新绘8个身体相位，原生像素裁出后做整数眼点登记。",
+    "transition": "使用游动/攻击的固定眼根点，以首帧采用的统一轮廓尺寸在整段定标。"
+  },
+  "frameCount": 8,
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "frame-00",
+      "name": "龙王海龙共斗怒态 1/8",
+      "file": "assets/animations/35-longwang/enrage-coop/frame-00.png",
+      "sha256": "5e0f9321df4e49048a78b608980e219c0e0bba61ff887ac39ecbda058a4db43b",
+      "width": 1000,
+      "height": 1000,
+      "format": "RGBA PNG",
+      "derivedAt": "2026-11-28T22:41:19-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+          "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+        },
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+          "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_body_alpha_over_authored_behind_body_fx",
+        "sourceRect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "sourceRectConvention": "x_y_width_height_top_left",
+        "registeredCanvas": [
+          1000,
+          1000
+        ],
+        "targetEye": [
+          680,
+          420
+        ],
+        "bodyRegistrationOffset": [
+          290,
+          263
+        ],
+        "opaqueBodyPixelsVerified": true,
+        "unoccludedTranslucentBodyPixelsVerified": true,
+        "fixedEyeRegionVerified": true,
+        "resized": false,
+        "rotated": false,
+        "poseWarped": false,
+        "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+        "bodySourceRegistration": {
+          "report": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.registration.json",
+          "frame": 0,
+          "sourceRect": [
+            0,
+            0,
+            534,
+            368
+          ],
+          "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+          "sourceEyeInCell": [
+            390,
+            157
+          ],
+          "translatedBy": [
+            290,
+            263
+          ],
+          "eyeSelection": "visually checked dark pupil component center",
+          "sourceCellEdgeMaxAlpha": 1,
+          "sourceCellMinMargin": 0.10054347826086957,
+          "bodyBBoxRegistered": [
+            352,
+            312,
+            746,
+            594
+          ]
+        }
+      },
+      "registeredAlphaBBox": [
+        291,
+        238,
+        746,
+        652
+      ],
+      "registeredMinMargin": 0.238,
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "sharedCanvas": [
+        1000,
+        1000
+      ],
+      "rootPixels": [
+        680,
+        420
+      ],
+      "eyePixels": [
+        680,
+        420
+      ],
+      "anchor": [
+        0.68,
+        0.42
+      ],
+      "uniformDisplayScale": 0.8629441624365483,
+      "bodyDisplayBox": [
+        340,
+        260
+      ],
+      "displaySize": [
+        862.9441624365483,
+        862.9441624365483
+      ],
+      "animation": {
+        "id": "35-longwang/enrage-coop",
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "durationsMs": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "root": [
+          0.68,
+          0.42
+        ],
+        "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+        "sourcePixelsNeverResampled": true,
+        "loopPlaybackStatus": "animated_review_preview_exported",
+        "unityPlaybackStatus": "outside_this_art_delivery",
+        "releaseReady": false,
+        "phase": 0,
+        "durationMs": 125
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-01",
+      "name": "龙王海龙共斗怒态 2/8",
+      "file": "assets/animations/35-longwang/enrage-coop/frame-01.png",
+      "sha256": "bd89547a1768fa5c784e52cfe29c61eb5ad6a21d61023d909d1439c4b578c075",
+      "width": 1000,
+      "height": 1000,
+      "format": "RGBA PNG",
+      "derivedAt": "2026-11-28T22:41:19-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+          "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+        },
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+          "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_body_alpha_over_authored_behind_body_fx",
+        "sourceRect": [
+          1000,
+          0,
+          1000,
+          1000
+        ],
+        "sourceRectConvention": "x_y_width_height_top_left",
+        "registeredCanvas": [
+          1000,
+          1000
+        ],
+        "targetEye": [
+          680,
+          420
+        ],
+        "bodyRegistrationOffset": [
+          287,
+          262
+        ],
+        "opaqueBodyPixelsVerified": true,
+        "unoccludedTranslucentBodyPixelsVerified": true,
+        "fixedEyeRegionVerified": true,
+        "resized": false,
+        "rotated": false,
+        "poseWarped": false,
+        "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+        "bodySourceRegistration": {
+          "report": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.registration.json",
+          "frame": 1,
+          "sourceRect": [
+            534,
+            0,
+            1069,
+            368
+          ],
+          "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+          "sourceEyeInCell": [
+            393,
+            158
+          ],
+          "translatedBy": [
+            287,
+            262
+          ],
+          "eyeSelection": "visually checked dark pupil component center",
+          "sourceCellEdgeMaxAlpha": 1,
+          "sourceCellMinMargin": 0.10869565217391304,
+          "bodyBBoxRegistered": [
+            347,
+            311,
+            746,
+            590
+          ]
+        }
+      },
+      "registeredAlphaBBox": [
+        295,
+        240,
+        746,
+        649
+      ],
+      "registeredMinMargin": 0.24,
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "sharedCanvas": [
+        1000,
+        1000
+      ],
+      "rootPixels": [
+        680,
+        420
+      ],
+      "eyePixels": [
+        680,
+        420
+      ],
+      "anchor": [
+        0.68,
+        0.42
+      ],
+      "uniformDisplayScale": 0.8629441624365483,
+      "bodyDisplayBox": [
+        340,
+        260
+      ],
+      "displaySize": [
+        862.9441624365483,
+        862.9441624365483
+      ],
+      "animation": {
+        "id": "35-longwang/enrage-coop",
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "durationsMs": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "root": [
+          0.68,
+          0.42
+        ],
+        "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+        "sourcePixelsNeverResampled": true,
+        "loopPlaybackStatus": "animated_review_preview_exported",
+        "unityPlaybackStatus": "outside_this_art_delivery",
+        "releaseReady": false,
+        "phase": 1,
+        "durationMs": 125
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-02",
+      "name": "龙王海龙共斗怒态 3/8",
+      "file": "assets/animations/35-longwang/enrage-coop/frame-02.png",
+      "sha256": "8b089f6b4740554ca3f198c6c460252362440588ba1a3aec22e1d5112b9f659a",
+      "width": 1000,
+      "height": 1000,
+      "format": "RGBA PNG",
+      "derivedAt": "2026-11-28T22:41:19-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+          "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+        },
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+          "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_body_alpha_over_authored_behind_body_fx",
+        "sourceRect": [
+          2000,
+          0,
+          1000,
+          1000
+        ],
+        "sourceRectConvention": "x_y_width_height_top_left",
+        "registeredCanvas": [
+          1000,
+          1000
+        ],
+        "targetEye": [
+          680,
+          420
+        ],
+        "bodyRegistrationOffset": [
+          287,
+          261
+        ],
+        "opaqueBodyPixelsVerified": true,
+        "unoccludedTranslucentBodyPixelsVerified": true,
+        "fixedEyeRegionVerified": true,
+        "resized": false,
+        "rotated": false,
+        "poseWarped": false,
+        "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+        "bodySourceRegistration": {
+          "report": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.registration.json",
+          "frame": 2,
+          "sourceRect": [
+            1069,
+            0,
+            1604,
+            368
+          ],
+          "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+          "sourceEyeInCell": [
+            393,
+            159
+          ],
+          "translatedBy": [
+            287,
+            261
+          ],
+          "eyeSelection": "visual pupil center",
+          "sourceCellEdgeMaxAlpha": 1,
+          "sourceCellMinMargin": 0.02717391304347826,
+          "bodyBBoxRegistered": [
+            344,
+            271,
+            744,
+            594
+          ]
+        }
+      },
+      "registeredAlphaBBox": [
+        297,
+        246,
+        744,
+        650
+      ],
+      "registeredMinMargin": 0.246,
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "sharedCanvas": [
+        1000,
+        1000
+      ],
+      "rootPixels": [
+        680,
+        420
+      ],
+      "eyePixels": [
+        680,
+        420
+      ],
+      "anchor": [
+        0.68,
+        0.42
+      ],
+      "uniformDisplayScale": 0.8629441624365483,
+      "bodyDisplayBox": [
+        340,
+        260
+      ],
+      "displaySize": [
+        862.9441624365483,
+        862.9441624365483
+      ],
+      "animation": {
+        "id": "35-longwang/enrage-coop",
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "durationsMs": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "root": [
+          0.68,
+          0.42
+        ],
+        "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+        "sourcePixelsNeverResampled": true,
+        "loopPlaybackStatus": "animated_review_preview_exported",
+        "unityPlaybackStatus": "outside_this_art_delivery",
+        "releaseReady": false,
+        "phase": 2,
+        "durationMs": 125
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-03",
+      "name": "龙王海龙共斗怒态 4/8",
+      "file": "assets/animations/35-longwang/enrage-coop/frame-03.png",
+      "sha256": "08e4fe16a48834c4cac2b1c2c683ed377bcef5c412685143189ba302b7dbc080",
+      "width": 1000,
+      "height": 1000,
+      "format": "RGBA PNG",
+      "derivedAt": "2026-11-28T22:41:19-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+          "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+        },
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+          "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_body_alpha_over_authored_behind_body_fx",
+        "sourceRect": [
+          3000,
+          0,
+          1000,
+          1000
+        ],
+        "sourceRectConvention": "x_y_width_height_top_left",
+        "registeredCanvas": [
+          1000,
+          1000
+        ],
+        "targetEye": [
+          680,
+          420
+        ],
+        "bodyRegistrationOffset": [
+          290,
+          262
+        ],
+        "opaqueBodyPixelsVerified": true,
+        "unoccludedTranslucentBodyPixelsVerified": true,
+        "fixedEyeRegionVerified": true,
+        "resized": false,
+        "rotated": false,
+        "poseWarped": false,
+        "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+        "bodySourceRegistration": {
+          "report": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.registration.json",
+          "frame": 3,
+          "sourceRect": [
+            1604,
+            0,
+            2138,
+            368
+          ],
+          "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+          "sourceEyeInCell": [
+            390,
+            158
+          ],
+          "translatedBy": [
+            290,
+            262
+          ],
+          "eyeSelection": "visually checked dark pupil component center",
+          "sourceCellEdgeMaxAlpha": 1,
+          "sourceCellMinMargin": 0.09737827715355805,
+          "bodyBBoxRegistered": [
+            342,
+            310,
+            748,
+            590
+          ]
+        }
+      },
+      "registeredAlphaBBox": [
+        295,
+        251,
+        748,
+        647
+      ],
+      "registeredMinMargin": 0.251,
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "sharedCanvas": [
+        1000,
+        1000
+      ],
+      "rootPixels": [
+        680,
+        420
+      ],
+      "eyePixels": [
+        680,
+        420
+      ],
+      "anchor": [
+        0.68,
+        0.42
+      ],
+      "uniformDisplayScale": 0.8629441624365483,
+      "bodyDisplayBox": [
+        340,
+        260
+      ],
+      "displaySize": [
+        862.9441624365483,
+        862.9441624365483
+      ],
+      "animation": {
+        "id": "35-longwang/enrage-coop",
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "durationsMs": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "root": [
+          0.68,
+          0.42
+        ],
+        "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+        "sourcePixelsNeverResampled": true,
+        "loopPlaybackStatus": "animated_review_preview_exported",
+        "unityPlaybackStatus": "outside_this_art_delivery",
+        "releaseReady": false,
+        "phase": 3,
+        "durationMs": 125
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-04",
+      "name": "龙王海龙共斗怒态 5/8",
+      "file": "assets/animations/35-longwang/enrage-coop/frame-04.png",
+      "sha256": "6535407e3939d65bc14a5f5e05be6a028a40dcbc66e87b1c9d542a847de76e8a",
+      "width": 1000,
+      "height": 1000,
+      "format": "RGBA PNG",
+      "derivedAt": "2026-11-28T22:41:19-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+          "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+        },
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+          "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_body_alpha_over_authored_behind_body_fx",
+        "sourceRect": [
+          0,
+          1000,
+          1000,
+          1000
+        ],
+        "sourceRectConvention": "x_y_width_height_top_left",
+        "registeredCanvas": [
+          1000,
+          1000
+        ],
+        "targetEye": [
+          680,
+          420
+        ],
+        "bodyRegistrationOffset": [
+          288,
+          262
+        ],
+        "opaqueBodyPixelsVerified": true,
+        "unoccludedTranslucentBodyPixelsVerified": true,
+        "fixedEyeRegionVerified": true,
+        "resized": false,
+        "rotated": false,
+        "poseWarped": false,
+        "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+        "bodySourceRegistration": {
+          "report": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.registration.json",
+          "frame": 4,
+          "sourceRect": [
+            0,
+            368,
+            534,
+            735
+          ],
+          "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+          "sourceEyeInCell": [
+            392,
+            158
+          ],
+          "translatedBy": [
+            288,
+            262
+          ],
+          "eyeSelection": "visually checked dark pupil component center",
+          "sourceCellEdgeMaxAlpha": 1,
+          "sourceCellMinMargin": 0.033707865168539325,
+          "bodyBBoxRegistered": [
+            306,
+            308,
+            745,
+            594
+          ]
+        }
+      },
+      "registeredAlphaBBox": [
+        291,
+        254,
+        745,
+        650
+      ],
+      "registeredMinMargin": 0.254,
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "sharedCanvas": [
+        1000,
+        1000
+      ],
+      "rootPixels": [
+        680,
+        420
+      ],
+      "eyePixels": [
+        680,
+        420
+      ],
+      "anchor": [
+        0.68,
+        0.42
+      ],
+      "uniformDisplayScale": 0.8629441624365483,
+      "bodyDisplayBox": [
+        340,
+        260
+      ],
+      "displaySize": [
+        862.9441624365483,
+        862.9441624365483
+      ],
+      "animation": {
+        "id": "35-longwang/enrage-coop",
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "durationsMs": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "root": [
+          0.68,
+          0.42
+        ],
+        "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+        "sourcePixelsNeverResampled": true,
+        "loopPlaybackStatus": "animated_review_preview_exported",
+        "unityPlaybackStatus": "outside_this_art_delivery",
+        "releaseReady": false,
+        "phase": 4,
+        "durationMs": 125
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-05",
+      "name": "龙王海龙共斗怒态 6/8",
+      "file": "assets/animations/35-longwang/enrage-coop/frame-05.png",
+      "sha256": "3b1d0ac3b6c4dd9b980aaf9964546edad1c08614e70a5e3c30e1e7fe7e402e40",
+      "width": 1000,
+      "height": 1000,
+      "format": "RGBA PNG",
+      "derivedAt": "2026-11-28T22:41:19-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+          "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+        },
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+          "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_body_alpha_over_authored_behind_body_fx",
+        "sourceRect": [
+          1000,
+          1000,
+          1000,
+          1000
+        ],
+        "sourceRectConvention": "x_y_width_height_top_left",
+        "registeredCanvas": [
+          1000,
+          1000
+        ],
+        "targetEye": [
+          680,
+          420
+        ],
+        "bodyRegistrationOffset": [
+          288,
+          261
+        ],
+        "opaqueBodyPixelsVerified": true,
+        "unoccludedTranslucentBodyPixelsVerified": true,
+        "fixedEyeRegionVerified": true,
+        "resized": false,
+        "rotated": false,
+        "poseWarped": false,
+        "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+        "bodySourceRegistration": {
+          "report": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.registration.json",
+          "frame": 5,
+          "sourceRect": [
+            534,
+            368,
+            1069,
+            735
+          ],
+          "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+          "sourceEyeInCell": [
+            392,
+            159
+          ],
+          "translatedBy": [
+            288,
+            261
+          ],
+          "eyeSelection": "visually checked dark pupil component center",
+          "sourceCellEdgeMaxAlpha": 1,
+          "sourceCellMinMargin": 0.056074766355140186,
+          "bodyBBoxRegistered": [
+            318,
+            307,
+            747,
+            598
+          ]
+        }
+      },
+      "registeredAlphaBBox": [
+        287,
+        251,
+        747,
+        649
+      ],
+      "registeredMinMargin": 0.251,
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "sharedCanvas": [
+        1000,
+        1000
+      ],
+      "rootPixels": [
+        680,
+        420
+      ],
+      "eyePixels": [
+        680,
+        420
+      ],
+      "anchor": [
+        0.68,
+        0.42
+      ],
+      "uniformDisplayScale": 0.8629441624365483,
+      "bodyDisplayBox": [
+        340,
+        260
+      ],
+      "displaySize": [
+        862.9441624365483,
+        862.9441624365483
+      ],
+      "animation": {
+        "id": "35-longwang/enrage-coop",
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "durationsMs": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "root": [
+          0.68,
+          0.42
+        ],
+        "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+        "sourcePixelsNeverResampled": true,
+        "loopPlaybackStatus": "animated_review_preview_exported",
+        "unityPlaybackStatus": "outside_this_art_delivery",
+        "releaseReady": false,
+        "phase": 5,
+        "durationMs": 125
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-06",
+      "name": "龙王海龙共斗怒态 7/8",
+      "file": "assets/animations/35-longwang/enrage-coop/frame-06.png",
+      "sha256": "30cb4cbd89ce25d9a9eb96c411997df26a604dcedddd534c52c4af01d05b7559",
+      "width": 1000,
+      "height": 1000,
+      "format": "RGBA PNG",
+      "derivedAt": "2026-11-28T22:41:19-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+          "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+        },
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+          "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_body_alpha_over_authored_behind_body_fx",
+        "sourceRect": [
+          2000,
+          1000,
+          1000,
+          1000
+        ],
+        "sourceRectConvention": "x_y_width_height_top_left",
+        "registeredCanvas": [
+          1000,
+          1000
+        ],
+        "targetEye": [
+          680,
+          420
+        ],
+        "bodyRegistrationOffset": [
+          287,
+          261
+        ],
+        "opaqueBodyPixelsVerified": true,
+        "unoccludedTranslucentBodyPixelsVerified": true,
+        "fixedEyeRegionVerified": true,
+        "resized": false,
+        "rotated": false,
+        "poseWarped": false,
+        "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+        "bodySourceRegistration": {
+          "report": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.registration.json",
+          "frame": 6,
+          "sourceRect": [
+            1069,
+            368,
+            1604,
+            735
+          ],
+          "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+          "sourceEyeInCell": [
+            393,
+            159
+          ],
+          "translatedBy": [
+            287,
+            261
+          ],
+          "eyeSelection": "visually checked dark pupil component center",
+          "sourceCellEdgeMaxAlpha": 1,
+          "sourceCellMinMargin": 0.07476635514018691,
+          "bodyBBoxRegistered": [
+            327,
+            307,
+            743,
+            593
+          ]
+        }
+      },
+      "registeredAlphaBBox": [
+        286,
+        246,
+        743,
+        651
+      ],
+      "registeredMinMargin": 0.246,
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "sharedCanvas": [
+        1000,
+        1000
+      ],
+      "rootPixels": [
+        680,
+        420
+      ],
+      "eyePixels": [
+        680,
+        420
+      ],
+      "anchor": [
+        0.68,
+        0.42
+      ],
+      "uniformDisplayScale": 0.8629441624365483,
+      "bodyDisplayBox": [
+        340,
+        260
+      ],
+      "displaySize": [
+        862.9441624365483,
+        862.9441624365483
+      ],
+      "animation": {
+        "id": "35-longwang/enrage-coop",
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "durationsMs": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "root": [
+          0.68,
+          0.42
+        ],
+        "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+        "sourcePixelsNeverResampled": true,
+        "loopPlaybackStatus": "animated_review_preview_exported",
+        "unityPlaybackStatus": "outside_this_art_delivery",
+        "releaseReady": false,
+        "phase": 6,
+        "durationMs": 125
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-07",
+      "name": "龙王海龙共斗怒态 8/8",
+      "file": "assets/animations/35-longwang/enrage-coop/frame-07.png",
+      "sha256": "58f405d3df8e11736ce56bec64a1312377c7dd259ebf52f9ced481d564b2a534",
+      "width": 1000,
+      "height": 1000,
+      "format": "RGBA PNG",
+      "derivedAt": "2026-11-28T22:41:19-05:00",
+      "derivedFrom": [
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png",
+          "sha256": "e8eb61ad7d4dc00059d890e54a8c3b228e68c3cbd6c81bac585df245ac3acd3c",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.png.generation.json"
+        },
+        {
+          "file": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png",
+          "sha256": "8f5067c87849e2449856366c39f46f76cc3f8eacbbf88bedb73e462af104413b",
+          "generationRecord": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-accents.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "registered_body_alpha_over_authored_behind_body_fx",
+        "sourceRect": [
+          3000,
+          1000,
+          1000,
+          1000
+        ],
+        "sourceRectConvention": "x_y_width_height_top_left",
+        "registeredCanvas": [
+          1000,
+          1000
+        ],
+        "targetEye": [
+          680,
+          420
+        ],
+        "bodyRegistrationOffset": [
+          288,
+          261
+        ],
+        "opaqueBodyPixelsVerified": true,
+        "unoccludedTranslucentBodyPixelsVerified": true,
+        "fixedEyeRegionVerified": true,
+        "resized": false,
+        "rotated": false,
+        "poseWarped": false,
+        "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+        "bodySourceRegistration": {
+          "report": "designs/motion-frames-v1/35-longwang/enrage-coop/enrage-coop-motion.registration.json",
+          "frame": 7,
+          "sourceRect": [
+            1604,
+            368,
+            2138,
+            735
+          ],
+          "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+          "sourceEyeInCell": [
+            392,
+            159
+          ],
+          "translatedBy": [
+            288,
+            261
+          ],
+          "eyeSelection": "visually checked dark pupil component center",
+          "sourceCellEdgeMaxAlpha": 1,
+          "sourceCellMinMargin": 0.10861423220973783,
+          "bodyBBoxRegistered": [
+            346,
+            307,
+            746,
+            587
+          ]
+        }
+      },
+      "registeredAlphaBBox": [
+        287,
+        241,
+        746,
+        648
+      ],
+      "registeredMinMargin": 0.241,
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "sharedCanvas": [
+        1000,
+        1000
+      ],
+      "rootPixels": [
+        680,
+        420
+      ],
+      "eyePixels": [
+        680,
+        420
+      ],
+      "anchor": [
+        0.68,
+        0.42
+      ],
+      "uniformDisplayScale": 0.8629441624365483,
+      "bodyDisplayBox": [
+        340,
+        260
+      ],
+      "displaySize": [
+        862.9441624365483,
+        862.9441624365483
+      ],
+      "animation": {
+        "id": "35-longwang/enrage-coop",
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "durationsMs": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "root": [
+          0.68,
+          0.42
+        ],
+        "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+        "sourcePixelsNeverResampled": true,
+        "loopPlaybackStatus": "animated_review_preview_exported",
+        "unityPlaybackStatus": "outside_this_art_delivery",
+        "releaseReady": false,
+        "phase": 7,
+        "durationMs": 125
+      }
+    }
+  ],
+  "animation": {
+    "id": "35-longwang/enrage-coop",
+    "frames": 8,
+    "fps": 8,
+    "loop": true,
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "durationsMs": [
+      125,
+      125,
+      125,
+      125,
+      125,
+      125,
+      125,
+      125
+    ],
+    "root": [
+      0.68,
+      0.42
+    ],
+    "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+    "sourcePixelsNeverResampled": true,
+    "loopPlaybackStatus": "animated_review_preview_exported",
+    "unityPlaybackStatus": "outside_this_art_delivery",
+    "releaseReady": false
+  },
+  "sharedCanvas": [
+    1000,
+    1000
+  ],
+  "rootPixels": [
+    680,
+    420
+  ],
+  "eyePixels": [
+    680,
+    420
+  ],
+  "anchor": [
+    0.68,
+    0.42
+  ],
+  "uniformDisplayScale": 0.8629441624365483,
+  "bodyDisplayBox": [
+    340,
+    260
+  ],
+  "displaySize": [
+    862.9441624365483,
+    862.9441624365483
+  ],
+  "unityPivotNormalizedBottomLeft": [
+    0.68,
+    0.58
+  ],
+  "warnings": [
+    {
+      "id": "raw_nominal_source_margin_lt_12pct",
+      "frame": 0,
+      "sourceMinMargin": 0.10054347826086957,
+      "sourceCellEdgeMaxAlpha": 1
+    },
+    {
+      "id": "raw_nominal_source_margin_lt_12pct",
+      "frame": 1,
+      "sourceMinMargin": 0.10869565217391304,
+      "sourceCellEdgeMaxAlpha": 1
+    },
+    {
+      "id": "raw_nominal_source_margin_lt_12pct",
+      "frame": 2,
+      "sourceMinMargin": 0.02717391304347826,
+      "sourceCellEdgeMaxAlpha": 1
+    },
+    {
+      "id": "raw_nominal_source_margin_lt_12pct",
+      "frame": 3,
+      "sourceMinMargin": 0.09737827715355805,
+      "sourceCellEdgeMaxAlpha": 1
+    },
+    {
+      "id": "raw_nominal_source_margin_lt_12pct",
+      "frame": 4,
+      "sourceMinMargin": 0.033707865168539325,
+      "sourceCellEdgeMaxAlpha": 1
+    },
+    {
+      "id": "raw_nominal_source_margin_lt_12pct",
+      "frame": 5,
+      "sourceMinMargin": 0.056074766355140186,
+      "sourceCellEdgeMaxAlpha": 1
+    },
+    {
+      "id": "raw_nominal_source_margin_lt_12pct",
+      "frame": 6,
+      "sourceMinMargin": 0.07476635514018691,
+      "sourceCellEdgeMaxAlpha": 1
+    },
+    {
+      "id": "raw_nominal_source_margin_lt_12pct",
+      "frame": 7,
+      "sourceMinMargin": 0.10861423220973783,
+      "sourceCellEdgeMaxAlpha": 1
+    }
+  ],
+  "contactSheets": [
+    "docs/acceptance/motion-coop-v1/boss-enrage-coop-dark.jpg",
+    "docs/acceptance/motion-coop-v1/boss-enrage-coop-light.jpg",
+    "docs/acceptance/motion-coop-v1/boss-enrage-coop-registration.jpg"
+  ],
+  "reviewLoop": "docs/acceptance/motion-coop-v1/35-longwang-enrage-coop.webp",
+  "qa": {
+    "distinctFrameSHA256": 8,
+    "minimumTransparentMargin": 0.238,
+    "registeredMarginStatus": "pass_12pct",
+    "nativeOpaqueBodyPixelsMatchReference": true,
+    "nativeUnoccludedBodyPixelsMatchReference": true,
+    "registeredEyeNeighborhoodMatchesReference": true,
+    "sourceBodyAlphaNeverDecreased": true,
+    "nonzeroRGBInZeroAlpha": 0,
+    "artReview": "pending_user_visual_review"
+  },
+  "status": "candidate_pending_user_visual_review",
+  "releaseReady": false
+}

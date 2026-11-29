@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/ice-frost-screen",
+  "name": "冰封全屏结霜边框叠层",
+  "file": "assets/ui/multiplayer-v1/ice-frost-screen.png",
+  "sha256": "e778cf80b99ef563e13bd5908d9fa65db521c4f32acbedec8321100ec5eb121e",
+  "width": 1920,
+  "height": 1080,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/ice-frost-screen.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/freeze-perimeter.png",
+      "sha256": "c3cdf5956a6429d7f35c20a8ade2e20b0b5a6b6ec962454093bcc491650469ec",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/freeze-perimeter.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "pixel_preserving_perimeter_registration_and_inner_alpha_feather",
+    "sourceSize": [
+      1672,
+      941
+    ],
+    "insertedColumns": [
+      [
+        550,
+        124
+      ],
+      [
+        1122,
+        124
+      ]
+    ],
+    "insertedRows": [
+      [
+        310,
+        69
+      ],
+      [
+        616,
+        70
+      ]
+    ],
+    "resized": false,
+    "upscaled": false,
+    "alphaCleanup": "feather tiny edge wisps near row 616 and fade toward the central clear rectangle"
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    1920,
+    1080
+  ],
+  "logicalRoot": [
+    960.0,
+    540.0
+  ],
+  "displaySize": [
+    1920,
+    1080
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "edgeAlphaMax": 252,
+    "transparentBorderPx": 0,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "onscreen perimeter bleed"
+  },
+  "centerAlphaMax": 0,
+  "centerTransparentRect": [
+    192,
+    108,
+    1728,
+    972
+  ],
+  "layer": "screen_edge"
+}

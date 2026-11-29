@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+  "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+  "width": 1261,
+  "height": 1247,
+  "format": "RGBA PNG",
+  "generatedAt": "2026-11-28T22:39:55-05:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-2ced2de3-72d5-4b3d-869b-ac467d21377a",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "The tool did not disclose actual model or quality.",
+  "prompt": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved Daoist jade, ivory and gilded UI style"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved chibi multiplayer UI materials and ornament"
+    }
+  ],
+  "evidence": {
+    "request": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.request.json",
+    "receipt": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.receipt.json"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

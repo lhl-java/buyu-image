@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/seat-self-badge",
+  "name": "本机“我”身份角标底图",
+  "file": "assets/ui/multiplayer-v1/seat-self-badge.png",
+  "sha256": "d12eb2359bf5bcc10a32e225c9e59110a883dfc3f6e7ca3280ffd80a26edba97",
+  "width": 545,
+  "height": 145,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/seat-self-badge.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+      "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_padding",
+    "sourceRect": [
+      366,
+      1087,
+      887,
+      1208
+    ],
+    "padding": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "resized": false,
+    "upscaled": false,
+    "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    545,
+    145
+  ],
+  "logicalRoot": [
+    272.5,
+    72.5
+  ],
+  "displaySize": [
+    120,
+    32
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      17,
+      16,
+      528,
+      128
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 16,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "contentRect": [
+    114,
+    38,
+    432,
+    105
+  ],
+  "textAlign": "center",
+  "dynamicLabels": [
+    "我"
+  ]
+}

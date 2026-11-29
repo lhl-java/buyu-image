@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+  "sha256": "96ab215eca301f09230d68029a72898311fddba0513bd6700ae12e3142a7217e",
+  "generatedAt": "2026-11-29T03:34:24.131090+00:00",
+  "width": 1536,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "assets/icons/bullet.png",
+      "designs/production-v1/cannon-parts-1/cannon-parts-1.png",
+      "designs/production-v1/cannon-parts-2/cannon-parts-2.png",
+      "designs/mail-ui-v1/01-mail-event.png",
+      "designs/team-ui-v2/team-ui-v2.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主工具未提供可选型号或质量，本次返回未披露实际值。",
+  "evidence": {
+    "toolResult": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.tool-result.txt",
+    "sourceOutput": "exec-a7e282c5-2dcb-4314-9984-c1b2de4eae63.png",
+    "toolResultId": "exec-a7e282c5-2dcb-4314-9984-c1b2de4eae63",
+    "request": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.request.json"
+  },
+  "prompt": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.prompt.txt",
+  "references": [
+    {
+      "file": "assets/icons/bullet.png",
+      "sha256": "ad565b8de65cc69a986735cf3b18bdffa6bf6d756c8be2454d22fd14cdaf68ee",
+      "role": "现有灵气弹丸的亮头与拖尾"
+    },
+    {
+      "file": "designs/production-v1/cannon-parts-1/cannon-parts-1.png",
+      "sha256": "c7455e9365584a89f3e8771f96575a6a5f83171be179f1d55e5609da3c27e6a1",
+      "role": "原炮台主题、材质与配色"
+    },
+    {
+      "file": "designs/production-v1/cannon-parts-2/cannon-parts-2.png",
+      "sha256": "d65100cb98ea0dda3bca4cd86aaec7710747cbae8da498273c62449013b270c3",
+      "role": "原炮台主题、材质与配色"
+    },
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "已采用道家 Q 版项目风格"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "已采用道家 Q 版项目风格"
+    }
+  ],
+  "status": "art_qa_pending_user_review"
+}

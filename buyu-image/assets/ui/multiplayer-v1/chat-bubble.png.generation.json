@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/chat-bubble",
+  "name": "同桌喊话聊天气泡底框",
+  "file": "assets/ui/multiplayer-v1/chat-bubble.png",
+  "sha256": "50325a2370e206a1a2350a1ca3233eab15ff26c0be161dd857b3e46c35468774",
+  "width": 1069,
+  "height": 238,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/chat-bubble.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+      "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_padding",
+    "sourceRect": [
+      102,
+      829,
+      1151,
+      1047
+    ],
+    "padding": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "resized": false,
+    "upscaled": false,
+    "alphaCleanup": "Alpha <=3 zeroed; isolated alpha fragments farther than 2 px from silhouette removed."
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    1069,
+    238
+  ],
+  "logicalRoot": [
+    534.5,
+    119.0
+  ],
+  "displaySize": [
+    321,
+    71
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      15,
+      15,
+      1055,
+      223
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 14,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "nineSlice": [
+    583,
+    65,
+    115,
+    62
+  ],
+  "contentRect": [
+    76,
+    62,
+    989,
+    147
+  ],
+  "textAlign": "left",
+  "nineSliceCoordinateSystem": "source_pixels_LTRB",
+  "nineSliceTip": "非对称切区，尾尖落在固定左下切块。建议边角缩放 0.3，最小宽 210 px，高 39 px。"
+}

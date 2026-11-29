@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/boss-health-fill",
+  "name": "Boss 血条填充条",
+  "file": "assets/ui/multiplayer-v1/boss-health-fill.png",
+  "sha256": "6792872eaa73cec127a07a3c021a70523208edf6eae68626125518a70b01f15f",
+  "width": 1248,
+  "height": 240,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/boss-health-fill.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/bar-fills.png",
+      "sha256": "436ce06b979da123268ac3e7e0b13ab0b21f392b4d188524e8ac06ded660afd8",
+      "nativeSize": [
+        2172,
+        724
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/bar-fills.png.generation.json"
+    },
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png",
+      "sha256": "10dd93e363d544e54614851460a547441c4cdb2b64ec6d59ce4614e3c47345c3",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/plaques-and-tracks.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "registered_downscale_to_channel",
+    "sourceRect": [
+      62,
+      203,
+      2110,
+      290
+    ],
+    "nativePieceAlphaBBox": [
+      2,
+      4,
+      2045,
+      84
+    ],
+    "targetSize": [
+      821,
+      36
+    ],
+    "canvasOffset": [
+      214,
+      134
+    ],
+    "resampler": "LANCZOS RGBA",
+    "resized": true,
+    "upscaled": false
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    1248,
+    240
+  ],
+  "logicalRoot": [
+    624.0,
+    120.0
+  ],
+  "displaySize": [
+    374,
+    72
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      214,
+      134,
+      1035,
+      169
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 71,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "fillRect": [
+    214,
+    134,
+    1035,
+    170
+  ],
+  "clipDirection": "left_to_right",
+  "sharedDisplayScale": 0.29967948717948717
+}

@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 1,
+  "id": "cannon-projectiles",
+  "source": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+  "sourceWidth": 1536,
+  "sourceHeight": 1024,
+  "output": "assets/cannons/projectiles",
+  "canvas": [
+    640,
+    640
+  ],
+  "anchor": [
+    0.5,
+    0.309375
+  ],
+  "anchorPixels": [
+    320,
+    198
+  ],
+  "displaySize": [
+    62,
+    62
+  ],
+  "coordinateSystem": "画布左上像素坐标。正 x 向右，正 y 向下。",
+  "status": "art_qa_pending_user_review",
+  "sourceGrid": {
+    "rows": 2,
+    "cols": 3,
+    "cells": [
+      {
+        "frame": 0,
+        "sourceRectLTRB": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "meets12PercentSourceMargin": false,
+        "boundsAlphaGt3": [
+          203,
+          41,
+          389,
+          512
+        ],
+        "marginsLTRB": [
+          203,
+          41,
+          123,
+          0
+        ],
+        "marginRatioLTRB": [
+          0.39648,
+          0.08008,
+          0.24023,
+          0.0
+        ],
+        "outerEdgeMaxAlpha": 6,
+        "maxAlpha": 253,
+        "transparentPixelCount": 156038,
+        "translucentPixelCount": 106106
+      },
+      {
+        "frame": 1,
+        "sourceRectLTRB": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "meets12PercentSourceMargin": false,
+        "boundsAlphaGt3": [
+          130,
+          31,
+          372,
+          512
+        ],
+        "marginsLTRB": [
+          130,
+          31,
+          140,
+          0
+        ],
+        "marginRatioLTRB": [
+          0.25391,
+          0.06055,
+          0.27344,
+          0.0
+        ],
+        "outerEdgeMaxAlpha": 13,
+        "maxAlpha": 253,
+        "transparentPixelCount": 119774,
+        "translucentPixelCount": 142370
+      },
+      {
+        "frame": 2,
+        "sourceRectLTRB": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "meets12PercentSourceMargin": false,
+        "boundsAlphaGt3": [
+          101,
+          31,
+          324,
+          512
+        ],
+        "marginsLTRB": [
+          101,
+          31,
+          188,
+          0
+        ],
+        "marginRatioLTRB": [
+          0.19727,
+          0.06055,
+          0.36719,
+          0.0
+        ],
+        "outerEdgeMaxAlpha": 5,
+        "maxAlpha": 253,
+        "transparentPixelCount": 122618,
+        "translucentPixelCount": 139526
+      },
+      {
+        "frame": 3,
+        "sourceRectLTRB": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "meets12PercentSourceMargin": false,
+        "boundsAlphaGt3": [
+          207,
+          0,
+          385,
+          441
+        ],
+        "marginsLTRB": [
+          207,
+          0,
+          127,
+          71
+        ],
+        "marginRatioLTRB": [
+          0.4043,
+          0.0,
+          0.24805,
+          0.13867
+        ],
+        "outerEdgeMaxAlpha": 7,
+        "maxAlpha": 253,
+        "transparentPixelCount": 159475,
+        "translucentPixelCount": 102669
+      },
+      {
+        "frame": 4,
+        "sourceRectLTRB": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "meets12PercentSourceMargin": false,
+        "boundsAlphaGt3": [
+          153,
+          0,
+          356,
+          442
+        ],
+        "marginsLTRB": [
+          153,
+          0,
+          156,
+          70
+        ],
+        "marginRatioLTRB": [
+          0.29883,
+          0.0,
+          0.30469,
+          0.13672
+        ],
+        "outerEdgeMaxAlpha": 16,
+        "maxAlpha": 253,
+        "transparentPixelCount": 141568,
+        "translucentPixelCount": 120576
+      },
+      {
+        "frame": 5,
+        "sourceRectLTRB": [
+          380,
+          48,
+          874,
+          1180
+        ],
+        "meets12PercentSourceMargin": false,
+        "boundsAlphaGt3": [
+          69,
+          67,
+          425,
+          1074
+        ],
+        "marginsLTRB": [
+          69,
+          67,
+          69,
+          58
+        ],
+        "marginRatioLTRB": [
+          0.13968,
+          0.05919,
+          0.13968,
+          0.05124
+        ],
+        "outerEdgeMaxAlpha": 1,
+        "maxAlpha": 255,
+        "transparentPixelCount": 374699,
+        "translucentPixelCount": 184332
+      }
+    ]
+  },
+  "review": {
+    "sourceMarginReference": 0.12,
+    "sourceMarginWarnings": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "outputEdgeAlphaMax": 0,
+    "outputMinMarginRatio": 0.125,
+    "distinctFrameHashes": 6
+  },
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "hulu",
+      "name": "葫芦炮",
+      "file": "assets/cannons/projectiles/hulu.png",
+      "sha256": "d35925186ee4cda3961210a31b1832c6216115760ac22b3225f05e581494d856",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+          "sha256": "96ab215eca301f09230d68029a72898311fddba0513bd6700ae12e3142a7217e",
+          "generationRecord": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          295,
+          153
+        ],
+        "offsetInExportCanvasPixels": [
+          25,
+          45
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 16,
+          "preserveAtOrAbove": 36,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.309375
+      ],
+      "anchorPixels": [
+        320,
+        198
+      ],
+      "displaySize": [
+        62,
+        62
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          237,
+          97,
+          404,
+          515
+        ],
+        "marginsLTRB": [
+          237,
+          97,
+          236,
+          125
+        ],
+        "marginRatioLTRB": [
+          0.37031,
+          0.15156,
+          0.36875,
+          0.19531
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 253,
+        "transparentPixelCount": 369067,
+        "translucentPixelCount": 40533
+      },
+      "forward": [
+        0,
+        -1
+      ],
+      "registrationSource": "config/cannon-registration.json",
+      "cannonId": "hulu",
+      "headAnchor": [
+        0.5,
+        0.309375
+      ],
+      "cannonMuzzlePixels": [
+        231,
+        50
+      ],
+      "selection": "selected",
+      "headAnchorNote": "弹头中轴上的画师登记点，归一化以左上为原点。"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "yunwen",
+      "name": "云纹炮",
+      "file": "assets/cannons/projectiles/yunwen.png",
+      "sha256": "97da591abd82bc0a7aa4c5e6a532cda3e835af208f1b03e5f7f88308add41c26",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+          "sha256": "96ab215eca301f09230d68029a72898311fddba0513bd6700ae12e3142a7217e",
+          "generationRecord": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          254,
+          150
+        ],
+        "offsetInExportCanvasPixels": [
+          66,
+          48
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 16,
+          "preserveAtOrAbove": 36,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.309375
+      ],
+      "anchorPixels": [
+        320,
+        198
+      ],
+      "displaySize": [
+        62,
+        62
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          211,
+          94,
+          423,
+          522
+        ],
+        "marginsLTRB": [
+          211,
+          94,
+          217,
+          118
+        ],
+        "marginRatioLTRB": [
+          0.32969,
+          0.14688,
+          0.33906,
+          0.18438
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 253,
+        "transparentPixelCount": 352815,
+        "translucentPixelCount": 56785
+      },
+      "forward": [
+        0,
+        -1
+      ],
+      "registrationSource": "config/cannon-registration.json",
+      "cannonId": "yunwen",
+      "headAnchor": [
+        0.5,
+        0.309375
+      ],
+      "cannonMuzzlePixels": [
+        204,
+        44
+      ],
+      "selection": "selected",
+      "headAnchorNote": "弹头中轴上的画师登记点，归一化以左上为原点。"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "lianhua",
+      "name": "莲华炮",
+      "file": "assets/cannons/projectiles/lianhua.png",
+      "sha256": "338ca850495b6cfd2d51d9916cfaa1e68a50f3377803de45e4bc131f13bf6b7e",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+          "sha256": "96ab215eca301f09230d68029a72898311fddba0513bd6700ae12e3142a7217e",
+          "generationRecord": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          215,
+          145
+        ],
+        "offsetInExportCanvasPixels": [
+          105,
+          53
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 16,
+          "preserveAtOrAbove": 36,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.309375
+      ],
+      "anchorPixels": [
+        320,
+        198
+      ],
+      "displaySize": [
+        62,
+        62
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          223,
+          102,
+          412,
+          531
+        ],
+        "marginsLTRB": [
+          223,
+          102,
+          228,
+          109
+        ],
+        "marginRatioLTRB": [
+          0.34844,
+          0.15937,
+          0.35625,
+          0.17031
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 253,
+        "transparentPixelCount": 356764,
+        "translucentPixelCount": 52836
+      },
+      "forward": [
+        0,
+        -1
+      ],
+      "registrationSource": "config/cannon-registration.json",
+      "cannonId": "lianhua",
+      "headAnchor": [
+        0.5,
+        0.309375
+      ],
+      "cannonMuzzlePixels": [
+        204,
+        49
+      ],
+      "selection": "selected",
+      "headAnchorNote": "弹头中轴上的画师登记点，归一化以左上为原点。"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "leizhen",
+      "name": "雷霆炮",
+      "file": "assets/cannons/projectiles/leizhen.png",
+      "sha256": "046fe776a65fa56028b46fade7d590c04e820d120619344f84a7efb496dee6c4",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+          "sha256": "96ab215eca301f09230d68029a72898311fddba0513bd6700ae12e3142a7217e",
+          "generationRecord": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          294,
+          111
+        ],
+        "offsetInExportCanvasPixels": [
+          26,
+          87
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 16,
+          "preserveAtOrAbove": 36,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.309375
+      ],
+      "anchorPixels": [
+        320,
+        198
+      ],
+      "displaySize": [
+        62,
+        62
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          245,
+          95,
+          399,
+          517
+        ],
+        "marginsLTRB": [
+          245,
+          95,
+          241,
+          123
+        ],
+        "marginRatioLTRB": [
+          0.38281,
+          0.14844,
+          0.37656,
+          0.19219
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 253,
+        "transparentPixelCount": 370798,
+        "translucentPixelCount": 38802
+      },
+      "forward": [
+        0,
+        -1
+      ],
+      "registrationSource": "config/cannon-registration.json",
+      "cannonId": "leizhen",
+      "headAnchor": [
+        0.5,
+        0.309375
+      ],
+      "cannonMuzzlePixels": [
+        267,
+        34
+      ],
+      "selection": "selected",
+      "headAnchorNote": "弹头中轴上的画师登记点，归一化以左上为原点。"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hanjing",
+      "name": "玄冰炮",
+      "file": "assets/cannons/projectiles/hanjing.png",
+      "sha256": "294c761417b1f831339f1e93e553db7a63ef334c509a3e7e7fc30ca7ebae6d36",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+          "sha256": "96ab215eca301f09230d68029a72898311fddba0513bd6700ae12e3142a7217e",
+          "generationRecord": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "sourceCellSize": [
+          512,
+          512
+        ],
+        "sourcePointInCellPixels": [
+          254,
+          120
+        ],
+        "offsetInExportCanvasPixels": [
+          66,
+          78
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 16,
+          "preserveAtOrAbove": 36,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": false,
+        "resample": null,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.309375
+      ],
+      "anchorPixels": [
+        320,
+        198
+      ],
+      "displaySize": [
+        62,
+        62
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          233,
+          80,
+          409,
+          510
+        ],
+        "marginsLTRB": [
+          233,
+          80,
+          231,
+          130
+        ],
+        "marginRatioLTRB": [
+          0.36406,
+          0.125,
+          0.36094,
+          0.20312
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 253,
+        "transparentPixelCount": 365048,
+        "translucentPixelCount": 44552
+      },
+      "forward": [
+        0,
+        -1
+      ],
+      "registrationSource": "config/cannon-registration.json",
+      "cannonId": "hanjing",
+      "headAnchor": [
+        0.5,
+        0.309375
+      ],
+      "cannonMuzzlePixels": [
+        256,
+        36
+      ],
+      "selection": "selected",
+      "headAnchorNote": "弹头中轴上的画师登记点，归一化以左上为原点。"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "longyu",
+      "name": "龙吟炮",
+      "file": "assets/cannons/projectiles/longyu.png",
+      "sha256": "e63bdac39f95069df43983f43dd23013a79bb0da38aa7ae3fea860134389a3f9",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "nativeSource": "designs/multiplayer-v1/longyu-projectile/longyu-projectile.png",
+      "derivedFrom": [
+        {
+          "file": "designs/multiplayer-v1/longyu-projectile/longyu-projectile.png",
+          "sha256": "48933f01432461e638089ec2688e2346f3414c16bcea5f18e3fb638a16175a7a",
+          "generationRecord": "designs/multiplayer-v1/longyu-projectile/longyu-projectile.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_cell_crop_integer_registration",
+        "sourceRectLTRB": [
+          380,
+          48,
+          874,
+          1180
+        ],
+        "sourceCellSize": [
+          494,
+          1132
+        ],
+        "sourcePointInCellPixels": [
+          247,
+          257
+        ],
+        "offsetInExportCanvasPixels": [
+          217,
+          91
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 16,
+          "preserveAtOrAbove": 36,
+          "rgbaZeroAtAlphaZero": true,
+          "frameOpacity": 1,
+          "localMatte": null
+        },
+        "resized": true,
+        "resample": {
+          "scale": 0.4166666666666667,
+          "filter": "premultiplied Lanczos"
+        },
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.309375
+      ],
+      "anchorPixels": [
+        320,
+        198
+      ],
+      "displaySize": [
+        62,
+        62
+      ],
+      "status": "art_qa_pending_user_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "qa": {
+        "boundsAlphaGt3": [
+          246,
+          119,
+          394,
+          533
+        ],
+        "marginsLTRB": [
+          246,
+          119,
+          246,
+          107
+        ],
+        "marginRatioLTRB": [
+          0.38438,
+          0.18594,
+          0.38438,
+          0.16719
+        ],
+        "outerEdgeMaxAlpha": 0,
+        "maxAlpha": 255,
+        "transparentPixelCount": 381491,
+        "translucentPixelCount": 27610
+      },
+      "forward": [
+        0,
+        -1
+      ],
+      "registrationSource": "config/cannon-registration.json",
+      "cannonId": "longyu",
+      "headAnchor": [
+        0.5,
+        0.309375
+      ],
+      "cannonMuzzlePixels": [
+        240,
+        36
+      ],
+      "selection": "forward-facing replacement",
+      "headAnchorNote": "弹头中轴上的画师登记点，归一化以左上为原点。"
+    }
+  ]
+}

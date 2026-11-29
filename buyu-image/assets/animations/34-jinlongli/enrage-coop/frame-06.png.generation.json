@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-06",
+  "name": "金龙锦鲤共斗怒态 7/8",
+  "file": "assets/animations/34-jinlongli/enrage-coop/frame-06.png",
+  "sha256": "2b57cea431f4366ca9e15b6eeabe19a7027e756b0e7639a3b661923566268eaf",
+  "width": 1000,
+  "height": 1000,
+  "format": "RGBA PNG",
+  "derivedAt": "2026-11-28T22:41:19-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/motion-frames-v1/34-jinlongli/enrage-coop/enrage-coop-motion.png",
+      "sha256": "ca8328c73265a7f98c8d0ade8e690da5983180c51f7193b1da87fd207df67cc7",
+      "generationRecord": "designs/motion-frames-v1/34-jinlongli/enrage-coop/enrage-coop-motion.png.generation.json"
+    },
+    {
+      "file": "designs/motion-frames-v1/34-jinlongli/enrage-coop/enrage-coop-accents.png",
+      "sha256": "967bb2538be1808d9a94e95fa29dbf299a50503c323048568c62cdf8a3b608a3",
+      "generationRecord": "designs/motion-frames-v1/34-jinlongli/enrage-coop/enrage-coop-accents.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "registered_body_alpha_over_authored_behind_body_fx",
+    "sourceRect": [
+      2000,
+      1000,
+      1000,
+      1000
+    ],
+    "sourceRectConvention": "x_y_width_height_top_left",
+    "registeredCanvas": [
+      1000,
+      1000
+    ],
+    "targetEye": [
+      680,
+      420
+    ],
+    "bodyRegistrationOffset": [
+      274,
+      269
+    ],
+    "opaqueBodyPixelsVerified": true,
+    "unoccludedTranslucentBodyPixelsVerified": true,
+    "fixedEyeRegionVerified": true,
+    "resized": false,
+    "rotated": false,
+    "poseWarped": false,
+    "alphaCleanup": "新绘特效的 alpha<=3 归零并清理完全透明像素的RGB；角色前景不重采样。",
+    "bodySourceRegistration": {
+      "report": "designs/motion-frames-v1/34-jinlongli/enrage-coop/enrage-coop-motion.registration.json",
+      "frame": 6,
+      "sourceRect": [
+        1069,
+        368,
+        1604,
+        736
+      ],
+      "sourceRectConvention": "x_min_y_min_x_max_y_max_top_left",
+      "sourceEyeInCell": [
+        406,
+        151
+      ],
+      "translatedBy": [
+        274,
+        269
+      ],
+      "eyeSelection": "visually checked dark pupil component center",
+      "sourceCellEdgeMaxAlpha": 1,
+      "sourceCellMinMargin": 0.06355140186915888,
+      "bodyBBoxRegistered": [
+        308,
+        309,
+        741,
+        592
+      ]
+    }
+  },
+  "registeredAlphaBBox": [
+    283,
+    250,
+    741,
+    636
+  ],
+  "registeredMinMargin": 0.25,
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "sharedCanvas": [
+    1000,
+    1000
+  ],
+  "rootPixels": [
+    680,
+    420
+  ],
+  "eyePixels": [
+    680,
+    420
+  ],
+  "anchor": [
+    0.68,
+    0.42
+  ],
+  "uniformDisplayScale": 0.8192771084337349,
+  "bodyDisplayBox": [
+    340,
+    260
+  ],
+  "displaySize": [
+    819.277108433735,
+    819.277108433735
+  ],
+  "animation": {
+    "id": "34-jinlongli/enrage-coop",
+    "frames": 8,
+    "fps": 8,
+    "loop": true,
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "durationsMs": [
+      125,
+      125,
+      125,
+      125,
+      125,
+      125,
+      125,
+      125
+    ],
+    "root": [
+      0.68,
+      0.42
+    ],
+    "sourceRoute": "builtin_native_sheet_and_local_authored_fx",
+    "sourcePixelsNeverResampled": true,
+    "loopPlaybackStatus": "animated_review_preview_exported",
+    "unityPlaybackStatus": "outside_this_art_delivery",
+    "releaseReady": false,
+    "phase": 6,
+    "durationMs": 125
+  }
+}

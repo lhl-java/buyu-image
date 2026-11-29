@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "file": "docs/acceptance/multiplayer-v1/ice-frost-in-context.jpg",
+  "sha256": "f6f79f92fad553d7067d506f857eeb5bc8188c0264e82300c575c137c0d9001c",
+  "derivedAt": "2026-11-29T00:26:50-05:00",
+  "width": 1920,
+  "height": 1080,
+  "format": "JPEG",
+  "tool": "Pillow",
+  "route": "local_review_composite",
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": {
+    "type": "review_fullscreen_overlay_composite",
+    "frameCount": 1
+  },
+  "derivedFrom": [
+    {
+      "file": "assets/ui/multiplayer-v1/ice-frost-screen.png",
+      "sha256": "e778cf80b99ef563e13bd5908d9fa65db521c4f32acbedec8321100ec5eb121e"
+    },
+    {
+      "file": "assets/scenes/scene-shallow/scene-shallow.png",
+      "sha256": "24c82f5ec6389d8458246dae95bf7c594b8f2604a4c130012a70ccb5e1e9fd57"
+    }
+  ],
+  "status": "candidate_pending_user_visual_review"
+}

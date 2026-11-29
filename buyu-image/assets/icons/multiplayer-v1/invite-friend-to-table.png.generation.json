@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "icons/multiplayer-v1/invite-friend-to-table",
+  "localId": "invite-friend-to-table",
+  "category": "icons",
+  "multiplayerGroup": "status",
+  "name": "邀请好友同桌",
+  "file": "assets/icons/multiplayer-v1/invite-friend-to-table.png",
+  "generationRecord": "assets/icons/multiplayer-v1/invite-friend-to-table.png.generation.json",
+  "sha256": "6a475a28a6da59338f044b4a9d36b051b95ea3b239f71cdd9704eb99bb205773",
+  "generatedAt": "2026-11-28T22:29:27.967900-05:00",
+  "width": 640,
+  "height": 640,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+      "sha256": "f719acb1b321f39b619e4a28d2f737548bb4bbe0f3486203cd518831ddfaaf5a",
+      "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_and_integer_register",
+    "grid": {
+      "rows": 1,
+      "cols": 3,
+      "index": 2
+    },
+    "sourceRect": [
+      1572,
+      145,
+      2057,
+      611
+    ],
+    "sourceRectFormat": "left_top_right_bottom_exclusive",
+    "nativeContentSize": [
+      485,
+      466
+    ],
+    "drawOffset": [
+      77,
+      86
+    ],
+    "alphaCleanup": "Alpha <=3 set to zero; every RGBA pixel with Alpha >3 preserved",
+    "resized": false,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "rootPixels": [
+    320,
+    320
+  ],
+  "displaySize": [
+    42,
+    42
+  ],
+  "registeredAlphaBBox": [
+    77,
+    86,
+    562,
+    552
+  ],
+  "registeredMinMargin": 77,
+  "technicalQa": {
+    "trueAlpha": true,
+    "allFourRuntimeEdgesTransparent": true,
+    "sourceCellEdgeMaxAllowedAlpha": 3,
+    "nonzeroAlphaBbox": [
+      77,
+      86,
+      562,
+      552
+    ],
+    "sourceRGBAUnchangedWhereAlphaGt3": true
+  },
+  "status": "candidate_pending_user_visual_review",
+  "tool": "Pillow + NumPy",
+  "route": "derived_raster_slice",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+  "visualReview": {
+    "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+    "result": "agent_static_review_complete_user_approval_pending",
+    "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。双人轮廓与右下金色加号同时可见。"
+  }
+}

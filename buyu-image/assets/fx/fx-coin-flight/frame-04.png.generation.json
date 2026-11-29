@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-04",
+  "name": "frame-04",
+  "file": "assets/fx/fx-coin-flight/frame-04.png",
+  "sha256": "228a3981e234155bb53d26d4d821e2aa03977e2b47181b7ab113558df4a34591",
+  "width": 448,
+  "height": 448,
+  "format": "RGBA PNG",
+  "nativeSource": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png",
+  "derivedFrom": [
+    {
+      "file": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png",
+      "sha256": "6338d001849bc3d54b77b521e27c417b3122da2365f37745ac1f7c684d7d8291",
+      "generationRecord": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_cell_crop_integer_registration",
+    "sourceRectLTRB": [
+      0,
+      444,
+      444,
+      887
+    ],
+    "sourceCellSize": [
+      444,
+      443
+    ],
+    "sourcePointInCellPixels": [
+      222,
+      225
+    ],
+    "offsetInExportCanvasPixels": [
+      2,
+      -1
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 3,
+      "preserveAtOrAbove": 10,
+      "rgbaZeroAtAlphaZero": true,
+      "frameOpacity": 1,
+      "localMatte": null
+    },
+    "resized": false,
+    "resample": null,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    224,
+    224
+  ],
+  "displaySize": [
+    42,
+    42
+  ],
+  "status": "art_qa_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "qa": {
+    "boundsAlphaGt3": [
+      71,
+      71,
+      375,
+      379
+    ],
+    "marginsLTRB": [
+      71,
+      71,
+      73,
+      69
+    ],
+    "marginRatioLTRB": [
+      0.15848,
+      0.15848,
+      0.16295,
+      0.15402
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPixelCount": 132591,
+    "translucentPixelCount": 67920,
+    "enclosedTransparentApertures": 1
+  },
+  "animation": {
+    "frameIndex": 4,
+    "durationMs": 62.5,
+    "root": [
+      0.5,
+      0.5
+    ],
+    "loop": true,
+    "frames": 8
+  }
+}

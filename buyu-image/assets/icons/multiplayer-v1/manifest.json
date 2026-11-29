@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "id": "icons/multiplayer-v1",
+  "name": "同桌快捷战术表情与联机状态",
+  "status": "candidate_pending_user_visual_review",
+  "anchorCoordinateSystem": "normalized_top_left",
+  "groups": {
+    "status": {
+      "logicalCanvas": [
+        640,
+        640
+      ],
+      "logicalRoot": [
+        320,
+        320
+      ],
+      "displaySize": [
+        42,
+        42
+      ],
+      "source": {
+        "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+        "sha256": "f719acb1b321f39b619e4a28d2f737548bb4bbe0f3486203cd518831ddfaaf5a",
+        "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png.generation.json"
+      },
+      "items": [
+        "icons/multiplayer-v1/teammate-disconnected",
+        "icons/multiplayer-v1/host-leader",
+        "icons/multiplayer-v1/invite-friend-to-table"
+      ]
+    },
+    "tactical": {
+      "logicalCanvas": [
+        592,
+        592
+      ],
+      "logicalRoot": [
+        296,
+        296
+      ],
+      "displaySize": [
+        52,
+        52
+      ],
+      "source": {
+        "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+        "sha256": "cabce2d709f9dbdf6b65fd5173b81121bf9007b4644c03a7d6521b894aaca704",
+        "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png.generation.json"
+      },
+      "items": [
+        "icons/multiplayer-v1/tactic-focus-boss",
+        "icons/multiplayer-v1/tactic-freeze",
+        "icons/multiplayer-v1/tactic-thumbs-up",
+        "icons/multiplayer-v1/tactic-big-haul",
+        "icons/multiplayer-v1/tactic-thanks",
+        "icons/multiplayer-v1/tactic-hold"
+      ]
+    }
+  },
+  "assets": [
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/teammate-disconnected",
+      "localId": "teammate-disconnected",
+      "category": "icons",
+      "multiplayerGroup": "status",
+      "name": "队友断线标记",
+      "file": "assets/icons/multiplayer-v1/teammate-disconnected.png",
+      "generationRecord": "assets/icons/multiplayer-v1/teammate-disconnected.png.generation.json",
+      "sha256": "4e46f4ea73fdd3a71b831741151116eae082f087cff89e2279c3fbfd29002a52",
+      "generatedAt": "2026-11-28T22:29:27.967900-05:00",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+          "sha256": "f719acb1b321f39b619e4a28d2f737548bb4bbe0f3486203cd518831ddfaaf5a",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 1,
+          "cols": 3,
+          "index": 0
+        },
+        "sourceRect": [
+          103,
+          145,
+          598,
+          609
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          495,
+          464
+        ],
+        "drawOffset": [
+          72,
+          86
+        ],
+        "alphaCleanup": "Alpha <=3 set to zero; every RGBA pixel with Alpha >3 preserved",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        320,
+        320
+      ],
+      "displaySize": [
+        42,
+        42
+      ],
+      "registeredAlphaBBox": [
+        72,
+        86,
+        567,
+        550
+      ],
+      "registeredMinMargin": 72,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxAllowedAlpha": 3,
+        "nonzeroAlphaBbox": [
+          72,
+          86,
+          567,
+          550
+        ],
+        "sourceRGBAUnchangedWhereAlphaGt3": true
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。断开的双环以灰色圆徽和橙色故障记号区分。"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/host-leader",
+      "localId": "host-leader",
+      "category": "icons",
+      "multiplayerGroup": "status",
+      "name": "房主／队长徽记",
+      "file": "assets/icons/multiplayer-v1/host-leader.png",
+      "generationRecord": "assets/icons/multiplayer-v1/host-leader.png.generation.json",
+      "sha256": "e54181f6c9a87f89264e8af8f262d36e150f323324950de3168af29a34399911",
+      "generatedAt": "2026-11-28T22:29:27.967900-05:00",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+          "sha256": "f719acb1b321f39b619e4a28d2f737548bb4bbe0f3486203cd518831ddfaaf5a",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 1,
+          "cols": 3,
+          "index": 1
+        },
+        "sourceRect": [
+          855,
+          76,
+          1307,
+          609
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          452,
+          533
+        ],
+        "drawOffset": [
+          94,
+          17
+        ],
+        "alphaCleanup": "Alpha <=3 set to zero; every RGBA pixel with Alpha >3 preserved",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        320,
+        320
+      ],
+      "displaySize": [
+        42,
+        42
+      ],
+      "registeredAlphaBBox": [
+        94,
+        17,
+        546,
+        550
+      ],
+      "registeredMinMargin": 17,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxAllowedAlpha": 3,
+        "nonzeroAlphaBbox": [
+          94,
+          17,
+          546,
+          550
+        ],
+        "sourceRGBAUnchangedWhereAlphaGt3": true
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。带金冠的玉绿如意徽，同组圆徽主体按共同的 Y 轴放置。"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/invite-friend-to-table",
+      "localId": "invite-friend-to-table",
+      "category": "icons",
+      "multiplayerGroup": "status",
+      "name": "邀请好友同桌",
+      "file": "assets/icons/multiplayer-v1/invite-friend-to-table.png",
+      "generationRecord": "assets/icons/multiplayer-v1/invite-friend-to-table.png.generation.json",
+      "sha256": "6a475a28a6da59338f044b4a9d36b051b95ea3b239f71cdd9704eb99bb205773",
+      "generatedAt": "2026-11-28T22:29:27.967900-05:00",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+          "sha256": "f719acb1b321f39b619e4a28d2f737548bb4bbe0f3486203cd518831ddfaaf5a",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 1,
+          "cols": 3,
+          "index": 2
+        },
+        "sourceRect": [
+          1572,
+          145,
+          2057,
+          611
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          485,
+          466
+        ],
+        "drawOffset": [
+          77,
+          86
+        ],
+        "alphaCleanup": "Alpha <=3 set to zero; every RGBA pixel with Alpha >3 preserved",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        320,
+        320
+      ],
+      "displaySize": [
+        42,
+        42
+      ],
+      "registeredAlphaBBox": [
+        77,
+        86,
+        562,
+        552
+      ],
+      "registeredMinMargin": 77,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxAllowedAlpha": 3,
+        "nonzeroAlphaBbox": [
+          77,
+          86,
+          562,
+          552
+        ],
+        "sourceRGBAUnchangedWhereAlphaGt3": true
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。双人轮廓与右下金色加号同时可见。"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/tactic-focus-boss",
+      "localId": "tactic-focus-boss",
+      "category": "icons",
+      "multiplayerGroup": "tactical",
+      "name": "集火 Boss",
+      "file": "assets/icons/multiplayer-v1/tactic-focus-boss.png",
+      "generationRecord": "assets/icons/multiplayer-v1/tactic-focus-boss.png.generation.json",
+      "sha256": "7d9ef3300621eac1cf3ff84c5edefa366c18e3375870c3095f37f6d3ed706ab6",
+      "generatedAt": "2026-11-28T22:32:40.880104-05:00",
+      "width": 592,
+      "height": 592,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+          "sha256": "cabce2d709f9dbdf6b65fd5173b81121bf9007b4644c03a7d6521b894aaca704",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 2,
+          "cols": 3,
+          "index": 0
+        },
+        "sourceRect": [
+          25,
+          33,
+          510,
+          491
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          485,
+          458
+        ],
+        "drawOffset": [
+          53,
+          67
+        ],
+        "alphaCleanup": "名义分格线内侧 12px 内，有色光晕 Alpha<=32 线性退至零；其余 Alpha<=3 清零，Alpha>32 的 RGBA 保留原样。",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        296,
+        296
+      ],
+      "displaySize": [
+        52,
+        52
+      ],
+      "registeredAlphaBBox": [
+        53,
+        67,
+        538,
+        525
+      ],
+      "registeredMinMargin": 53,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxOriginalAlpha": 26,
+        "sourceCellEdgeMaxAllowedAlpha": 32,
+        "sourceGridBoundaryIncludedOnlySoftGlow": true,
+        "nonzeroAlphaBbox": [
+          53,
+          67,
+          538,
+          525
+        ],
+        "sourceRGBAUnchangedAboveAlpha": 32
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。红金瞄圈突出龙首，生气的表情与符号全幅可见。"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/tactic-freeze",
+      "localId": "tactic-freeze",
+      "category": "icons",
+      "multiplayerGroup": "tactical",
+      "name": "快放冰封",
+      "file": "assets/icons/multiplayer-v1/tactic-freeze.png",
+      "generationRecord": "assets/icons/multiplayer-v1/tactic-freeze.png.generation.json",
+      "sha256": "4df51f0bee227ba171b027c44254f16868780ab3eb08317e61c57a9437ba5fb5",
+      "generatedAt": "2026-11-28T22:32:40.880104-05:00",
+      "width": 592,
+      "height": 592,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+          "sha256": "cabce2d709f9dbdf6b65fd5173b81121bf9007b4644c03a7d6521b894aaca704",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 2,
+          "cols": 3,
+          "index": 1
+        },
+        "sourceRect": [
+          514,
+          61,
+          1021,
+          502
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          507,
+          441
+        ],
+        "drawOffset": [
+          42,
+          75
+        ],
+        "alphaCleanup": "名义分格线内侧 12px 内，有色光晕 Alpha<=32 线性退至零；其余 Alpha<=3 清零，Alpha>32 的 RGBA 保留原样。",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        296,
+        296
+      ],
+      "displaySize": [
+        52,
+        52
+      ],
+      "registeredAlphaBBox": [
+        42,
+        75,
+        549,
+        516
+      ],
+      "registeredMinMargin": 42,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxOriginalAlpha": 27,
+        "sourceCellEdgeMaxAllowedAlpha": 32,
+        "sourceGridBoundaryIncludedOnlySoftGlow": true,
+        "nonzeroAlphaBbox": [
+          42,
+          75,
+          549,
+          516
+        ],
+        "sourceRGBAUnchangedAboveAlpha": 32
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。蓝色冰棱、雪花和道童推掌在深浅底均清晰。"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/tactic-thumbs-up",
+      "localId": "tactic-thumbs-up",
+      "category": "icons",
+      "multiplayerGroup": "tactical",
+      "name": "漂亮点赞",
+      "file": "assets/icons/multiplayer-v1/tactic-thumbs-up.png",
+      "generationRecord": "assets/icons/multiplayer-v1/tactic-thumbs-up.png.generation.json",
+      "sha256": "1d213878cca39d9364a3bf9e8322b4bea496f6ac1768f80761921aa988d9ba6c",
+      "generatedAt": "2026-11-28T22:32:40.880104-05:00",
+      "width": 592,
+      "height": 592,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+          "sha256": "cabce2d709f9dbdf6b65fd5173b81121bf9007b4644c03a7d6521b894aaca704",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 2,
+          "cols": 3,
+          "index": 2
+        },
+        "sourceRect": [
+          1026,
+          58,
+          1471,
+          501
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          445,
+          443
+        ],
+        "drawOffset": [
+          73,
+          74
+        ],
+        "alphaCleanup": "名义分格线内侧 12px 内，有色光晕 Alpha<=32 线性退至零；其余 Alpha<=3 清零，Alpha>32 的 RGBA 保留原样。",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        296,
+        296
+      ],
+      "displaySize": [
+        52,
+        52
+      ],
+      "registeredAlphaBBox": [
+        73,
+        74,
+        518,
+        517
+      ],
+      "registeredMinMargin": 73,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxOriginalAlpha": 20,
+        "sourceCellEdgeMaxAllowedAlpha": 32,
+        "sourceGridBoundaryIncludedOnlySoftGlow": true,
+        "nonzeroAlphaBbox": [
+          73,
+          74,
+          518,
+          517
+        ],
+        "sourceRGBAUnchangedAboveAlpha": 32
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。道童眨眼，举起拇指，金色短线强化表情。"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/tactic-big-haul",
+      "localId": "tactic-big-haul",
+      "category": "icons",
+      "multiplayerGroup": "tactical",
+      "name": "哈哈大丰收",
+      "file": "assets/icons/multiplayer-v1/tactic-big-haul.png",
+      "generationRecord": "assets/icons/multiplayer-v1/tactic-big-haul.png.generation.json",
+      "sha256": "a609f14f6d3c2b44468bb2e353d49430b07f56e5c29d1421b9c2606a22e4f00e",
+      "generatedAt": "2026-11-28T22:32:40.880104-05:00",
+      "width": 592,
+      "height": 592,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+          "sha256": "cabce2d709f9dbdf6b65fd5173b81121bf9007b4644c03a7d6521b894aaca704",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 2,
+          "cols": 3,
+          "index": 3
+        },
+        "sourceRect": [
+          33,
+          523,
+          506,
+          960
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          473,
+          437
+        ],
+        "drawOffset": [
+          59,
+          77
+        ],
+        "alphaCleanup": "名义分格线内侧 12px 内，有色光晕 Alpha<=32 线性退至零；其余 Alpha<=3 清零，Alpha>32 的 RGBA 保留原样。",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        296,
+        296
+      ],
+      "displaySize": [
+        52,
+        52
+      ],
+      "registeredAlphaBBox": [
+        59,
+        77,
+        532,
+        514
+      ],
+      "registeredMinMargin": 59,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxOriginalAlpha": 7,
+        "sourceCellEdgeMaxAllowedAlpha": 32,
+        "sourceGridBoundaryIncludedOnlySoftGlow": true,
+        "nonzeroAlphaBbox": [
+          59,
+          77,
+          532,
+          514
+        ],
+        "sourceRGBAUnchangedAboveAlpha": 32
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。道童仰头笑，铜钱和钱袋完整。"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/tactic-thanks",
+      "localId": "tactic-thanks",
+      "category": "icons",
+      "multiplayerGroup": "tactical",
+      "name": "多谢道友",
+      "file": "assets/icons/multiplayer-v1/tactic-thanks.png",
+      "generationRecord": "assets/icons/multiplayer-v1/tactic-thanks.png.generation.json",
+      "sha256": "673cdbdd53294f2c0fe003092ca29e43ea68a5f43096d7bf9c884d177a99612c",
+      "generatedAt": "2026-11-28T22:32:40.880104-05:00",
+      "width": 592,
+      "height": 592,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+          "sha256": "cabce2d709f9dbdf6b65fd5173b81121bf9007b4644c03a7d6521b894aaca704",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 2,
+          "cols": 3,
+          "index": 4
+        },
+        "sourceRect": [
+          519,
+          523,
+          1018,
+          960
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          499,
+          437
+        ],
+        "drawOffset": [
+          46,
+          77
+        ],
+        "alphaCleanup": "名义分格线内侧 12px 内，有色光晕 Alpha<=32 线性退至零；其余 Alpha<=3 清零，Alpha>32 的 RGBA 保留原样。",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        296,
+        296
+      ],
+      "displaySize": [
+        52,
+        52
+      ],
+      "registeredAlphaBBox": [
+        46,
+        77,
+        545,
+        514
+      ],
+      "registeredMinMargin": 46,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxOriginalAlpha": 12,
+        "sourceCellEdgeMaxAllowedAlpha": 32,
+        "sourceGridBoundaryIncludedOnlySoftGlow": true,
+        "nonzeroAlphaBbox": [
+          46,
+          77,
+          545,
+          514
+        ],
+        "sourceRGBAUnchangedAboveAlpha": 32
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。微笑道童在胸前合掌，表情与暖色小星完整。"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "icons/multiplayer-v1/tactic-hold",
+      "localId": "tactic-hold",
+      "category": "icons",
+      "multiplayerGroup": "tactical",
+      "name": "稳住",
+      "file": "assets/icons/multiplayer-v1/tactic-hold.png",
+      "generationRecord": "assets/icons/multiplayer-v1/tactic-hold.png.generation.json",
+      "sha256": "2339edc10dce332e81c4e7723dc7da4cc61475b14d1eea7cae86eaa5ac0347cb",
+      "generatedAt": "2026-11-28T22:32:40.880104-05:00",
+      "width": 592,
+      "height": 592,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png",
+          "sha256": "cabce2d709f9dbdf6b65fd5173b81121bf9007b4644c03a7d6521b894aaca704",
+          "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-tactical-3x2.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_and_integer_register",
+        "grid": {
+          "rows": 2,
+          "cols": 3,
+          "index": 5
+        },
+        "sourceRect": [
+          1027,
+          523,
+          1505,
+          960
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          478,
+          437
+        ],
+        "drawOffset": [
+          57,
+          77
+        ],
+        "alphaCleanup": "名义分格线内侧 12px 内，有色光晕 Alpha<=32 线性退至零；其余 Alpha<=3 清零，Alpha>32 的 RGBA 保留原样。",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        296,
+        296
+      ],
+      "displaySize": [
+        52,
+        52
+      ],
+      "registeredAlphaBBox": [
+        57,
+        77,
+        535,
+        514
+      ],
+      "registeredMinMargin": 57,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "sourceCellEdgeMaxOriginalAlpha": 13,
+        "sourceCellEdgeMaxAllowedAlpha": 32,
+        "sourceGridBoundaryIncludedOnlySoftGlow": true,
+        "nonzeroAlphaBbox": [
+          57,
+          77,
+          535,
+          514
+        ],
+        "sourceRGBAUnchangedAboveAlpha": 32
+      },
+      "status": "candidate_pending_user_visual_review",
+      "tool": "Pillow + NumPy",
+      "route": "derived_raster_slice",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "请参阅源表逐图记录；本切片未发起新模型调用。",
+      "visualReview": {
+        "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+        "result": "agent_static_review_complete_user_approval_pending",
+        "notes": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。道童神情坚定，止手和玉绿太极符可分辨。"
+      }
+    }
+  ],
+  "visualReview": {
+    "reviewedAt": "2026-11-28T23:08:37.943366-05:00",
+    "summary": "已目视原生表、象牙浅底、深青底，以及约 42px／52px 的显示样本。",
+    "runtimeIntegrationVerified": false
+  }
+}

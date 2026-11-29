@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/motion-frames-v1/36-xuanjing/enrage-coop/enrage-coop-motion.png",
+  "generatedAt": "2026-11-28T22:39:20-05:00",
+  "sha256": "83a63b09cc87faf5f985cc2fd5aab6dbd326e8d49336a9e3fecb7ffa0b7e9b0d",
+  "width": 2135,
+  "height": 737,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "evidence": {
+    "toolResult": "designs/motion-frames-v1/36-xuanjing/enrage-coop/enrage-coop-motion.tool-result.txt",
+    "toolResultId": "exec-b0d8d7b3-7b4c-4ce4-ace1-687b5e5d6e64",
+    "request": "designs/motion-frames-v1/36-xuanjing/enrage-coop/enrage-coop-motion.request.json",
+    "nativeCellGrid": [
+      4,
+      2
+    ]
+  },
+  "prompt": "designs/motion-frames-v1/36-xuanjing/enrage-coop/enrage-coop-motion.prompt.txt",
+  "references": [
+    {
+      "file": "designs/motion-frames-v1/36-xuanjing/enrage/enrage-a-v1.png",
+      "sha256": "f03ddaf6b315ea2d5c7c5051cb673e6bb914243ec955132f494adce308d5c438",
+      "role": "accepted registered action source, identity and geometry"
+    },
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "approved Q Daoist art direction"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "approved Q Daoist art direction"
+    }
+  ],
+  "unverifiedReason": "工具未提供 model/quality 选择与回执。",
+  "status": "candidate_pending_user_visual_review"
+}

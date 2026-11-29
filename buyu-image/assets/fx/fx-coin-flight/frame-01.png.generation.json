@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-01",
+  "name": "frame-01",
+  "file": "assets/fx/fx-coin-flight/frame-01.png",
+  "sha256": "e0c253b5daa3a1be93a916451014c1053c0fa7d7aa4e4de4d27b0475e7c31eb8",
+  "width": 448,
+  "height": 448,
+  "format": "RGBA PNG",
+  "nativeSource": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png",
+  "derivedFrom": [
+    {
+      "file": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png",
+      "sha256": "6338d001849bc3d54b77b521e27c417b3122da2365f37745ac1f7c684d7d8291",
+      "generationRecord": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_cell_crop_integer_registration",
+    "sourceRectLTRB": [
+      444,
+      0,
+      887,
+      444
+    ],
+    "sourceCellSize": [
+      443,
+      444
+    ],
+    "sourcePointInCellPixels": [
+      222,
+      224
+    ],
+    "offsetInExportCanvasPixels": [
+      2,
+      0
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 3,
+      "preserveAtOrAbove": 10,
+      "rgbaZeroAtAlphaZero": true,
+      "frameOpacity": 1,
+      "localMatte": null
+    },
+    "resized": false,
+    "resample": null,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    224,
+    224
+  ],
+  "displaySize": [
+    42,
+    42
+  ],
+  "status": "art_qa_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "qa": {
+    "boundsAlphaGt3": [
+      109,
+      69,
+      338,
+      379
+    ],
+    "marginsLTRB": [
+      109,
+      69,
+      110,
+      69
+    ],
+    "marginRatioLTRB": [
+      0.2433,
+      0.15402,
+      0.24554,
+      0.15402
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPixelCount": 147350,
+    "translucentPixelCount": 53266,
+    "enclosedTransparentApertures": 1
+  },
+  "animation": {
+    "frameIndex": 1,
+    "durationMs": 62.5,
+    "root": [
+      0.5,
+      0.5
+    ],
+    "loop": true,
+    "frames": 8
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png",
+  "sha256": "f719acb1b321f39b619e4a28d2f737548bb4bbe0f3486203cd518831ddfaaf5a",
+  "generationRecord": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.png.generation.json",
+  "generatedAt": "2026-11-28T22:29:27.967900-05:00",
+  "generatedAtEvidence": "宿主管理输出文件修改时间",
+  "width": 2172,
+  "height": 724,
+  "format": "PNG",
+  "pixelFormat": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "prompt": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.prompt.txt",
+    "referenced_image_paths": [
+      "E:/work/buyu-image/buyu-image/designs/mail-ui-v1/01-mail-event.png",
+      "E:/work/buyu-image/buyu-image/designs/team-ui-v2/team-ui-v2.png"
+    ],
+    "transparent_background": true,
+    "model": null,
+    "quality": null
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主工具未开放或披露实际模型和质量。",
+  "evidence": {
+    "toolResultId": "exec-89fad92f-e788-4f36-a012-1b8f5ae2464d",
+    "toolResult": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.tool-result.txt",
+    "sourceOutput": "C:\\Users\\luyua\\.codex\\generated_images\\01a22547-0ded-78b1-b69d-5decd89957a1\\exec-89fad92f-e788-4f36-a012-1b8f5ae2464d.png",
+    "request": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.request.json"
+  },
+  "prompt": "designs/production-v3/multiplayer-v1/icons/multiplayer-status-3x1.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "已确认的道家 Q 版笔触、暖金、象牙纸绢及道童表情",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "已确认的金玉徽章、卷云、角色与同桌交互语义",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    }
+  ],
+  "status": "candidate_pending_user_visual_review"
+}

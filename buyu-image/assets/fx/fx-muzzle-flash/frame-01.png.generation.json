@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-01",
+  "name": "frame-01",
+  "file": "assets/fx/fx-muzzle-flash/frame-01.png",
+  "sha256": "d2c8ad7bae3464e8bc5739f4753d3f7cce5b0bc7c9380eb7a0fc31f44a95e356",
+  "width": 576,
+  "height": 576,
+  "format": "RGBA PNG",
+  "nativeSource": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+  "derivedFrom": [
+    {
+      "file": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png",
+      "sha256": "21a63d481c9bf0188a6721b2c1843aa8d928a702f6e3ed604125521dd520f19c",
+      "generationRecord": "designs/multiplayer-v1/fx-muzzle-flash/fx-muzzle-flash.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_cell_crop_integer_registration",
+    "sourceRectLTRB": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "sourceCellSize": [
+      512,
+      512
+    ],
+    "sourcePointInCellPixels": [
+      255,
+      426
+    ],
+    "offsetInExportCanvasPixels": [
+      33,
+      62
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 3,
+      "preserveAtOrAbove": 10,
+      "rgbaZeroAtAlphaZero": true,
+      "frameOpacity": 1,
+      "localMatte": null
+    },
+    "resized": false,
+    "resample": null,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.8472222222222222
+  ],
+  "anchorPixels": [
+    288,
+    488
+  ],
+  "displaySize": [
+    112,
+    112
+  ],
+  "status": "art_qa_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "qa": {
+    "boundsAlphaGt3": [
+      235,
+      92,
+      346,
+      500
+    ],
+    "marginsLTRB": [
+      235,
+      92,
+      230,
+      76
+    ],
+    "marginRatioLTRB": [
+      0.40799,
+      0.15972,
+      0.39931,
+      0.13194
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 253,
+    "transparentPixelCount": 300034,
+    "translucentPixelCount": 31742
+  },
+  "animation": {
+    "frameIndex": 1,
+    "durationMs": 28,
+    "root": [
+      0.5,
+      0.8472222222222222
+    ],
+    "loop": false,
+    "frames": 6
+  }
+}

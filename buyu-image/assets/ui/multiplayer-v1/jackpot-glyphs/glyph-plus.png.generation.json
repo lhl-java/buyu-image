@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v1/jackpot-glyphs/glyph-plus",
+  "name": "爆金数字 +",
+  "file": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-plus.png",
+  "sha256": "4de9eeecf8eaea527940dc3099a8ec952ed18b1205dcb52af902ed4603063082",
+  "width": 284,
+  "height": 332,
+  "format": "RGBA PNG",
+  "generationRecord": "assets/ui/multiplayer-v1/jackpot-glyphs/glyph-plus.png.generation.json",
+  "derivedAt": "2026-11-28T23:16:37-05:00",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png",
+      "sha256": "e32523598a3cbb83177875a493279fb97aeea5df5d29c6be048fe7584f33d034",
+      "nativeSize": [
+        1261,
+        1247
+      ],
+      "generationRecord": "designs/production-v3/multiplayer-v1/hud/jackpot-glyphs.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_baseline_registration",
+    "sourceRect": [
+      650,
+      687,
+      904,
+      944
+    ],
+    "pieceAlphaBBox": [
+      6,
+      8,
+      245,
+      250
+    ],
+    "canvasOffset": [
+      22,
+      45
+    ],
+    "resized": false,
+    "upscaled": false
+  },
+  "tool": "Pillow and NumPy art export",
+  "route": "derived_from_builtin_imagegen_sources",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalCanvas": [
+    284,
+    332
+  ],
+  "logicalRoot": [
+    142.0,
+    166.0
+  ],
+  "displaySize": [
+    71.0,
+    83
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      22,
+      45,
+      261,
+      287
+    ],
+    "edgeAlphaMax": 0,
+    "transparentBorderPx": 22,
+    "blankPixelRgbMax": 0,
+    "edgePolicy": "fully transparent"
+  },
+  "glyph": "+",
+  "advancePx": 268,
+  "baselinePx": 303,
+  "uniformDisplayScale": 0.25
+}

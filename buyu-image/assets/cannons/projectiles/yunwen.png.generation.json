@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "yunwen",
+  "name": "云纹炮",
+  "file": "assets/cannons/projectiles/yunwen.png",
+  "sha256": "97da591abd82bc0a7aa4c5e6a532cda3e835af208f1b03e5f7f88308add41c26",
+  "width": 640,
+  "height": 640,
+  "format": "RGBA PNG",
+  "nativeSource": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+  "derivedFrom": [
+    {
+      "file": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png",
+      "sha256": "96ab215eca301f09230d68029a72898311fddba0513bd6700ae12e3142a7217e",
+      "generationRecord": "designs/multiplayer-v1/cannon-projectiles/cannon-projectiles.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_cell_crop_integer_registration",
+    "sourceRectLTRB": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "sourceCellSize": [
+      512,
+      512
+    ],
+    "sourcePointInCellPixels": [
+      254,
+      150
+    ],
+    "offsetInExportCanvasPixels": [
+      66,
+      48
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 16,
+      "preserveAtOrAbove": 36,
+      "rgbaZeroAtAlphaZero": true,
+      "frameOpacity": 1,
+      "localMatte": null
+    },
+    "resized": false,
+    "resample": null,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.309375
+  ],
+  "anchorPixels": [
+    320,
+    198
+  ],
+  "displaySize": [
+    62,
+    62
+  ],
+  "status": "art_qa_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "qa": {
+    "boundsAlphaGt3": [
+      211,
+      94,
+      423,
+      522
+    ],
+    "marginsLTRB": [
+      211,
+      94,
+      217,
+      118
+    ],
+    "marginRatioLTRB": [
+      0.32969,
+      0.14688,
+      0.33906,
+      0.18438
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 253,
+    "transparentPixelCount": 352815,
+    "translucentPixelCount": 56785
+  },
+  "forward": [
+    0,
+    -1
+  ],
+  "registrationSource": "config/cannon-registration.json",
+  "cannonId": "yunwen",
+  "headAnchor": [
+    0.5,
+    0.309375
+  ],
+  "cannonMuzzlePixels": [
+    204,
+    44
+  ],
+  "selection": "selected",
+  "headAnchorNote": "弹头中轴上的画师登记点，归一化以左上为原点。"
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-06",
+  "name": "frame-06",
+  "file": "assets/fx/fx-coin-flight/frame-06.png",
+  "sha256": "dde9cda9a2a7058576e8bbf29b3474464a3a66a23939ee1b1a5fafbe0eaaf14e",
+  "width": 448,
+  "height": 448,
+  "format": "RGBA PNG",
+  "nativeSource": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png",
+  "derivedFrom": [
+    {
+      "file": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png",
+      "sha256": "6338d001849bc3d54b77b521e27c417b3122da2365f37745ac1f7c684d7d8291",
+      "generationRecord": "designs/multiplayer-v1/fx-coin-flight/fx-coin-flight.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_cell_crop_integer_registration",
+    "sourceRectLTRB": [
+      887,
+      444,
+      1330,
+      887
+    ],
+    "sourceCellSize": [
+      443,
+      443
+    ],
+    "sourcePointInCellPixels": [
+      221,
+      225
+    ],
+    "offsetInExportCanvasPixels": [
+      3,
+      -1
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 3,
+      "preserveAtOrAbove": 10,
+      "rgbaZeroAtAlphaZero": true,
+      "frameOpacity": 1,
+      "localMatte": null
+    },
+    "resized": false,
+    "resample": null,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    224,
+    224
+  ],
+  "displaySize": [
+    42,
+    42
+  ],
+  "status": "art_qa_pending_user_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "qa": {
+    "boundsAlphaGt3": [
+      195,
+      71,
+      257,
+      378
+    ],
+    "marginsLTRB": [
+      195,
+      71,
+      191,
+      70
+    ],
+    "marginRatioLTRB": [
+      0.43527,
+      0.15848,
+      0.42634,
+      0.15625
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPixelCount": 183932,
+    "translucentPixelCount": 16642,
+    "enclosedTransparentApertures": 0
+  },
+  "animation": {
+    "frameIndex": 6,
+    "durationMs": 62.5,
+    "root": [
+      0.5,
+      0.5
+    ],
+    "loop": true,
+    "frames": 8
+  }
+}
