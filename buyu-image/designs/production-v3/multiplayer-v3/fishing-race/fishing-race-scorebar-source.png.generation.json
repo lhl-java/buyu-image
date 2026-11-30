@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png",
+  "sha256": "a6651b411baa0966a7a67dc3f0118277e24e2e95f605b0759db73ca88dd1d1d4",
+  "width": 2172,
+  "height": 724,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-21a925df-6f60-46f9-bf01-f5cb4f574322",
+  "generatedAt": "2026-11-30T06:41:35-05:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI style reference"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI style reference"
+    },
+    {
+      "file": "assets/ui/multiplayer-v2/table-combo-badge.png",
+      "role": "established in-match HUD silhouette and material reference"
+    }
+  ],
+  "evidence": {
+    "request": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.request.json",
+    "receipt": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.receipt.json"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

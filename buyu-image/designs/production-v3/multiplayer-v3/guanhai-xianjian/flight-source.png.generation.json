@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png",
+  "sha256": "175a00d674dcdd4d982105ca7e60ef0e3cd4e388277f51c5164378ecbe442b5d",
+  "width": 1024,
+  "height": 1536,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-b8a9bf1d-8dc4-4e3f-b6e4-3dc8c2732fd6",
+  "generatedAt": "2026-11-30T06:42:29-05:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "The built-in tool exposes no actual model or quality.",
+  "prompt": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI reference for warm gilding, jade and ivory, rounded scrollwork and hand-painted treatment"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI reference for the Taoist chibi jade/ivory/gold material language"
+    },
+    {
+      "file": "assets/cannons/projectiles/longyu.png",
+      "role": "existing projectile finish, upward direction and clear isolated silhouette"
+    }
+  ],
+  "evidence": {
+    "outputHintResultFile": "exec-b8a9bf1d-8dc4-4e3f-b6e4-3dc8c2732fd6.png"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

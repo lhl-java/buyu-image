@@ -1,0 +1,1384 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_visual_review",
+  "alphaMode": "straight",
+  "anchorCoordinateSystem": "normalized_top_left",
+  "id": "multiplayer-v3",
+  "project": "灵海仙渔",
+  "preparedAt": "2026-11-30T06:53:38-05:00",
+  "style": "道家 Q 版高清手绘，适量新春节庆点缀",
+  "releaseReady": false,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "delivery": "docs/MULTIPLAYER_FUN_ART_DELIVERY_20261130.md",
+  "reviewPreviews": [
+    "docs/acceptance/multiplayer-v3/ui-review.jpg",
+    "docs/acceptance/multiplayer-v3/sword-effects-review.jpg"
+  ],
+  "counts": {
+    "deliverables": 4,
+    "rgbaPng": 18,
+    "staticPng": 10,
+    "animationFrames": 8,
+    "clips": 1
+  },
+  "deliverables": [
+    {
+      "id": "faction-bonds",
+      "name": "三界阵营羁绊徽章",
+      "files": [
+        "assets/icons/multiplayer-v3/bond-three-kingdoms.png",
+        "assets/icons/multiplayer-v3/bond-liangshan.png",
+        "assets/icons/multiplayer-v3/bond-heavenly-monkey.png"
+      ]
+    },
+    {
+      "id": "guanhai-xianjian",
+      "name": "贯海仙剑超级武器",
+      "files": [
+        "assets/cannons/projectiles/guanhai-xianjian.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-00.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-01.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-02.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-03.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-04.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-05.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-06.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-07.png"
+      ]
+    },
+    {
+      "id": "spring-fortune-wheel",
+      "name": "新春仙缘大转盘与同桌红包",
+      "files": [
+        "assets/ui/multiplayer-v3/spring-fortune-wheel-disc.png",
+        "assets/ui/multiplayer-v3/spring-fortune-wheel-frame.png",
+        "assets/ui/multiplayer-v3/spring-fortune-wheel-button.png",
+        "assets/icons/multiplayer-v3/table-red-packet.png"
+      ]
+    },
+    {
+      "id": "fishing-race",
+      "name": "同桌渔王竞速赛",
+      "files": [
+        "assets/ui/multiplayer-v3/fishing-race-scorebar.png",
+        "assets/icons/multiplayer-v3/fishing-race-crown.png"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "multiplayer-v3-icons",
+      "manifest": "assets/icons/multiplayer-v3/manifest.json",
+      "sha256": "7fc696356f51b642cf968fa7cdb38112031fbe9257f8866ab03a1964c7290c83"
+    },
+    {
+      "id": "multiplayer-v3-ui",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "eebfd2c673963ce74767a9374dbc9150b4152b3ddaca437b65bd71a0b177048b"
+    },
+    {
+      "id": "guanhai-xianjian-flight",
+      "manifest": "assets/cannons/projectiles/guanhai-xianjian.manifest.json",
+      "sha256": "d9ea019597a04a3c5eb895e2d2bd40a97c9bad860fa22483ce0740bfec39127f"
+    },
+    {
+      "id": "fx-guanhai-xianjian-burst",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "4c41da0c9637ceab19f82653e0b7370ca3ed5ae363f0e852f2c2bde3deba541d"
+    }
+  ],
+  "technicalQA": {
+    "pngDimensionsAlphaAndSha256": "pass",
+    "outputEdgesAlphaZero": true,
+    "rgbaZeroWhereAlphaZero": true,
+    "generationRecordsVerified": true,
+    "uniqueAnimationFrames": true,
+    "centeredWheelLayersAndFullRingOverlap": true,
+    "scoreAndCountdownRectsAlphaAtLeast250": true
+  },
+  "styleReferences": [
+    "docs/ART_DIRECTION.md",
+    "docs/source-image/QDAO_ART_DIRECTION.snapshot.md",
+    "designs/mail-ui-v1/01-mail-event.png",
+    "designs/team-ui-v2/team-ui-v2.png"
+  ],
+  "sourcePrompts": [
+    "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-crown-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/icons/bond-heavenly-monkey-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/icons/bond-liangshan-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/icons/bond-three-kingdoms-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-button-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.prompt.txt",
+    "designs/production-v3/multiplayer-v3/spring-fortune-wheel/table-red-packet-source.prompt.txt"
+  ],
+  "assets": [
+    {
+      "id": "icons/multiplayer-v3/bond-three-kingdoms",
+      "localId": "bond-three-kingdoms",
+      "name": "三国齐心羁绊徽章",
+      "category": "icons",
+      "multiplayerGroup": "faction-bonds",
+      "file": "assets/icons/multiplayer-v3/bond-three-kingdoms.png",
+      "generationRecord": "assets/icons/multiplayer-v3/bond-three-kingdoms.png.generation.json",
+      "manifest": "assets/icons/multiplayer-v3/manifest.json",
+      "sha256": "d8e05d54aa3fa215f5f89eceeee1eec8152dc83aa66b999e1cd30f437be651fc",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        320.0,
+        320.0
+      ],
+      "rootPixels": [
+        320.0,
+        320.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        640,
+        640
+      ],
+      "alphaBounds": [
+        67,
+        64,
+        571,
+        576
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/icons/bond-three-kingdoms-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/icons/bond-three-kingdoms-source.png",
+          "sha256": "51b7f7332c51384abc4c0ac52fe0f50021ca5b5f0259d56779ec89b06f9c7f27",
+          "generationRecord": "designs/production-v3/multiplayer-v3/icons/bond-three-kingdoms-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "usage": "渔桌顶部常驻羁绊提示、羁绊激活横幅",
+      "displaySize": [
+        42,
+        42
+      ],
+      "bannerDisplaySize": [
+        140,
+        140
+      ],
+      "motif": "三朵桃花与朱砂誓结"
+    },
+    {
+      "id": "icons/multiplayer-v3/bond-liangshan",
+      "localId": "bond-liangshan",
+      "name": "梁山聚义羁绊徽章",
+      "category": "icons",
+      "multiplayerGroup": "faction-bonds",
+      "file": "assets/icons/multiplayer-v3/bond-liangshan.png",
+      "generationRecord": "assets/icons/multiplayer-v3/bond-liangshan.png.generation.json",
+      "manifest": "assets/icons/multiplayer-v3/manifest.json",
+      "sha256": "7c6afa9eabaf68ff63e6656142e72f5b21fe7884cc1ca4b923526a5eda693253",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        320.0,
+        320.0
+      ],
+      "rootPixels": [
+        320.0,
+        320.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        640,
+        640
+      ],
+      "alphaBounds": [
+        66,
+        64,
+        575,
+        575
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/icons/bond-liangshan-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/icons/bond-liangshan-source.png",
+          "sha256": "3dce9f960af25aef49c12bcdf03b6072c23cbb344847254cbfe1c33fdc6933be",
+          "generationRecord": "designs/production-v3/multiplayer-v3/icons/bond-liangshan-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "usage": "渔桌顶部常驻羁绊提示、羁绊激活横幅",
+      "displaySize": [
+        42,
+        42
+      ],
+      "bannerDisplaySize": [
+        140,
+        140
+      ],
+      "motif": "层峰与如意义结"
+    },
+    {
+      "id": "icons/multiplayer-v3/bond-heavenly-monkey",
+      "localId": "bond-heavenly-monkey",
+      "name": "齐天闹海羁绊徽章",
+      "category": "icons",
+      "multiplayerGroup": "faction-bonds",
+      "file": "assets/icons/multiplayer-v3/bond-heavenly-monkey.png",
+      "generationRecord": "assets/icons/multiplayer-v3/bond-heavenly-monkey.png.generation.json",
+      "manifest": "assets/icons/multiplayer-v3/manifest.json",
+      "sha256": "199427041daf92216155cb1bf39903516da3aad8e0aa031d3e6c87ba27c358ff",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        320.0,
+        320.0
+      ],
+      "rootPixels": [
+        320.0,
+        320.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        640,
+        640
+      ],
+      "alphaBounds": [
+        68,
+        65,
+        572,
+        575
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/icons/bond-heavenly-monkey-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/icons/bond-heavenly-monkey-source.png",
+          "sha256": "90ffb7bbd7d3a5abec6164f0d221ef44dca5883f3adeaa8e2c1d3a7a83d28a00",
+          "generationRecord": "designs/production-v3/multiplayer-v3/icons/bond-heavenly-monkey-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "usage": "渔桌顶部常驻羁绊提示、羁绊激活横幅",
+      "displaySize": [
+        42,
+        42
+      ],
+      "bannerDisplaySize": [
+        140,
+        140
+      ],
+      "motif": "金箍棒与碧海卷浪"
+    },
+    {
+      "id": "cannons/projectiles/guanhai-xianjian",
+      "localId": "guanhai-xianjian",
+      "name": "贯海仙剑飞行体",
+      "category": "cannons",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/cannons/projectiles/guanhai-xianjian.png",
+      "generationRecord": "assets/cannons/projectiles/guanhai-xianjian.png.generation.json",
+      "manifest": "assets/cannons/projectiles/guanhai-xianjian.manifest.json",
+      "sha256": "a59984f3126a16c4fd76882d8ccc59698f09ebf2cce33ddf0e31775766e8f2e8",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.309375
+      ],
+      "logicalRoot": [
+        320.0,
+        198.0
+      ],
+      "rootPixels": [
+        320.0,
+        198.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.690625
+      ],
+      "logicalCanvas": [
+        640,
+        640
+      ],
+      "alphaBounds": [
+        249,
+        110,
+        391,
+        582
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png",
+      "sourceCanvas": [
+        1024,
+        1536
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png",
+          "sha256": "175a00d674dcdd4d982105ca7e60ef0e3cd4e388277f51c5164378ecbe442b5d",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderLayer": "projectile",
+      "frameCount": 1,
+      "forward": [
+        0,
+        -1
+      ],
+      "usage": "满屏弹射时使用的静态飞行剑体"
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-00",
+      "localId": "frame-00",
+      "name": "贯海仙剑终爆 · 聚光",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-00.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-00.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "f70493b6443e911d5cff239935d051f874e0f28939710a1b11dea85c73dbd28f",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        195,
+        198,
+        315,
+        322
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 0,
+      "phase": "聚光",
+      "previewDurationMs": 38
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-01",
+      "localId": "frame-01",
+      "name": "贯海仙剑终爆 · 星芒破裂",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-01.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-01.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "3fea2969b9ed68bab861c14fa847677aa97cd8b3b070d39bc24004750524c4ca",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        125,
+        128,
+        382,
+        393
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 1,
+      "phase": "星芒破裂",
+      "previewDurationMs": 42
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-02",
+      "localId": "frame-02",
+      "name": "贯海仙剑终爆 · 剑芒与水爆",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-02.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-02.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "347d01bea2377808982b9f3cfeb19b0c91ed46d65bd65f332f74dd385129fb04",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        73,
+        78,
+        467,
+        437
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 2,
+      "phase": "剑芒与水爆",
+      "previewDurationMs": 48
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-03",
+      "localId": "frame-03",
+      "name": "贯海仙剑终爆 · 扩张冲击环",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-03.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-03.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "c4074ea53c65dd5b62656014cb9ad08d52c3f514e7ec5ec505b9f7f4d2476ca2",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        37,
+        43,
+        474,
+        479
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 3,
+      "phase": "扩张冲击环",
+      "previewDurationMs": 54
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-04",
+      "localId": "frame-04",
+      "name": "贯海仙剑终爆 · 水环打开",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-04.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-04.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "c68f7835e481c8161e74aa1ef774e054045b3bda58787d43586d7074c13bcc36",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        36,
+        45,
+        476,
+        478
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 4,
+      "phase": "水环打开",
+      "previewDurationMs": 58
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-05",
+      "localId": "frame-05",
+      "name": "贯海仙剑终爆 · 波瓣分离",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-05.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-05.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "6d3e9070032f9c3cf3e334c28ed915354fdf7acebb46fbed13d85f2c0dac03d9",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        38,
+        47,
+        474,
+        479
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 5,
+      "phase": "波瓣分离",
+      "previewDurationMs": 64
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-06",
+      "localId": "frame-06",
+      "name": "贯海仙剑终爆 · 水花与散芒",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-06.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-06.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "11554a19ea767398d75dc87fc4ff4cb481ec5ec0d494c8c480e1c23b11dd5c53",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        43,
+        49,
+        470,
+        474
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 6,
+      "phase": "水花与散芒",
+      "previewDurationMs": 72
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-07",
+      "localId": "frame-07",
+      "name": "贯海仙剑终爆 · 余沫消散",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-07.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-07.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "cd890977278050c232288daee3d4df936363f3f391c4d108a6356f8fcc71265c",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        61,
+        65,
+        445,
+        448
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 7,
+      "phase": "余沫消散",
+      "previewDurationMs": 84
+    },
+    {
+      "id": "ui/multiplayer-v3/spring-fortune-wheel-disc",
+      "localId": "spring-fortune-wheel-disc",
+      "name": "新春仙缘八格转盘内盘",
+      "category": "ui",
+      "multiplayerGroup": "spring-fortune-wheel",
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-disc.png",
+      "generationRecord": "assets/ui/multiplayer-v3/spring-fortune-wheel-disc.png.generation.json",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "feb9cb7da79ba6e980fc15c096433b1511724cbe1384c0629fd356c1a858dbab",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        512.0,
+        512.0
+      ],
+      "rootPixels": [
+        512.0,
+        512.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "alphaBounds": [
+        138,
+        138,
+        886,
+        886
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png",
+          "sha256": "e6b762c08b6cd42a4a2b532a527376425c380a1d0c2323d7f8cc055a68070d06",
+          "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderOrderHint": 0,
+      "rotates": true,
+      "contentRadius": 374
+    },
+    {
+      "id": "ui/multiplayer-v3/spring-fortune-wheel-frame",
+      "localId": "spring-fortune-wheel-frame",
+      "name": "新春仙缘外框与顶部指针",
+      "category": "ui",
+      "multiplayerGroup": "spring-fortune-wheel",
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-frame.png",
+      "generationRecord": "assets/ui/multiplayer-v3/spring-fortune-wheel-frame.png.generation.json",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "a16c0e74aaf635221c9283e07b3baa53506a47bdf399af64f874a8fc3b1f6bd2",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        512.0,
+        512.0
+      ],
+      "rootPixels": [
+        512.0,
+        512.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "alphaBounds": [
+        74,
+        19,
+        959,
+        958
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png",
+          "sha256": "f842fd8a6c3e2d7664e44848b3495d8d624d24ce5a6303e510a05a9018e0fec4",
+          "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderOrderHint": 1,
+      "rotates": false,
+      "pointerDirection": [
+        0,
+        1
+      ],
+      "pointerTarget": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "ui/multiplayer-v3/spring-fortune-wheel-button",
+      "localId": "spring-fortune-wheel-button",
+      "name": "新春仙缘中心按钮底图",
+      "category": "ui",
+      "multiplayerGroup": "spring-fortune-wheel",
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-button.png",
+      "generationRecord": "assets/ui/multiplayer-v3/spring-fortune-wheel-button.png.generation.json",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "0b3e03cdcfc275cf6c2a0f49b73fc62a6f72fe0d1935cea8166fe360a768aed1",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        512.0,
+        512.0
+      ],
+      "rootPixels": [
+        512.0,
+        512.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "alphaBounds": [
+        412,
+        407,
+        611,
+        617
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-button-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-button-source.png",
+          "sha256": "57777380fa8fd2881bca4dc57398b1c4422e7423ef40e1f2277183e14fb95523",
+          "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-button-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderOrderHint": 2,
+      "rotates": false,
+      "contentRect": [
+        448,
+        475,
+        576,
+        549
+      ],
+      "dynamicContentInsetsCoordinateSystem": "texture_pixels_top_left_exclusive",
+      "textAlign": "center"
+    },
+    {
+      "id": "icons/multiplayer-v3/table-red-packet",
+      "localId": "table-red-packet",
+      "name": "同桌沾喜气红包",
+      "category": "icons",
+      "multiplayerGroup": "spring-fortune-wheel",
+      "file": "assets/icons/multiplayer-v3/table-red-packet.png",
+      "generationRecord": "assets/icons/multiplayer-v3/table-red-packet.png.generation.json",
+      "manifest": "assets/icons/multiplayer-v3/manifest.json",
+      "sha256": "334528bb27afd4a08c723f9bcbe6f2644f11a5d236e3befcdba733f9d4e93b60",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        51,
+        45,
+        461,
+        467
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/table-red-packet-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/table-red-packet-source.png",
+          "sha256": "ae7debb1228c87f330da2309256a7c2a8bb743653d2db95bc11f08eee2df2404",
+          "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/table-red-packet-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderLayer": "surface_drop",
+      "displaySize": [
+        72,
+        72
+      ],
+      "usage": "同桌玩家中大奖后，可点击领取的海面红包图标"
+    },
+    {
+      "id": "ui/multiplayer-v3/fishing-race-scorebar",
+      "localId": "fishing-race-scorebar",
+      "name": "顶部迷你竞速积分条底板",
+      "category": "ui",
+      "multiplayerGroup": "fishing-race",
+      "file": "assets/ui/multiplayer-v3/fishing-race-scorebar.png",
+      "generationRecord": "assets/ui/multiplayer-v3/fishing-race-scorebar.png.generation.json",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "3ff14a1d070df959819a2c45ed64c2c003f5d15f659bc77d9597cb7b4abca6a8",
+      "width": 1536,
+      "height": 192,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        768.0,
+        96.0
+      ],
+      "rootPixels": [
+        768.0,
+        96.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1536,
+        192
+      ],
+      "alphaBounds": [
+        40,
+        30,
+        1496,
+        162
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png",
+      "sourceCanvas": [
+        2172,
+        724
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png",
+          "sha256": "a6651b411baa0966a7a67dc3f0118277e24e2e95f605b0759db73ca88dd1d1d4",
+          "generationRecord": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderLayer": "combat_hud",
+      "usage": "渔桌顶部迷你积分条，四席积分与居中倒计时",
+      "scoreRects": [
+        [
+          171,
+          76,
+          391,
+          119
+        ],
+        [
+          435,
+          76,
+          653,
+          119
+        ],
+        [
+          884,
+          76,
+          1104,
+          119
+        ],
+        [
+          1149,
+          76,
+          1370,
+          119
+        ]
+      ],
+      "countdownRect": [
+        717,
+        76,
+        822,
+        119
+      ],
+      "displaySize": [
+        640,
+        80
+      ],
+      "dynamicContentInsetsCoordinateSystem": "texture_pixels_top_left_exclusive",
+      "textAlign": "center"
+    },
+    {
+      "id": "icons/multiplayer-v3/fishing-race-crown",
+      "localId": "fishing-race-crown",
+      "name": "渔王金冠标记",
+      "category": "icons",
+      "multiplayerGroup": "fishing-race",
+      "file": "assets/icons/multiplayer-v3/fishing-race-crown.png",
+      "generationRecord": "assets/icons/multiplayer-v3/fishing-race-crown.png.generation.json",
+      "manifest": "assets/icons/multiplayer-v3/manifest.json",
+      "sha256": "ab0d05ef72a4b4a96cd111551abf01396f8863c78aba92e89f4a2535cdc89cc5",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        128.0,
+        128.0
+      ],
+      "rootPixels": [
+        128.0,
+        128.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        16,
+        73,
+        240,
+        183
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-crown-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-crown-source.png",
+          "sha256": "9ce70dfa1c6a6eff34338d90e9eb992f2c0aefeef23008fd2a5f0b82b75a5de1",
+          "generationRecord": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-crown-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderLayer": "seat_avatar_overlay",
+      "usage": "当前第 1 名玩家座位头像上方",
+      "avatarAttachPoint": [
+        128.0,
+        183
+      ],
+      "avatarAttachCoordinateSystem": "texture_pixels_top_left",
+      "displaySize": [
+        56,
+        56
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "id": "fx-guanhai-xianjian-burst",
+      "name": "贯海仙剑终爆清屏特效",
+      "order": "filename_ascending",
+      "frames": 8,
+      "loop": false,
+      "canvas": [
+        512,
+        512
+      ],
+      "root": [
+        0.5,
+        0.5
+      ],
+      "rootPixels": [
+        256,
+        256
+      ],
+      "files": [
+        "assets/fx/fx-guanhai-xianjian-burst/frame-00.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-01.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-02.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-03.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-04.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-05.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-06.png",
+        "assets/fx/fx-guanhai-xianjian-burst/frame-07.png"
+      ],
+      "phases": [
+        "聚光",
+        "星芒破裂",
+        "剑芒与水爆",
+        "扩张冲击环",
+        "水环打开",
+        "波瓣分离",
+        "水花与散芒",
+        "余沫消散"
+      ],
+      "attachTo": "将共同根点对齐终爆爆心，等比缩放至海面特效使用尺寸。",
+      "trigger": "贯海仙剑弹射结束",
+      "previewFrameDurationsMs": [
+        38,
+        42,
+        48,
+        54,
+        58,
+        64,
+        72,
+        84
+      ],
+      "previewDurationMs": 460
+    }
+  ]
+}

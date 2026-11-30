@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "icons/multiplayer-v3/fishing-race-crown",
+  "localId": "fishing-race-crown",
+  "name": "渔王金冠标记",
+  "file": "assets/icons/multiplayer-v3/fishing-race-crown.png",
+  "generationRecord": "assets/icons/multiplayer-v3/fishing-race-crown.png.generation.json",
+  "sha256": "ab0d05ef72a4b4a96cd111551abf01396f8863c78aba92e89f4a2535cdc89cc5",
+  "width": 256,
+  "height": 256,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T06:45:35-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-crown-source.png",
+      "sha256": "9ce70dfa1c6a6eff34338d90e9eb992f2c0aefeef23008fd2a5f0b82b75a5de1",
+      "generationRecord": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-crown-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "alpha_cleanup_trim_downsample_center",
+    "sourceCanvas": [
+      1254,
+      1254
+    ],
+    "sourceTrimBBox": [
+      40,
+      337,
+      1212,
+      911
+    ],
+    "artSize": [
+      224,
+      110
+    ],
+    "drawOffset": [
+      16,
+      73
+    ],
+    "exportCanvas": [
+      256,
+      256
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Keep largest 8-connected alpha>12 silhouette and adjacent one-pixel edge; zero alpha<=3 and RGB at alpha zero.",
+    "resampler": "Pillow RGBA LANCZOS"
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    128.0,
+    128.0
+  ],
+  "logicalCanvas": [
+    256,
+    256
+  ],
+  "displaySize": [
+    56,
+    56
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      16,
+      73,
+      240,
+      183
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.0625,
+    "rgbAtAlphaZero": 0
+  },
+  "textFree": true,
+  "renderLayer": "combat_hud",
+  "usage": "当前第 1 名玩家座位头像上方",
+  "palette": "warm_gold_jade",
+  "avatarAttachPoint": [
+    128.0,
+    183
+  ],
+  "avatarAttachCoordinateSystem": "texture_pixels_top_left",
+  "visualReview": {
+    "reviewedAt": "2026-11-30T06:46:20-05:00",
+    "result": "agent_static_review_complete_user_approval_pending",
+    "notes": "Checked native PNG and 56×56 renderings on deep teal and light ivory. Three warm-gold ruyi crests and the jade inset remain distinct at seat-marker scale."
+  }
+}

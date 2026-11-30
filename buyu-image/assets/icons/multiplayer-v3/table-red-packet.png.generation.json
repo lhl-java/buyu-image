@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "icons/multiplayer-v3/table-red-packet",
+  "localId": "table-red-packet",
+  "name": "同桌沾喜气红包",
+  "category": "icons",
+  "file": "assets/icons/multiplayer-v3/table-red-packet.png",
+  "generationRecord": "assets/icons/multiplayer-v3/table-red-packet.png.generation.json",
+  "generatedAt": "2026-11-30T06:47:08.480824-05:00",
+  "sha256": "334528bb27afd4a08c723f9bcbe6f2644f11a5d236e3befcdba733f9d4e93b60",
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "anchorCoordinateSystem": "normalized_top_left",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "rootPixels": [
+    256,
+    256
+  ],
+  "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/table-red-packet-source.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/table-red-packet-source.png",
+      "sha256": "ae7debb1228c87f330da2309256a7c2a8bb743653d2db95bc11f08eee2df2404",
+      "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/table-red-packet-source.png.generation.json",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "operation": {
+    "type": "alpha_bounds_crop_lanczos_downsample_and_center_register",
+    "sourceRectLTRB": [
+      179,
+      151,
+      1088,
+      1087
+    ],
+    "scale": 0.45085470085470086,
+    "drawOffset": [
+      51,
+      45
+    ],
+    "registeredContentSize": [
+      410,
+      422
+    ],
+    "alphaCleanup": "主图形连通域及其 3 像素软边，Alpha ≤14 清零，Alpha 14–36 平滑过渡。",
+    "upscaled": false
+  },
+  "tool": "Pillow + OpenCV + NumPy",
+  "route": "derived_raster_registration",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "technicalQa": {
+    "trueAlpha": true,
+    "allFourRuntimeEdgesTransparent": true,
+    "nonzeroAlphaBbox": [
+      51,
+      45,
+      461,
+      467
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "guanhai-xianjian",
+  "name": "贯海仙剑飞行体",
+  "file": "assets/cannons/projectiles/guanhai-xianjian.png",
+  "sha256": "a59984f3126a16c4fd76882d8ccc59698f09ebf2cce33ddf0e31775766e8f2e8",
+  "width": 640,
+  "height": 640,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T06:46:57-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png",
+      "sha256": "175a00d674dcdd4d982105ca7e60ef0e3cd4e388277f51c5164378ecbe442b5d",
+      "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "alpha_crop_downsample_and_register",
+    "sourceRectLTRB": [
+      264,
+      0,
+      760,
+      1536
+    ],
+    "sourceAnchorPixels": [
+      512,
+      295
+    ],
+    "outputOffsetPixels": [
+      242,
+      105
+    ],
+    "resized": true,
+    "resample": {
+      "outputDimensions": [
+        156,
+        483
+      ],
+      "filter": "premultiplied Lanczos"
+    },
+    "upscaled": false,
+    "alphaCleanup": "Zero alpha and hidden RGB where alpha <=3 before and after resampling."
+  },
+  "anchor": [
+    0.5,
+    0.309375
+  ],
+  "anchorPixels": [
+    320,
+    198
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "forward": [
+    0,
+    -1
+  ],
+  "unityPivot": [
+    0.5,
+    0.690625
+  ],
+  "frameCount": 1,
+  "qa": {
+    "boundsAlphaGt3": [
+      249,
+      110,
+      391,
+      582
+    ],
+    "marginsLTRB": [
+      249,
+      110,
+      249,
+      58
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPixelCount": 390295,
+    "translucentPixelCount": 18778
+  }
+}

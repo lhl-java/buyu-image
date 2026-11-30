@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/production-v3/multiplayer-v3/icons/bond-liangshan-source.png",
+  "sha256": "3dce9f960af25aef49c12bcdf03b6072c23cbb344847254cbfe1c33fdc6933be",
+  "generationRecord": "designs/production-v3/multiplayer-v3/icons/bond-liangshan-source.png.generation.json",
+  "generatedAt": "2026-11-30T06:44:09.418714-05:00",
+  "generatedAtEvidence": "宿主管理输出文件修改时间",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "pixelFormat": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "prompt": "designs/production-v3/multiplayer-v3/icons/bond-liangshan-source.prompt.txt",
+    "referenced_image_paths": [
+      "E:/work/buyu-image/buyu-image/designs/mail-ui-v1/01-mail-event.png",
+      "E:/work/buyu-image/buyu-image/designs/team-ui-v2/team-ui-v2.png",
+      "E:/work/buyu-image/buyu-image/assets/icons/multiplayer-v1/host-leader.png"
+    ],
+    "transparent_background": true,
+    "model": null,
+    "quality": null
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理工具未开放或披露实际模型和质量。",
+  "evidence": {
+    "toolResultId": "exec-3b76ac81-a0af-48fc-9a53-5201320e5b01",
+    "sourceOutput": "C:\\Users\\luyua\\.codex\\generated_images\\01a22c3f-9e40-7dc2-a44f-bddbeb033168\\exec-3b76ac81-a0af-48fc-9a53-5201320e5b01.png"
+  },
+  "prompt": "designs/production-v3/multiplayer-v3/icons/bond-liangshan-source.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "已确认的道家 Q 版笔触、暖金、象牙米白和节庆点缀",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "已确认的深玉绿金边、圆润卷云与同桌界面",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+    },
+    {
+      "file": "assets/icons/multiplayer-v1/host-leader.png",
+      "role": "既有同桌圆徽的正视轮廓、手绘明暗与小尺寸可读性",
+      "sha256": "e54181f6c9a87f89264e8af8f262d36e150f323324950de3168af29a34399911"
+    }
+  ],
+  "status": "candidate_pending_user_visual_review"
+}

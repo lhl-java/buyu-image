@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_visual_review",
+  "alphaMode": "straight",
+  "anchorCoordinateSystem": "normalized_top_left",
+  "id": "fx-guanhai-xianjian-burst",
+  "name": "贯海仙剑终爆清屏特效",
+  "animation": {
+    "id": "fx-guanhai-xianjian-burst",
+    "name": "贯海仙剑终爆清屏特效",
+    "order": "filename_ascending",
+    "frames": 8,
+    "loop": false,
+    "canvas": [
+      512,
+      512
+    ],
+    "root": [
+      0.5,
+      0.5
+    ],
+    "rootPixels": [
+      256,
+      256
+    ],
+    "files": [
+      "assets/fx/fx-guanhai-xianjian-burst/frame-00.png",
+      "assets/fx/fx-guanhai-xianjian-burst/frame-01.png",
+      "assets/fx/fx-guanhai-xianjian-burst/frame-02.png",
+      "assets/fx/fx-guanhai-xianjian-burst/frame-03.png",
+      "assets/fx/fx-guanhai-xianjian-burst/frame-04.png",
+      "assets/fx/fx-guanhai-xianjian-burst/frame-05.png",
+      "assets/fx/fx-guanhai-xianjian-burst/frame-06.png",
+      "assets/fx/fx-guanhai-xianjian-burst/frame-07.png"
+    ],
+    "phases": [
+      "聚光",
+      "星芒破裂",
+      "剑芒与水爆",
+      "扩张冲击环",
+      "水环打开",
+      "波瓣分离",
+      "水花与散芒",
+      "余沫消散"
+    ],
+    "attachTo": "将共同根点对齐终爆爆心，等比缩放至海面特效使用尺寸。",
+    "trigger": "贯海仙剑弹射结束",
+    "previewFrameDurationsMs": [
+      38,
+      42,
+      48,
+      54,
+      58,
+      64,
+      72,
+      84
+    ],
+    "previewDurationMs": 460
+  },
+  "items": [
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-00",
+      "localId": "frame-00",
+      "name": "贯海仙剑终爆 · 聚光",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-00.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-00.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "f70493b6443e911d5cff239935d051f874e0f28939710a1b11dea85c73dbd28f",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        195,
+        198,
+        315,
+        322
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 0,
+      "phase": "聚光",
+      "previewDurationMs": 38
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-01",
+      "localId": "frame-01",
+      "name": "贯海仙剑终爆 · 星芒破裂",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-01.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-01.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "3fea2969b9ed68bab861c14fa847677aa97cd8b3b070d39bc24004750524c4ca",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        125,
+        128,
+        382,
+        393
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 1,
+      "phase": "星芒破裂",
+      "previewDurationMs": 42
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-02",
+      "localId": "frame-02",
+      "name": "贯海仙剑终爆 · 剑芒与水爆",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-02.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-02.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "347d01bea2377808982b9f3cfeb19b0c91ed46d65bd65f332f74dd385129fb04",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        73,
+        78,
+        467,
+        437
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 2,
+      "phase": "剑芒与水爆",
+      "previewDurationMs": 48
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-03",
+      "localId": "frame-03",
+      "name": "贯海仙剑终爆 · 扩张冲击环",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-03.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-03.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "c4074ea53c65dd5b62656014cb9ad08d52c3f514e7ec5ec505b9f7f4d2476ca2",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        37,
+        43,
+        474,
+        479
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 3,
+      "phase": "扩张冲击环",
+      "previewDurationMs": 54
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-04",
+      "localId": "frame-04",
+      "name": "贯海仙剑终爆 · 水环打开",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-04.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-04.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "c68f7835e481c8161e74aa1ef774e054045b3bda58787d43586d7074c13bcc36",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        36,
+        45,
+        476,
+        478
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 4,
+      "phase": "水环打开",
+      "previewDurationMs": 58
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-05",
+      "localId": "frame-05",
+      "name": "贯海仙剑终爆 · 波瓣分离",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-05.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-05.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "6d3e9070032f9c3cf3e334c28ed915354fdf7acebb46fbed13d85f2c0dac03d9",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        38,
+        47,
+        474,
+        479
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 5,
+      "phase": "波瓣分离",
+      "previewDurationMs": 64
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-06",
+      "localId": "frame-06",
+      "name": "贯海仙剑终爆 · 水花与散芒",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-06.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-06.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "11554a19ea767398d75dc87fc4ff4cb481ec5ec0d494c8c480e1c23b11dd5c53",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        43,
+        49,
+        470,
+        474
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 6,
+      "phase": "水花与散芒",
+      "previewDurationMs": 72
+    },
+    {
+      "id": "fx/fx-guanhai-xianjian-burst/frame-07",
+      "localId": "frame-07",
+      "name": "贯海仙剑终爆 · 余沫消散",
+      "category": "fx",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-07.png",
+      "generationRecord": "assets/fx/fx-guanhai-xianjian-burst/frame-07.png.generation.json",
+      "manifest": "assets/fx/fx-guanhai-xianjian-burst/manifest.json",
+      "sha256": "cd890977278050c232288daee3d4df936363f3f391c4d108a6356f8fcc71265c",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256.0,
+        256.0
+      ],
+      "rootPixels": [
+        256.0,
+        256.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "alphaBounds": [
+        61,
+        65,
+        445,
+        448
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sourceCanvas": [
+        1774,
+        887
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+          "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "renderLayer": "screen_fx",
+      "textFree": true,
+      "frameIndex": 7,
+      "phase": "余沫消散",
+      "previewDurationMs": 84
+    }
+  ]
+}

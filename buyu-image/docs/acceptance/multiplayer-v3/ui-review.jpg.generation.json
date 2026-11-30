@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "file": "docs/acceptance/multiplayer-v3/ui-review.jpg",
+  "sha256": "38ea4ec7fca14353ad6b3638ca2be4a63f40af3b0cd16e683c70a0ccced07ffe",
+  "width": 1440,
+  "height": 1040,
+  "format": "JPEG",
+  "derivedAt": "2026-11-30T06:51:53-05:00",
+  "route": "local_review_composite",
+  "tool": "Pillow",
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/scene-deep/scene-deep.png",
+      "sha256": "ff030a33b8ae67a33fe767e82396f8387ad9a0be844370bea518908d3936c05f"
+    },
+    {
+      "file": "assets/characters/classics-v1/guan-yu-portrait.png",
+      "sha256": "7f9de8512801b4b4ca010b7ce4e0adec896fee46ad78a39083a18d1c50d141ce"
+    },
+    {
+      "file": "assets/ui/multiplayer-v3/fishing-race-scorebar.png",
+      "sha256": "3ff14a1d070df959819a2c45ed64c2c003f5d15f659bc77d9597cb7b4abca6a8"
+    },
+    {
+      "file": "assets/ui/multiplayer-v3/fishing-race-scorebar.png.generation.json",
+      "sha256": "9755d1cc553df02ff0fcccebed101d63f19e45d97496d22a0cfe556f54edea44"
+    },
+    {
+      "file": "assets/icons/multiplayer-v3/bond-three-kingdoms.png",
+      "sha256": "d8e05d54aa3fa215f5f89eceeee1eec8152dc83aa66b999e1cd30f437be651fc"
+    },
+    {
+      "file": "assets/icons/multiplayer-v3/bond-liangshan.png",
+      "sha256": "7c6afa9eabaf68ff63e6656142e72f5b21fe7884cc1ca4b923526a5eda693253"
+    },
+    {
+      "file": "assets/icons/multiplayer-v3/bond-heavenly-monkey.png",
+      "sha256": "199427041daf92216155cb1bf39903516da3aad8e0aa031d3e6c87ba27c358ff"
+    },
+    {
+      "file": "assets/icons/multiplayer-v3/fishing-race-crown.png",
+      "sha256": "ab0d05ef72a4b4a96cd111551abf01396f8863c78aba92e89f4a2535cdc89cc5"
+    },
+    {
+      "file": "assets/icons/multiplayer-v3/table-red-packet.png",
+      "sha256": "334528bb27afd4a08c723f9bcbe6f2644f11a5d236e3befcdba733f9d4e93b60"
+    },
+    {
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-disc.png",
+      "sha256": "feb9cb7da79ba6e980fc15c096433b1511724cbe1384c0629fd356c1a858dbab"
+    },
+    {
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-frame.png",
+      "sha256": "a16c0e74aaf635221c9283e07b3baa53506a47bdf399af64f874a8fc3b1f6bd2"
+    },
+    {
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-button.png",
+      "sha256": "0b3e03cdcfc275cf6c2a0f49b73fc62a6f72fe0d1935cea8166fe360a768aed1"
+    },
+    {
+      "file": "assets/fonts/NotoSerifCJKsc-Regular.otf",
+      "sha256": "2a2eae2628df83556c54018c41e20fa532c1b862c5256ae8b3f23feb918d12ca"
+    },
+    {
+      "file": "assets/fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    }
+  ],
+  "operation": {
+    "type": "deep_sea_hud_and_registered_wheel_layer_composite",
+    "dynamicTextInPreviewOnly": true,
+    "wheelCompositeOrder": [
+      "disc",
+      "frame",
+      "button"
+    ],
+    "wheelRegistrationSourcePixels": [
+      512,
+      512
+    ]
+  },
+  "status": "candidate_pending_user_visual_review"
+}

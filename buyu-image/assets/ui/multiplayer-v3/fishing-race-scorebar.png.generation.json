@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v3/fishing-race-scorebar",
+  "localId": "fishing-race-scorebar",
+  "name": "顶部迷你竞速积分条底板",
+  "file": "assets/ui/multiplayer-v3/fishing-race-scorebar.png",
+  "generationRecord": "assets/ui/multiplayer-v3/fishing-race-scorebar.png.generation.json",
+  "sha256": "3ff14a1d070df959819a2c45ed64c2c003f5d15f659bc77d9597cb7b4abca6a8",
+  "width": 1536,
+  "height": 192,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T06:45:35-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png",
+      "sha256": "a6651b411baa0966a7a67dc3f0118277e24e2e95f605b0759db73ca88dd1d1d4",
+      "generationRecord": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "alpha_cleanup_trim_downsample_center",
+    "sourceCanvas": [
+      2172,
+      724
+    ],
+    "sourceTrimBBox": [
+      78,
+      262,
+      2094,
+      445
+    ],
+    "artSize": [
+      1456,
+      132
+    ],
+    "drawOffset": [
+      40,
+      30
+    ],
+    "exportCanvas": [
+      1536,
+      192
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Keep largest 8-connected alpha>12 silhouette and adjacent one-pixel edge; zero alpha<=3 and RGB at alpha zero.",
+    "resampler": "Pillow RGBA LANCZOS"
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    768.0,
+    96.0
+  ],
+  "logicalCanvas": [
+    1536,
+    192
+  ],
+  "displaySize": [
+    640,
+    80
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      40,
+      30,
+      1496,
+      162
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.15625,
+    "rgbAtAlphaZero": 0
+  },
+  "textFree": true,
+  "renderLayer": "combat_hud",
+  "usage": "顶部常驻竞速积分与倒计时，四个米白积分格与居中玉绿倒计时格",
+  "palette": "jade_enamel_ivory",
+  "scoreRects": [
+    [
+      171,
+      76,
+      391,
+      119
+    ],
+    [
+      435,
+      76,
+      653,
+      119
+    ],
+    [
+      884,
+      76,
+      1104,
+      119
+    ],
+    [
+      1149,
+      76,
+      1370,
+      119
+    ]
+  ],
+  "countdownRect": [
+    717,
+    76,
+    822,
+    119
+  ],
+  "dynamicContentInsetsCoordinateSystem": "texture_pixels_top_left_exclusive",
+  "textAlign": "center",
+  "visualReview": {
+    "reviewedAt": "2026-11-30T06:46:20-05:00",
+    "result": "agent_static_review_complete_user_approval_pending",
+    "notes": "Checked native PNG and 640×80 renderings on deep teal and light ivory. Four score numbers and middle countdown fit the measured blank wells."
+  }
+}

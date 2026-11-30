@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-06",
+  "name": "贯海仙剑终爆 · 水花与散芒",
+  "file": "assets/fx/fx-guanhai-xianjian-burst/frame-06.png",
+  "sha256": "11554a19ea767398d75dc87fc4ff4cb481ec5ec0d494c8c480e1c23b11dd5c53",
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T06:46:57-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png",
+      "sha256": "e9c425efd410216d468c4bc85889b32f44540c4b06b12543df94f37a5bc121df",
+      "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/burst-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_cell_crop_integer_optical_center_registration",
+    "sourceGrid": {
+      "columns": 4,
+      "rows": 2,
+      "order": "row-major"
+    },
+    "sourceRectLTRB": [
+      887,
+      444,
+      1331,
+      887
+    ],
+    "sourcePointInCellPixels": [
+      223,
+      215
+    ],
+    "offsetInExportCanvasPixels": [
+      33,
+      41
+    ],
+    "resized": false,
+    "upscaled": false,
+    "alphaCleanup": "Fade only alpha <=24 through the outer 12px of the ownership cell. After frame opacity, zero alpha and hidden RGB where alpha <=3.",
+    "frameOpacity": 0.76
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    256,
+    256
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "frame": 6,
+  "frameCount": 8,
+  "loop": false,
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "qa": {
+    "boundsAlphaGt3": [
+      43,
+      49,
+      470,
+      474
+    ],
+    "marginsLTRB": [
+      43,
+      49,
+      42,
+      38
+    ],
+    "outerEdgeMaxAlpha": 0,
+    "maxAlpha": 190,
+    "transparentPixelCount": 139349,
+    "translucentPixelCount": 122795
+  }
+}

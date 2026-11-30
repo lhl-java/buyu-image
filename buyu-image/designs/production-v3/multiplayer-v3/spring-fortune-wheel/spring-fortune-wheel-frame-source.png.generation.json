@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png",
+  "sha256": "f842fd8a6c3e2d7664e44848b3495d8d624d24ce5a6303e510a05a9018e0fec4",
+  "width": 1254,
+  "height": 1254,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-e3db0deb-c243-411f-91d7-8c6de68c1eea",
+  "generatedAt": "2026-11-30T06:44:41.455186-05:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "evidence": {
+    "resultFilename": "exec-e3db0deb-c243-411f-91d7-8c6de68c1eea.png",
+    "nativeFormat": "PNG with true alpha"
+  },
+  "unverifiedReason": "内置工具未提供模型或质量选择器，也未披露本次实际值。",
+  "prompt": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "道家玉绿、米白、金边及云纹主参考"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "金玉控件、叠字留白及节庆装饰主参考"
+    },
+    {
+      "file": "assets/ui/multiplayer-v2/table-combo-badge.png",
+      "role": "既有多人透明切图与玉色漆面的画法参考"
+    }
+  ],
+  "status": "candidate_pending_user_visual_review"
+}

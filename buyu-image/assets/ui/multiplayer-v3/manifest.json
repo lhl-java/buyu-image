@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_visual_review",
+  "alphaMode": "straight",
+  "anchorCoordinateSystem": "normalized_top_left",
+  "id": "multiplayer-v3-ui",
+  "name": "多人玩法无字控件",
+  "wheelAssembly": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "rootPixels": [
+      512,
+      512
+    ],
+    "backToFront": [
+      "ui/multiplayer-v3/spring-fortune-wheel-disc",
+      "ui/multiplayer-v3/spring-fortune-wheel-frame",
+      "ui/multiplayer-v3/spring-fortune-wheel-button"
+    ],
+    "layerNote": "三层画布等比叠放。叠字与奖项图标跟随内盘格位，外框、顶部指针及中心按钮固定。",
+    "stationaryPointerDegrees": 0,
+    "sectorCount": 8,
+    "sectorAngleDegrees": 45,
+    "sectorBoundaryDegrees": [
+      22.5,
+      67.5,
+      112.5,
+      157.5,
+      202.5,
+      247.5,
+      292.5,
+      337.5
+    ],
+    "sectorCoordinateSystem": "画布像素原点在左上，0° 在上方，顺时针递增。",
+    "sectorIconMaxSize": [
+      72,
+      72
+    ],
+    "sectorLabelMaxSize": [
+      128,
+      44
+    ],
+    "contentOrientation": "格内标签沿所在扇区圆弧的切向排布，所列角度为画布正向起始姿态。",
+    "sectors": [
+      {
+        "index": 0,
+        "centerDegrees": 0,
+        "iconCenterPixels": [
+          512.0,
+          350.0
+        ],
+        "labelCenterPixels": [
+          512.0,
+          270.0
+        ],
+        "labelTangentRotationDegrees": 0
+      },
+      {
+        "index": 1,
+        "centerDegrees": 45,
+        "iconCenterPixels": [
+          626.55,
+          397.45
+        ],
+        "labelCenterPixels": [
+          683.12,
+          340.88
+        ],
+        "labelTangentRotationDegrees": 45
+      },
+      {
+        "index": 2,
+        "centerDegrees": 90,
+        "iconCenterPixels": [
+          674.0,
+          512.0
+        ],
+        "labelCenterPixels": [
+          754.0,
+          512.0
+        ],
+        "labelTangentRotationDegrees": 90
+      },
+      {
+        "index": 3,
+        "centerDegrees": 135,
+        "iconCenterPixels": [
+          626.55,
+          626.55
+        ],
+        "labelCenterPixels": [
+          683.12,
+          683.12
+        ],
+        "labelTangentRotationDegrees": 135
+      },
+      {
+        "index": 4,
+        "centerDegrees": 180,
+        "iconCenterPixels": [
+          512.0,
+          674.0
+        ],
+        "labelCenterPixels": [
+          512.0,
+          754.0
+        ],
+        "labelTangentRotationDegrees": 180
+      },
+      {
+        "index": 5,
+        "centerDegrees": 225,
+        "iconCenterPixels": [
+          397.45,
+          626.55
+        ],
+        "labelCenterPixels": [
+          340.88,
+          683.12
+        ],
+        "labelTangentRotationDegrees": 225
+      },
+      {
+        "index": 6,
+        "centerDegrees": 270,
+        "iconCenterPixels": [
+          350.0,
+          512.0
+        ],
+        "labelCenterPixels": [
+          270.0,
+          512.0
+        ],
+        "labelTangentRotationDegrees": 270
+      },
+      {
+        "index": 7,
+        "centerDegrees": 315,
+        "iconCenterPixels": [
+          397.45,
+          397.45
+        ],
+        "labelCenterPixels": [
+          340.88,
+          340.88
+        ],
+        "labelTangentRotationDegrees": 315
+      }
+    ],
+    "frameCenterTransparentRectLTRB": [
+      320,
+      320,
+      704,
+      704
+    ]
+  },
+  "rectFormat": "left_top_right_bottom_exclusive",
+  "assets": [
+    {
+      "id": "ui/multiplayer-v3/spring-fortune-wheel-disc",
+      "localId": "spring-fortune-wheel-disc",
+      "name": "新春仙缘八格转盘内盘",
+      "category": "ui",
+      "multiplayerGroup": "spring-fortune-wheel",
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-disc.png",
+      "generationRecord": "assets/ui/multiplayer-v3/spring-fortune-wheel-disc.png.generation.json",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "feb9cb7da79ba6e980fc15c096433b1511724cbe1384c0629fd356c1a858dbab",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        512.0,
+        512.0
+      ],
+      "rootPixels": [
+        512.0,
+        512.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "alphaBounds": [
+        138,
+        138,
+        886,
+        886
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png",
+          "sha256": "e6b762c08b6cd42a4a2b532a527376425c380a1d0c2323d7f8cc055a68070d06",
+          "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderOrderHint": 0,
+      "rotates": true,
+      "contentRadius": 374
+    },
+    {
+      "id": "ui/multiplayer-v3/spring-fortune-wheel-frame",
+      "localId": "spring-fortune-wheel-frame",
+      "name": "新春仙缘外框与顶部指针",
+      "category": "ui",
+      "multiplayerGroup": "spring-fortune-wheel",
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-frame.png",
+      "generationRecord": "assets/ui/multiplayer-v3/spring-fortune-wheel-frame.png.generation.json",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "a16c0e74aaf635221c9283e07b3baa53506a47bdf399af64f874a8fc3b1f6bd2",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        512.0,
+        512.0
+      ],
+      "rootPixels": [
+        512.0,
+        512.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "alphaBounds": [
+        74,
+        19,
+        959,
+        958
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png",
+          "sha256": "f842fd8a6c3e2d7664e44848b3495d8d624d24ce5a6303e510a05a9018e0fec4",
+          "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderOrderHint": 1,
+      "rotates": false,
+      "pointerDirection": [
+        0,
+        1
+      ],
+      "pointerTarget": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "ui/multiplayer-v3/spring-fortune-wheel-button",
+      "localId": "spring-fortune-wheel-button",
+      "name": "新春仙缘中心按钮底图",
+      "category": "ui",
+      "multiplayerGroup": "spring-fortune-wheel",
+      "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-button.png",
+      "generationRecord": "assets/ui/multiplayer-v3/spring-fortune-wheel-button.png.generation.json",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "0b3e03cdcfc275cf6c2a0f49b73fc62a6f72fe0d1935cea8166fe360a768aed1",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        512.0,
+        512.0
+      ],
+      "rootPixels": [
+        512.0,
+        512.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "alphaBounds": [
+        412,
+        407,
+        611,
+        617
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-button-source.png",
+      "sourceCanvas": [
+        1254,
+        1254
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-button-source.png",
+          "sha256": "57777380fa8fd2881bca4dc57398b1c4422e7423ef40e1f2277183e14fb95523",
+          "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-button-source.png.generation.json",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderOrderHint": 2,
+      "rotates": false,
+      "contentRect": [
+        448,
+        475,
+        576,
+        549
+      ],
+      "dynamicContentInsetsCoordinateSystem": "texture_pixels_top_left_exclusive",
+      "textAlign": "center"
+    },
+    {
+      "id": "ui/multiplayer-v3/fishing-race-scorebar",
+      "localId": "fishing-race-scorebar",
+      "name": "顶部迷你竞速积分条底板",
+      "category": "ui",
+      "multiplayerGroup": "fishing-race",
+      "file": "assets/ui/multiplayer-v3/fishing-race-scorebar.png",
+      "generationRecord": "assets/ui/multiplayer-v3/fishing-race-scorebar.png.generation.json",
+      "manifest": "assets/ui/multiplayer-v3/manifest.json",
+      "sha256": "3ff14a1d070df959819a2c45ed64c2c003f5d15f659bc77d9597cb7b4abca6a8",
+      "width": 1536,
+      "height": 192,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        768.0,
+        96.0
+      ],
+      "rootPixels": [
+        768.0,
+        96.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        1536,
+        192
+      ],
+      "alphaBounds": [
+        40,
+        30,
+        1496,
+        162
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png",
+      "sourceCanvas": [
+        2172,
+        724
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png",
+          "sha256": "a6651b411baa0966a7a67dc3f0118277e24e2e95f605b0759db73ca88dd1d1d4",
+          "generationRecord": "designs/production-v3/multiplayer-v3/fishing-race/fishing-race-scorebar-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderLayer": "combat_hud",
+      "usage": "渔桌顶部迷你积分条，四席积分与居中倒计时",
+      "scoreRects": [
+        [
+          171,
+          76,
+          391,
+          119
+        ],
+        [
+          435,
+          76,
+          653,
+          119
+        ],
+        [
+          884,
+          76,
+          1104,
+          119
+        ],
+        [
+          1149,
+          76,
+          1370,
+          119
+        ]
+      ],
+      "countdownRect": [
+        717,
+        76,
+        822,
+        119
+      ],
+      "displaySize": [
+        640,
+        80
+      ],
+      "dynamicContentInsetsCoordinateSystem": "texture_pixels_top_left_exclusive",
+      "textAlign": "center"
+    }
+  ]
+}

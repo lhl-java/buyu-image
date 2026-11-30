@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v3/spring-fortune-wheel-frame",
+  "localId": "spring-fortune-wheel-frame",
+  "name": "新春仙缘外框与顶部指针",
+  "category": "ui",
+  "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-frame.png",
+  "generationRecord": "assets/ui/multiplayer-v3/spring-fortune-wheel-frame.png.generation.json",
+  "generatedAt": "2026-11-30T06:44:41.455186-05:00",
+  "sha256": "a16c0e74aaf635221c9283e07b3baa53506a47bdf399af64f874a8fc3b1f6bd2",
+  "width": 1024,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "anchorCoordinateSystem": "normalized_top_left",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "rootPixels": [
+    512,
+    512
+  ],
+  "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png",
+      "sha256": "f842fd8a6c3e2d7664e44848b3495d8d624d24ce5a6303e510a05a9018e0fec4",
+      "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-frame-source.png.generation.json",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "operation": {
+    "type": "opening_center_rotation_and_uniform_downsample",
+    "sourceOpeningCenter": [
+      621.5,
+      650
+    ],
+    "outputPivot": [
+      512,
+      512
+    ],
+    "scale": 0.77,
+    "clockwiseRotationDegrees": -0.55,
+    "method": "premultiplied bilinear sample",
+    "alphaCleanup": "主图形连通域及其 3 像素软边，Alpha ≤14 清零，Alpha 14–36 平滑过渡。",
+    "upscaled": false
+  },
+  "tool": "Pillow + OpenCV + NumPy",
+  "route": "derived_raster_registration",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "technicalQa": {
+    "trueAlpha": true,
+    "allFourRuntimeEdgesTransparent": true,
+    "nonzeroAlphaBbox": [
+      74,
+      19,
+      959,
+      958
+    ]
+  }
+}

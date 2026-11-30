@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_user_visual_review",
+  "alphaMode": "straight",
+  "anchorCoordinateSystem": "normalized_top_left",
+  "id": "guanhai-xianjian-flight",
+  "name": "贯海仙剑飞行体",
+  "forward": [
+    0,
+    -1
+  ],
+  "assets": [
+    {
+      "id": "cannons/projectiles/guanhai-xianjian",
+      "localId": "guanhai-xianjian",
+      "name": "贯海仙剑飞行体",
+      "category": "cannons",
+      "multiplayerGroup": "guanhai-xianjian",
+      "file": "assets/cannons/projectiles/guanhai-xianjian.png",
+      "generationRecord": "assets/cannons/projectiles/guanhai-xianjian.png.generation.json",
+      "manifest": "assets/cannons/projectiles/guanhai-xianjian.manifest.json",
+      "sha256": "a59984f3126a16c4fd76882d8ccc59698f09ebf2cce33ddf0e31775766e8f2e8",
+      "width": 640,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "anchor": [
+        0.5,
+        0.309375
+      ],
+      "logicalRoot": [
+        320.0,
+        198.0
+      ],
+      "rootPixels": [
+        320.0,
+        198.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.690625
+      ],
+      "logicalCanvas": [
+        640,
+        640
+      ],
+      "alphaBounds": [
+        249,
+        110,
+        391,
+        582
+      ],
+      "outerEdgeMaxAlpha": 0,
+      "nativeSource": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png",
+      "sourceCanvas": [
+        1024,
+        1536
+      ],
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png",
+          "sha256": "175a00d674dcdd4d982105ca7e60ef0e3cd4e388277f51c5164378ecbe442b5d",
+          "generationRecord": "designs/production-v3/multiplayer-v3/guanhai-xianjian/flight-source.png.generation.json"
+        }
+      ],
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "textFree": true,
+      "renderLayer": "projectile",
+      "frameCount": 1,
+      "forward": [
+        0,
+        -1
+      ],
+      "usage": "满屏弹射时使用的静态飞行剑体"
+    }
+  ]
+}

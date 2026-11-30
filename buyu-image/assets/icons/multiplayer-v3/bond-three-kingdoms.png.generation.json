@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "icons/multiplayer-v3/bond-three-kingdoms",
+  "localId": "bond-three-kingdoms",
+  "category": "icons",
+  "multiplayerGroup": "faction-bonds",
+  "name": "三国齐心羁绊徽章",
+  "file": "assets/icons/multiplayer-v3/bond-three-kingdoms.png",
+  "generationRecord": "assets/icons/multiplayer-v3/bond-three-kingdoms.png.generation.json",
+  "sha256": "d8e05d54aa3fa215f5f89eceeee1eec8152dc83aa66b999e1cd30f437be651fc",
+  "generatedAt": "2026-11-30T06:44:46.144941-05:00",
+  "width": 640,
+  "height": 640,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "nativeSource": "designs/production-v3/multiplayer-v3/icons/bond-three-kingdoms-source.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v3/icons/bond-three-kingdoms-source.png",
+      "sha256": "51b7f7332c51384abc4c0ac52fe0f50021ca5b5f0259d56779ec89b06f9c7f27",
+      "generationRecord": "designs/production-v3/multiplayer-v3/icons/bond-three-kingdoms-source.png.generation.json",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "operation": {
+    "type": "alpha_bbox_crop_downscale_and_center_register",
+    "sourceRect": [
+      144,
+      145,
+      1089,
+      1104
+    ],
+    "sourceRectFormat": "left_top_right_bottom_exclusive",
+    "nativeContentSize": [
+      945,
+      959
+    ],
+    "registeredContentSize": [
+      505,
+      512
+    ],
+    "drawOffset": [
+      67,
+      64
+    ],
+    "alphaCleanup": "缩放前后将 Alpha<=3 的像素清零；Pillow Lanczos 等比缩小。",
+    "resized": true,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "rootPixels": [
+    320,
+    320
+  ],
+  "registeredAlphaBBox": [
+    67,
+    64,
+    571,
+    576
+  ],
+  "registeredMinMargin": 64,
+  "technicalQa": {
+    "trueAlpha": true,
+    "allFourRuntimeEdgesTransparent": true,
+    "nonzeroAlphaBbox": [
+      67,
+      64,
+      571,
+      576
+    ],
+    "pngVerified": true,
+    "textFree": true
+  },
+  "status": "candidate_pending_user_visual_review",
+  "tool": "Pillow + NumPy",
+  "route": "derived_raster_slice",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelEvidence": "源模型见原稿记录，导出未发起模型调用。",
+  "visualReview": {
+    "reviewedAt": "2026-11-30T06:44:46.154263-05:00",
+    "result": "agent_static_review_complete_user_approval_pending",
+    "notes": "三朵桃花与朱砂誓结。已在象牙底和浅海实景底上检视 42px 常驻图标及 140px 横幅用图。圆徽边缘干净，三种图案可由剪影和色块区分。记录中的预览尺寸供接入复核。"
+  }
+}

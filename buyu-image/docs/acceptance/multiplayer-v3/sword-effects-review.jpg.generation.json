@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "file": "docs/acceptance/multiplayer-v3/sword-effects-review.jpg",
+  "sha256": "a3bce2cfdbd47b23f672c20fa051dddc49815c2d2913a11379bd67fc1cd95d59",
+  "width": 1440,
+  "height": 1068,
+  "format": "JPEG",
+  "derivedAt": "2026-11-30T06:51:54-05:00",
+  "route": "local_review_composite",
+  "tool": "Pillow",
+  "derivedFrom": [
+    {
+      "file": "assets/scenes/scene-deep/scene-deep.png",
+      "sha256": "ff030a33b8ae67a33fe767e82396f8387ad9a0be844370bea518908d3936c05f"
+    },
+    {
+      "file": "assets/cannons/projectiles/guanhai-xianjian.png",
+      "sha256": "a59984f3126a16c4fd76882d8ccc59698f09ebf2cce33ddf0e31775766e8f2e8"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-00.png",
+      "sha256": "f70493b6443e911d5cff239935d051f874e0f28939710a1b11dea85c73dbd28f"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-01.png",
+      "sha256": "3fea2969b9ed68bab861c14fa847677aa97cd8b3b070d39bc24004750524c4ca"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-02.png",
+      "sha256": "347d01bea2377808982b9f3cfeb19b0c91ed46d65bd65f332f74dd385129fb04"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-03.png",
+      "sha256": "c4074ea53c65dd5b62656014cb9ad08d52c3f514e7ec5ec505b9f7f4d2476ca2"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-04.png",
+      "sha256": "c68f7835e481c8161e74aa1ef774e054045b3bda58787d43586d7074c13bcc36"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-05.png",
+      "sha256": "6d3e9070032f9c3cf3e334c28ed915354fdf7acebb46fbed13d85f2c0dac03d9"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-06.png",
+      "sha256": "11554a19ea767398d75dc87fc4ff4cb481ec5ec0d494c8c480e1c23b11dd5c53"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-07.png",
+      "sha256": "cd890977278050c232288daee3d4df936363f3f391c4d108a6356f8fcc71265c"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-00.png.generation.json",
+      "sha256": "04cbc6bfb1c0b7ef17c2a6e4aebccd2787f624e9cfe0e39703f9bc57b7f50079"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-01.png.generation.json",
+      "sha256": "6632c60d3a541090a5ed2ef484ecfae1343b8e3100263ccd14fb79a276642af1"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-02.png.generation.json",
+      "sha256": "c6a0ac1e10c1baca78b9395c161ad9ff649da2f524578f276a0372f37f760c77"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-03.png.generation.json",
+      "sha256": "924d621e6b063f489042a967ef84bfc1caacfc9a86125e802e9e09d2ca923ef7"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-04.png.generation.json",
+      "sha256": "d5136f51df7bc7f244f55e739b99c81a35066955b002a289dd310f83a7cdc855"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-05.png.generation.json",
+      "sha256": "332c41c82c0618a511e1e256d3572248e983576eb31a37bda708e3a948e4b8bf"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-06.png.generation.json",
+      "sha256": "5285501e85b212900e2e036dd58d8a70a3358e1d347be518e04f4ba0e0cdc782"
+    },
+    {
+      "file": "assets/fx/fx-guanhai-xianjian-burst/frame-07.png.generation.json",
+      "sha256": "e479ac622fbde2317383d46bcf4bfe08fc55173f0a94d7d09c1cac71867d1d6e"
+    },
+    {
+      "file": "assets/fonts/NotoSerifCJKsc-Regular.otf",
+      "sha256": "2a2eae2628df83556c54018c41e20fa532c1b862c5256ae8b3f23feb918d12ca"
+    },
+    {
+      "file": "assets/fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    }
+  ],
+  "operation": {
+    "type": "deep_sea_flight_and_registered_frame_strip_composite",
+    "flightDirectionsShown": [
+      "up_source",
+      "right_rotated_90_degrees"
+    ],
+    "frameOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "frameNames": [
+      "聚光",
+      "星芒破裂",
+      "剑芒与水爆",
+      "扩张冲击环",
+      "水环打开",
+      "波瓣分离",
+      "水花与散芒",
+      "余沫消散"
+    ],
+    "sameFrameCropAndScale": true
+  },
+  "status": "candidate_pending_user_visual_review"
+}

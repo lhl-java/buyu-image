@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v3/spring-fortune-wheel-disc",
+  "localId": "spring-fortune-wheel-disc",
+  "name": "新春仙缘八格转盘内盘",
+  "category": "ui",
+  "file": "assets/ui/multiplayer-v3/spring-fortune-wheel-disc.png",
+  "generationRecord": "assets/ui/multiplayer-v3/spring-fortune-wheel-disc.png.generation.json",
+  "generatedAt": "2026-11-30T06:44:00.649718-05:00",
+  "sha256": "feb9cb7da79ba6e980fc15c096433b1511724cbe1384c0629fd356c1a858dbab",
+  "width": 1024,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "anchorCoordinateSystem": "normalized_top_left",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "rootPixels": [
+    512,
+    512
+  ],
+  "nativeSource": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png",
+      "sha256": "e6b762c08b6cd42a4a2b532a527376425c380a1d0c2323d7f8cc055a68070d06",
+      "generationRecord": "designs/production-v3/multiplayer-v3/spring-fortune-wheel/spring-fortune-wheel-disc-source.png.generation.json",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "operation": {
+    "type": "polar_registration_to_circular_profile_and_even_sectors",
+    "sourcePivot": [
+      620.0,
+      631.5
+    ],
+    "sourceRadialSeparatorsDegreesClockwiseFromTop": [
+      23.148,
+      67.873,
+      113.423,
+      156.882,
+      204.137,
+      246.36,
+      292.24,
+      338.229
+    ],
+    "outputPivot": [
+      512,
+      512
+    ],
+    "outputRadialSeparatorsDegreesClockwiseFromTop": [
+      22.5,
+      67.5,
+      112.5,
+      157.5,
+      202.5,
+      247.5,
+      292.5,
+      337.5
+    ],
+    "outputRadius": 374,
+    "method": "premultiplied bilinear sample; antialiased circular coverage",
+    "alphaCleanup": "主图形连通域及其 3 像素软边，Alpha ≤14 清零，Alpha 14–36 平滑过渡。",
+    "upscaled": false
+  },
+  "tool": "Pillow + OpenCV + NumPy",
+  "route": "derived_raster_registration",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "technicalQa": {
+    "trueAlpha": true,
+    "allFourRuntimeEdgesTransparent": true,
+    "nonzeroAlphaBbox": [
+      138,
+      138,
+      886,
+      886
+    ]
+  }
+}
