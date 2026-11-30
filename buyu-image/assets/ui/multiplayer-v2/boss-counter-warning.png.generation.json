@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v2/boss-counter-warning",
+  "name": "Boss 反击预警提示牌底板",
+  "file": "assets/ui/multiplayer-v2/boss-counter-warning.png",
+  "generationRecord": "assets/ui/multiplayer-v2/boss-counter-warning.png.generation.json",
+  "sha256": "9a841bb78cbcaa0fbe8e8e2cf06bdd784ff9ab1a4015ad9dff3dc48a4c3787b7",
+  "width": 2048,
+  "height": 343,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-29T22:35:40-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/combat-hud/battle-callout-source.png",
+      "sha256": "65e673f4cc92c6991b999e311059719e1d5244b0b3879d74841cdc533c6893d7",
+      "generationRecord": "designs/production-v3/multiplayer-v2/combat-hud/battle-callout-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_then_downsample",
+    "sourceRect": [
+      0,
+      378,
+      2172,
+      711
+    ],
+    "sourceTrimBBox": [
+      20,
+      15,
+      2148,
+      313
+    ],
+    "padding": [
+      75,
+      42,
+      75,
+      42
+    ],
+    "cleanup": "Zero alpha <=3; keep all meaningful connected components and their 2 px edge fragments.",
+    "resized": true,
+    "upscaled": false,
+    "paddedNativeCanvas": [
+      2278,
+      382
+    ],
+    "exportCanvas": [
+      2048,
+      343
+    ],
+    "resampler": "Pillow RGBA LANCZOS"
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    1024.0,
+    171.5
+  ],
+  "logicalCanvas": [
+    2048,
+    343
+  ],
+  "displaySize": [
+    680,
+    114
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      67,
+      37,
+      1981,
+      306
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.03271,
+    "rgbAtAlphaZero": 0
+  },
+  "textFree": true,
+  "sampleDynamicCopy": "Boss 反击预警 · 开启护持灵盾",
+  "contentRect": [
+    492,
+    115,
+    1720,
+    232
+  ],
+  "textAlign": "center",
+  "dynamicContentInsetsCoordinateSystem": "texture_pixels_top_left_exclusive",
+  "renderLayer": "combat_hud",
+  "usage": "Boss 反击蓄力期短时警示",
+  "palette": "plum_lacquer_amber_guard"
+}

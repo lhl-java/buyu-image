@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-06",
+  "name": "护持反震·边缘余光",
+  "file": "assets/fx/fx-guard-rebound/frame-06.png",
+  "sha256": "88428f1991e14cbe6ce326bb5d5ddf82ba55c5abba55e3a0a3c135ed5d377e33",
+  "width": 672,
+  "height": 672,
+  "format": "RGBA PNG",
+  "status": "art_qa_pending_user_review",
+  "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+      "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+    }
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": {
+    "type": "native_grid_crop_integer_registration",
+    "sourceRectLTRB": [
+      887,
+      444,
+      1330,
+      887
+    ],
+    "nativeCellSize": [
+      443,
+      443
+    ],
+    "anchorInSourceCellPixels": [
+      218,
+      223
+    ],
+    "offsetInOutputPixels": [
+      118,
+      113
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 6,
+      "preserveAtOrAbove": 19,
+      "frameOpacity": 0.38,
+      "zeroRGBAtAlphaZero": true
+    },
+    "resized": false,
+    "upscaled": false
+  },
+  "qa": {
+    "boundsAlphaGt3": [
+      163,
+      189,
+      513,
+      498
+    ],
+    "marginsLTRB": [
+      163,
+      189,
+      159,
+      174
+    ],
+    "marginRatioLTRB": [
+      0.24256,
+      0.28125,
+      0.23661,
+      0.25893
+    ],
+    "edgeMaxAlphaLTRB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "transparentPixelCount": 442126,
+    "translucentPixelCount": 9458,
+    "maxAlpha": 91
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    336,
+    336
+  ],
+  "displaySize": [
+    256,
+    256
+  ],
+  "animation": {
+    "loop": false,
+    "frameIndex": 6,
+    "frames": 8,
+    "durationMs": 59,
+    "phase": "边缘余光",
+    "root": [
+      0.5,
+      0.5
+    ]
+  }
+}

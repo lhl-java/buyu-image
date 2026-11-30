@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "file": "docs/acceptance/multiplayer-v2/combat-hud-review.jpg",
+  "sha256": "b3cf22de0cac3d07ad1aa29f7450e6561361ea9f43496394b3d398edff819145",
+  "width": 1370,
+  "height": 980,
+  "format": "JPEG",
+  "derivedAt": "2026-11-29T22:35:40-05:00",
+  "route": "local_review_composite",
+  "tool": "Pillow",
+  "derivedFrom": [
+    {
+      "file": "assets/ornaments/multiplayer-v2/halo-chain-lightning.png",
+      "sha256": "9e79b10530d35a93db1c0472c451fb8d613873072323f6325d17036c245a06d7"
+    },
+    {
+      "file": "assets/ornaments/multiplayer-v2/halo-sea-burst.png",
+      "sha256": "ad9341140521a47c838c9498db156b1c750d82c485ffad28e2fe6b2bc0993c2a"
+    },
+    {
+      "file": "assets/ornaments/multiplayer-v2/halo-fortune-king.png",
+      "sha256": "50194feb6c61b8c4fb1e8629f6d19a73b939598b71497d24b6a74b33efb9819a"
+    },
+    {
+      "file": "assets/ui/multiplayer-v2/table-combo-badge.png",
+      "sha256": "4239c3c4f8e607e9a05642d5e10502511e404099892239f7204065cbcf0f2c65"
+    },
+    {
+      "file": "assets/ui/multiplayer-v2/boss-counter-warning.png",
+      "sha256": "9a841bb78cbcaa0fbe8e8e2cf06bdd784ff9ab1a4015ad9dff3dc48a4c3787b7"
+    },
+    {
+      "file": "assets/scenes/scene-shallow/scene-shallow.png",
+      "sha256": "24c82f5ec6389d8458246dae95bf7c594b8f2604a4c130012a70ccb5e1e9fd57"
+    },
+    {
+      "file": "assets/scenes/scene-deep/scene-deep.png",
+      "sha256": "ff030a33b8ae67a33fe767e82396f8387ad9a0be844370bea518908d3936c05f"
+    },
+    {
+      "file": "assets/fish/batch-1/01-qingqi.png",
+      "sha256": "cc38e04e0209a08525586d0135292876fdacdc3a71e1511d6ac0c979ddcb549c"
+    },
+    {
+      "file": "assets/fonts/NotoSerifCJKsc-Regular.otf",
+      "sha256": "2a2eae2628df83556c54018c41e20fa532c1b862c5256ae8b3f23feb918d12ca"
+    },
+    {
+      "file": "assets/fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    }
+  ],
+  "operation": {
+    "type": "light_dark_water_readability_and_no_text_ui_layout_composite",
+    "dynamicTextInPreviewOnly": true,
+    "exampleFish": "01-qingqi"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

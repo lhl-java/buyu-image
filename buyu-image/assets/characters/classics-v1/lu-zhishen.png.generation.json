@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v1/lu-zhishen",
+  "name": "鲁智深",
+  "file": "assets/characters/classics-v1/lu-zhishen.png",
+  "generationRecord": "assets/characters/classics-v1/lu-zhishen.png.generation.json",
+  "sha256": "67ed822cb5cb88877e25cb59741031786d7a531ab9faff8af2dc5f1fda3e693e",
+  "width": 1024,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-29T22:41:54-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v1/classics-three-full-bodies.png",
+      "sha256": "1dbd97809f1299a7ba3e46c6bb6880a3ab5371a3db4c3320c8b8f6f06d9dbb11",
+      "generationRecord": "designs/characters/classics-v1/classics-three-full-bodies.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_ground_registration",
+    "sourceRect": [
+      773,
+      0,
+      1425,
+      724
+    ],
+    "bodyCropInCell": [
+      28,
+      9,
+      623,
+      709
+    ],
+    "shoeRootInSheet": [
+      1121,
+      709
+    ],
+    "registeredOffset": [
+      192,
+      156
+    ],
+    "resized": false,
+    "upscaled": false,
+    "cleanup": "Zero alpha <=3 and remove isolated sub-18px marks away from the character."
+  },
+  "anchor": [
+    0.5,
+    0.8359375
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.1640625
+  ],
+  "logicalRoot": [
+    512,
+    856
+  ],
+  "logicalCanvas": [
+    1024,
+    1024
+  ],
+  "displaySize": [
+    360,
+    360
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      192,
+      156,
+      787,
+      856
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.15234,
+    "rgbAtAlphaZero": 0
+  },
+  "work": "水浒传",
+  "role": "original_classical_full_body",
+  "identification": "僧袍、念珠、禅杖"
+}

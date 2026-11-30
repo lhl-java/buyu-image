@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/production-v3/multiplayer-v2/combat-hud/battle-callout-source.png",
+  "sha256": "65e673f4cc92c6991b999e311059719e1d5244b0b3879d74841cdc533c6893d7",
+  "width": 2172,
+  "height": 724,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-41a45caa-3056-4a1e-8241-3d049c4b6260",
+  "generatedAt": "2026-11-29T22:31:09-05:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/production-v3/multiplayer-v2/combat-hud/battle-callout-source.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI key art"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI key art"
+    },
+    {
+      "file": "docs/acceptance/multiplayer-v1/hud-review.jpg",
+      "role": "established multiplayer HUD function/finish reference"
+    }
+  ],
+  "evidence": {
+    "request": "designs/production-v3/multiplayer-v2/combat-hud/battle-callout-source.request.json",
+    "receipt": "designs/production-v3/multiplayer-v2/combat-hud/battle-callout-source.receipt.json"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

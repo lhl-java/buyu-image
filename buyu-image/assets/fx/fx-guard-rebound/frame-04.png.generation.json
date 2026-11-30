@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-04",
+  "name": "护持反震·金环与玉盾分离",
+  "file": "assets/fx/fx-guard-rebound/frame-04.png",
+  "sha256": "0caf03cadae80a69b9d1478fcd5c0a4e2a4da90738a44480cbaacc5c9546c8f3",
+  "width": 672,
+  "height": 672,
+  "format": "RGBA PNG",
+  "status": "art_qa_pending_user_review",
+  "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+      "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+    }
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": {
+    "type": "native_grid_crop_integer_registration",
+    "sourceRectLTRB": [
+      0,
+      444,
+      444,
+      887
+    ],
+    "nativeCellSize": [
+      444,
+      443
+    ],
+    "anchorInSourceCellPixels": [
+      221,
+      225
+    ],
+    "offsetInOutputPixels": [
+      115,
+      111
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 6,
+      "preserveAtOrAbove": 19,
+      "frameOpacity": 0.85,
+      "zeroRGBAtAlphaZero": true
+    },
+    "resized": false,
+    "upscaled": false
+  },
+  "qa": {
+    "boundsAlphaGt3": [
+      130,
+      146,
+      543,
+      514
+    ],
+    "marginsLTRB": [
+      130,
+      146,
+      129,
+      158
+    ],
+    "marginRatioLTRB": [
+      0.19345,
+      0.21726,
+      0.19196,
+      0.23512
+    ],
+    "edgeMaxAlphaLTRB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "transparentPixelCount": 369614,
+    "translucentPixelCount": 81970,
+    "maxAlpha": 214
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    336,
+    336
+  ],
+  "displaySize": [
+    256,
+    256
+  ],
+  "animation": {
+    "loop": false,
+    "frameIndex": 4,
+    "frames": 8,
+    "durationMs": 55,
+    "phase": "金环与玉盾分离",
+    "root": [
+      0.5,
+      0.5
+    ]
+  }
+}

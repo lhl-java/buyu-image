@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/characters/classics-v1/classics-three-full-bodies.png",
+  "sha256": "1dbd97809f1299a7ba3e46c6bb6880a3ab5371a3db4c3320c8b8f6f06d9dbb11",
+  "width": 2172,
+  "height": 724,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-6614366a-3046-4a4b-abc9-4135e2c9c933",
+  "generatedAt": "2026-11-29T22:41:10-05:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/characters/classics-v1/classics-three-full-bodies.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI chibi paint style"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI face differentiation and period accessories"
+    },
+    {
+      "file": "assets/characters/dao-child/dao-child.png",
+      "role": "approved full-body Dao child proportions and painterly materials"
+    }
+  ],
+  "evidence": {
+    "request": "designs/characters/classics-v1/classics-three-full-bodies.request.json",
+    "receipt": "designs/characters/classics-v1/classics-three-full-bodies.receipt.json"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

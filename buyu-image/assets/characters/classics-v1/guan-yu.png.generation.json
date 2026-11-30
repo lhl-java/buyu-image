@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v1/guan-yu",
+  "name": "关羽",
+  "file": "assets/characters/classics-v1/guan-yu.png",
+  "generationRecord": "assets/characters/classics-v1/guan-yu.png.generation.json",
+  "sha256": "5e5406c24e1a3a96c91576cad45de7a75933e6de1ed9d0654cb391121a0ca2fc",
+  "width": 1024,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-29T22:41:54-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v1/classics-three-full-bodies.png",
+      "sha256": "1dbd97809f1299a7ba3e46c6bb6880a3ab5371a3db4c3320c8b8f6f06d9dbb11",
+      "generationRecord": "designs/characters/classics-v1/classics-three-full-bodies.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_ground_registration",
+    "sourceRect": [
+      55,
+      0,
+      655,
+      724
+    ],
+    "bodyCropInCell": [
+      19,
+      7,
+      574,
+      708
+    ],
+    "shoeRootInSheet": [
+      346,
+      708
+    ],
+    "registeredOffset": [
+      240,
+      155
+    ],
+    "resized": false,
+    "upscaled": false,
+    "cleanup": "Zero alpha <=3 and remove isolated sub-18px marks away from the character."
+  },
+  "anchor": [
+    0.5,
+    0.8359375
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.1640625
+  ],
+  "logicalRoot": [
+    512,
+    856
+  ],
+  "logicalCanvas": [
+    1024,
+    1024
+  ],
+  "displaySize": [
+    360,
+    360
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      240,
+      155,
+      795,
+      856
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.15137,
+    "rgbAtAlphaZero": 0
+  },
+  "work": "三国演义",
+  "role": "original_classical_full_body",
+  "identification": "长髯、青巾、青龙偃月刀"
+}

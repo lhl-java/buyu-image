@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "beam-segment",
+  "name": "紫雷连锁弧段",
+  "file": "assets/fx/fx-chain-lightning/beam-segment.png",
+  "sha256": "51489320d08d88932f155e30fd45cc3a9d21aa28aff9c49afa2f9c7cf3155b78",
+  "width": 1774,
+  "height": 288,
+  "format": "RGBA PNG",
+  "status": "art_qa_pending_user_review",
+  "nativeSource": "designs/production-v3/multiplayer-v2/fx-chain-lightning/fx-chain-lightning.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/fx-chain-lightning/fx-chain-lightning.png",
+      "sha256": "721f82342bb2c70e472a35494367b7d395e8f33f5d4019db99e8a99f470eccf3",
+      "generationRecord": "designs/production-v3/multiplayer-v2/fx-chain-lightning/fx-chain-lightning.png.generation.json"
+    }
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": {
+    "type": "native_beam_crop_register_and_periodic_seam",
+    "sourceRectLTRB": [
+      0,
+      298,
+      1774,
+      586
+    ],
+    "nativeSelectedSize": [
+      1774,
+      288
+    ],
+    "columnRootOffsetExtentPixels": [
+      -1,
+      -1
+    ],
+    "endpointSourceYsAfterCropAndScale": [
+      145,
+      145
+    ],
+    "blendColumnsPerSide": 24,
+    "blend": "Premultiplied alpha average of two source boundary columns per side, 2 pinned RGBA columns and smoothstep into native core.",
+    "alphaCleanup": {
+      "transparentAtOrBelow": 3,
+      "preserveAtOrAbove": 9,
+      "zeroRGBAtAlphaZero": true
+    },
+    "resized": false,
+    "resampleScale": 1,
+    "upscaled": false
+  },
+  "qa": {
+    "boundsAlphaGt3": [
+      0,
+      54,
+      1774,
+      230
+    ],
+    "marginsLTRB": [
+      0,
+      54,
+      0,
+      58
+    ],
+    "marginRatioLTRB": [
+      0.0,
+      0.1875,
+      0.0,
+      0.20139
+    ],
+    "edgeMaxAlphaLTRB": [
+      253,
+      0,
+      253,
+      0
+    ],
+    "transparentPixelCount": 398661,
+    "translucentPixelCount": 112251,
+    "maxAlpha": 254
+  },
+  "anchor": [
+    0,
+    0.5
+  ],
+  "anchorPixels": [
+    0,
+    144
+  ],
+  "displaySize": [
+    192,
+    31
+  ],
+  "tile": {
+    "horizontalWrap": "repeat",
+    "verticalWrap": "clamp",
+    "startAnchorPixels": [
+      0,
+      144
+    ],
+    "endAnchorPixels": [
+      1774,
+      144
+    ],
+    "startAnchorNormalized": [
+      0,
+      0.5
+    ],
+    "endAnchorNormalized": [
+      1,
+      0.5
+    ],
+    "forward": [
+      1,
+      0
+    ],
+    "mirrorForReverse": true,
+    "nonStretchAxis": "y",
+    "suggestedDisplaySize": [
+      192,
+      31
+    ],
+    "suggestedMultipliersForSingleStretchX": [
+      0.68,
+      1.55
+    ],
+    "longerBeams": "沿 X 重复完整弧段，余长分摊至各段或对最后一个完整弧段仅调整 X，保留两端共同半高轴。只裁末段 UV 时，以可见电弧在裁切处的实际高度挂接。",
+    "rightEndpointEdgeCoordinate": 1774,
+    "lastStoredColumn": 1773,
+    "displayScaleNote": "参考尺寸仅用于画面分辨，连接两目标时以端点间距为准。"
+  },
+  "seamQA": {
+    "expectedAlphaEdgeException": "左右侧须有一条贯通的紫色电弧；上下外边缘须透明。",
+    "firstLastColumnEqualRGBA": true,
+    "firstSecondPenultimateLastColumnEqualRGBA": true,
+    "maxRGBASeamDifference": 0,
+    "maxRGBASeamDifferenceBeforeBlend": 218,
+    "endCrossSectionVisibleYHalfOpen": [
+      117,
+      173
+    ],
+    "endCrossSectionPeakAlpha": 253,
+    "axisSampleAlpha": 253,
+    "endCrossSectionCoreYHalfOpen": [
+      132,
+      155
+    ],
+    "topBottomEdgesAlpha": [
+      0,
+      0
+    ]
+  }
+}

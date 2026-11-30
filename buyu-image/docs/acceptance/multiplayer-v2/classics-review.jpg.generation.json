@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "file": "docs/acceptance/multiplayer-v2/classics-review.jpg",
+  "sha256": "2d9bee4c2a635ed5f5f848ba9e324f00d3657fe8d6d5027a07d4d21f35dcc545",
+  "width": 1480,
+  "height": 900,
+  "format": "JPEG",
+  "derivedAt": "2026-11-29T22:41:54-05:00",
+  "route": "local_review_composite",
+  "derivedFrom": [
+    {
+      "file": "assets/characters/classics-v1/guan-yu.png",
+      "sha256": "5e5406c24e1a3a96c91576cad45de7a75933e6de1ed9d0654cb391121a0ca2fc",
+      "generationRecord": "assets/characters/classics-v1/guan-yu.png.generation.json"
+    },
+    {
+      "file": "assets/characters/classics-v1/lu-zhishen.png",
+      "sha256": "67ed822cb5cb88877e25cb59741031786d7a531ab9faff8af2dc5f1fda3e693e",
+      "generationRecord": "assets/characters/classics-v1/lu-zhishen.png.generation.json"
+    },
+    {
+      "file": "assets/characters/classics-v1/sun-wukong.png",
+      "sha256": "5c36110c409de857f54f4cdc1e55ce25888d87c5c99184e04462ff716e50f12c",
+      "generationRecord": "assets/characters/classics-v1/sun-wukong.png.generation.json"
+    },
+    {
+      "file": "assets/fonts/NotoSerifCJKsc-Regular.otf",
+      "sha256": "2a2eae2628df83556c54018c41e20fa532c1b862c5256ae8b3f23feb918d12ca"
+    },
+    {
+      "file": "assets/fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    }
+  ],
+  "operation": {
+    "type": "light_dark_registered_full_body_review",
+    "textInReviewOnly": true
+  },
+  "status": "candidate_pending_user_visual_review"
+}

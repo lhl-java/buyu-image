@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "id": "ornaments/multiplayer-v2",
+  "status": "candidate_pending_user_visual_review",
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "ornaments/multiplayer-v2/halo-chain-lightning",
+      "name": "紫电连锁鱼专属光环",
+      "file": "assets/ornaments/multiplayer-v2/halo-chain-lightning.png",
+      "generationRecord": "assets/ornaments/multiplayer-v2/halo-chain-lightning.png.generation.json",
+      "sha256": "9e79b10530d35a93db1c0472c451fb8d613873072323f6325d17036c245a06d7",
+      "width": 992,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-29T22:35:40-05:00",
+      "tool": "Pillow, NumPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png",
+          "sha256": "745c049dc2712431e9c80057c914214ff1a8fe6c5544cfa3c9e6a6b1add6c251",
+          "generationRecord": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_optical_center_registration",
+        "sourceRect": [
+          0,
+          112,
+          732,
+          548
+        ],
+        "sourceCenterPixels": [
+          365,
+          351
+        ],
+        "canvasOffset": [
+          131,
+          81
+        ],
+        "sourceSeamAlphaMax": 6,
+        "sourceCoreAlphaMax": 19,
+        "centralLowAlphaFadePx": 20,
+        "cleanup": "Fade only alpha <=12 at the source ownership seam and alpha <=24 at the center; zero alpha <=3.",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        496.0,
+        320.0
+      ],
+      "logicalCanvas": [
+        992,
+        640
+      ],
+      "displaySize": [
+        208,
+        134
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          140,
+          125,
+          859,
+          484
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.13407,
+        "rgbAtAlphaZero": 0
+      },
+      "renderLayer": "fish_underlay",
+      "renderOrderHint": 9,
+      "sourceSubtype": "static",
+      "centerTransparentRect": [
+        371,
+        274,
+        621,
+        366
+      ],
+      "centerAlphaMax": 0,
+      "identification": "紫电折线、分叉电弧、星芒"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ornaments/multiplayer-v2/halo-sea-burst",
+      "name": "灵爆震海鱼专属光环",
+      "file": "assets/ornaments/multiplayer-v2/halo-sea-burst.png",
+      "generationRecord": "assets/ornaments/multiplayer-v2/halo-sea-burst.png.generation.json",
+      "sha256": "ad9341140521a47c838c9498db156b1c750d82c485ffad28e2fe6b2bc0993c2a",
+      "width": 992,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-29T22:35:40-05:00",
+      "tool": "Pillow, NumPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png",
+          "sha256": "745c049dc2712431e9c80057c914214ff1a8fe6c5544cfa3c9e6a6b1add6c251",
+          "generationRecord": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_optical_center_registration",
+        "sourceRect": [
+          732,
+          112,
+          1463,
+          548
+        ],
+        "sourceCenterPixels": [
+          1086,
+          355
+        ],
+        "canvasOffset": [
+          142,
+          77
+        ],
+        "sourceSeamAlphaMax": 6,
+        "sourceCoreAlphaMax": 11,
+        "centralLowAlphaFadePx": 20,
+        "cleanup": "Fade only alpha <=12 at the source ownership seam and alpha <=24 at the center; zero alpha <=3.",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        496.0,
+        320.0
+      ],
+      "logicalCanvas": [
+        992,
+        640
+      ],
+      "displaySize": [
+        208,
+        134
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          146,
+          97,
+          867,
+          492
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.12601,
+        "rgbAtAlphaZero": 0
+      },
+      "renderLayer": "fish_underlay",
+      "renderOrderHint": 9,
+      "sourceSubtype": "static",
+      "centerTransparentRect": [
+        371,
+        274,
+        621,
+        366
+      ],
+      "centerAlphaMax": 0,
+      "identification": "朱砂短弧、三向外扩震焰"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ornaments/multiplayer-v2/halo-fortune-king",
+      "name": "招财金鱼王专属光环",
+      "file": "assets/ornaments/multiplayer-v2/halo-fortune-king.png",
+      "generationRecord": "assets/ornaments/multiplayer-v2/halo-fortune-king.png.generation.json",
+      "sha256": "50194feb6c61b8c4fb1e8629f6d19a73b939598b71497d24b6a74b33efb9819a",
+      "width": 992,
+      "height": 640,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-29T22:35:40-05:00",
+      "tool": "Pillow, NumPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png",
+          "sha256": "745c049dc2712431e9c80057c914214ff1a8fe6c5544cfa3c9e6a6b1add6c251",
+          "generationRecord": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "native_ownership_crop_integer_optical_center_registration",
+        "sourceRect": [
+          1463,
+          112,
+          2172,
+          548
+        ],
+        "sourceCenterPixels": [
+          1790,
+          349
+        ],
+        "canvasOffset": [
+          169,
+          83
+        ],
+        "sourceSeamAlphaMax": 4,
+        "sourceCoreAlphaMax": 14,
+        "centralLowAlphaFadePx": 20,
+        "cleanup": "Fade only alpha <=12 at the source ownership seam and alpha <=24 at the center; zero alpha <=3.",
+        "resized": false,
+        "upscaled": false
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        496.0,
+        320.0
+      ],
+      "logicalCanvas": [
+        992,
+        640
+      ],
+      "displaySize": [
+        208,
+        134
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          175,
+          151,
+          814,
+          486
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.17641,
+        "rgbAtAlphaZero": 0
+      },
+      "renderLayer": "fish_underlay",
+      "renderOrderHint": 9,
+      "sourceSubtype": "static",
+      "centerTransparentRect": [
+        371,
+        274,
+        621,
+        366
+      ],
+      "centerAlphaMax": 0,
+      "identification": "暖金双环、四枚方孔钱"
+    }
+  ],
+  "sharedLogicalCanvas": [
+    992,
+    640
+  ],
+  "sharedLogicalRoot": [
+    496,
+    320
+  ],
+  "sharedDisplaySize": [
+    208,
+    134
+  ],
+  "renderLayer": "fish_underlay",
+  "anchorCoordinateSystem": "normalized_top_left"
+}

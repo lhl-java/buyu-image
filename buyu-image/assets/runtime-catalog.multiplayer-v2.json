@@ -1,0 +1,861 @@
+{
+  "schemaVersion": 1,
+  "id": "multiplayer-v2",
+  "preparedAt": "2026-11-29T22:41:57-05:00",
+  "status": "candidate_pending_user_visual_review",
+  "releaseReady": false,
+  "style": "道家 Q 版高清手绘",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "delivery": "docs/MULTIPLAYER_ART_DELIVERY_20261129.md",
+  "reviewPreviews": [
+    "docs/acceptance/multiplayer-v2/combat-hud-review.jpg",
+    "docs/acceptance/multiplayer-v2/effects-review.jpg",
+    "docs/acceptance/multiplayer-v2/classics-review.jpg",
+    "assets-preview/clips/fx-guard-rebound.webp"
+  ],
+  "baselineCatalogs": [
+    {
+      "file": "assets/runtime-catalog.json",
+      "sha256": "1f84c310943911848610039839210c59c6035525e90043509ff1bd0b31e29cdd",
+      "verifiedPngCount": 924
+    },
+    {
+      "file": "assets/runtime-catalog.multiplayer-v1.json",
+      "sha256": "d9bc60df529c2844b73f22d3c6f90e4d05525a780bf46de32f8f87ffb72a7c23",
+      "verifiedPngCount": 112
+    }
+  ],
+  "counts": {
+    "battleDeliverables": 5,
+    "battleStaticPng": 6,
+    "animationFrames": 8,
+    "clips": 1,
+    "newCharacterPng": 3,
+    "rgbaPng": 17
+  },
+  "deliverables": [
+    {
+      "number": 1,
+      "name": "特殊功能鱼底层光环",
+      "assets": [
+        "ornaments/multiplayer-v2/halo-chain-lightning",
+        "ornaments/multiplayer-v2/halo-sea-burst",
+        "ornaments/multiplayer-v2/halo-fortune-king"
+      ]
+    },
+    {
+      "number": 2,
+      "name": "全桌同桌合击徽章底板",
+      "assets": [
+        "ui/multiplayer-v2/table-combo-badge"
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Boss 反击预警提示牌底板",
+      "assets": [
+        "ui/multiplayer-v2/boss-counter-warning"
+      ]
+    },
+    {
+      "number": 4,
+      "name": "护持灵盾反震成功特效",
+      "clips": [
+        "fx-guard-rebound"
+      ]
+    },
+    {
+      "number": 5,
+      "name": "连锁闪电光束段",
+      "assets": [
+        "fx/fx-chain-lightning/beam-segment"
+      ]
+    }
+  ],
+  "classicalCharacters": {
+    "manifest": "assets/characters/classics-v1/manifest.json",
+    "assets": [
+      "characters/classics-v1/guan-yu",
+      "characters/classics-v1/lu-zhishen",
+      "characters/classics-v1/sun-wukong"
+    ],
+    "identitySources": [
+      "三国演义",
+      "水浒传",
+      "西游记"
+    ],
+    "implementation": "original_character_art"
+  },
+  "groups": [
+    {
+      "id": "special-fish-halos",
+      "manifest": "assets/ornaments/multiplayer-v2/manifest.json",
+      "sha256": "2b99664b48b6f197b4758eab0138588b410979ca14a37365924a80f8d9b04154"
+    },
+    {
+      "id": "combat-callouts",
+      "manifest": "assets/ui/multiplayer-v2/manifest.json",
+      "sha256": "7bd1ae919ae2cbbbc71a3022c6f292a9b5bcc4e6abf75dba6060b076a01ebee5"
+    },
+    {
+      "id": "fx-guard-rebound",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "sha256": "15b0e3e0f4ccef3fa72159f8d6bbe104dc753b824a2997465f7b7886286b81f3"
+    },
+    {
+      "id": "fx-chain-lightning",
+      "manifest": "assets/fx/fx-chain-lightning/manifest.json",
+      "sha256": "defad2bc6308d910f5f2672bc4a430e960fd3ad90c3809df2816ebd1470c91c7"
+    },
+    {
+      "id": "classics-v1",
+      "manifest": "assets/characters/classics-v1/manifest.json",
+      "sha256": "1b93a2b2144904f7ea24fab174155f1473fc0179fb823b42457e438fff61e54f"
+    }
+  ],
+  "technicalQA": {
+    "sourceDimensionsFrameTimingsAlphaAndHashes": "pass",
+    "byGroup": {
+      "special-fish-halos": {
+        "pngCount": 3,
+        "hashesAndSourcesVerified": true,
+        "trueStraightAlphaVerified": true,
+        "clearRgbaAtAlphaZero": true,
+        "specifiedCenterAlphaMax": 0,
+        "minimumOutputClearMarginRatio": 0.12601
+      },
+      "combat-callouts": {
+        "pngCount": 2,
+        "hashesAndSourcesVerified": true,
+        "trueStraightAlphaVerified": true,
+        "clearRgbaAtAlphaZero": true,
+        "textAreasChecked": true,
+        "minimumOutputClearMarginRatio": 0.03271
+      },
+      "fx-guard-rebound": {
+        "pngCount": 8,
+        "hashesAndSourcesVerified": true,
+        "trueStraightAlphaVerified": true,
+        "clearRgbaAtAlphaZero": true,
+        "minimumOutputClearMarginRatio": 0.12202,
+        "animationTimingVerified": true
+      },
+      "fx-chain-lightning": {
+        "pngCount": 1,
+        "hashesAndSourcesVerified": true,
+        "trueStraightAlphaVerified": true,
+        "clearRgbaAtAlphaZero": true,
+        "horizontalEdgeRgbaExact": true,
+        "seamColumnsMatched": 4,
+        "endColumnAlphaMax": 253,
+        "verticalBoundsTransparent": true,
+        "minimumOutputClearMarginRatio": 0.0
+      },
+      "classics-v1": {
+        "pngCount": 3,
+        "hashesAndSourcesVerified": true,
+        "trueStraightAlphaVerified": true,
+        "clearRgbaAtAlphaZero": true,
+        "minimumOutputClearMarginRatio": 0.15137
+      }
+    },
+    "userVisualApproval": false
+  },
+  "assets": [
+    {
+      "id": "ornaments/multiplayer-v2/halo-chain-lightning",
+      "name": "紫电连锁鱼专属光环",
+      "file": "assets/ornaments/multiplayer-v2/halo-chain-lightning.png",
+      "category": "ornaments",
+      "width": 992,
+      "height": 640,
+      "sha256": "9e79b10530d35a93db1c0472c451fb8d613873072323f6325d17036c245a06d7",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/ornaments/multiplayer-v2/manifest.json",
+      "generationRecord": "assets/ornaments/multiplayer-v2/halo-chain-lightning.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        496.0,
+        320.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        992,
+        640
+      ],
+      "centerTransparentRect": [
+        371,
+        274,
+        621,
+        366
+      ],
+      "renderLayer": "fish_underlay",
+      "renderOrderHint": 9,
+      "displaySize": [
+        208,
+        134
+      ]
+    },
+    {
+      "id": "ornaments/multiplayer-v2/halo-sea-burst",
+      "name": "灵爆震海鱼专属光环",
+      "file": "assets/ornaments/multiplayer-v2/halo-sea-burst.png",
+      "category": "ornaments",
+      "width": 992,
+      "height": 640,
+      "sha256": "ad9341140521a47c838c9498db156b1c750d82c485ffad28e2fe6b2bc0993c2a",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/ornaments/multiplayer-v2/manifest.json",
+      "generationRecord": "assets/ornaments/multiplayer-v2/halo-sea-burst.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        496.0,
+        320.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        992,
+        640
+      ],
+      "centerTransparentRect": [
+        371,
+        274,
+        621,
+        366
+      ],
+      "renderLayer": "fish_underlay",
+      "renderOrderHint": 9,
+      "displaySize": [
+        208,
+        134
+      ]
+    },
+    {
+      "id": "ornaments/multiplayer-v2/halo-fortune-king",
+      "name": "招财金鱼王专属光环",
+      "file": "assets/ornaments/multiplayer-v2/halo-fortune-king.png",
+      "category": "ornaments",
+      "width": 992,
+      "height": 640,
+      "sha256": "50194feb6c61b8c4fb1e8629f6d19a73b939598b71497d24b6a74b33efb9819a",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/ornaments/multiplayer-v2/manifest.json",
+      "generationRecord": "assets/ornaments/multiplayer-v2/halo-fortune-king.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        496.0,
+        320.0
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        992,
+        640
+      ],
+      "centerTransparentRect": [
+        371,
+        274,
+        621,
+        366
+      ],
+      "renderLayer": "fish_underlay",
+      "renderOrderHint": 9,
+      "displaySize": [
+        208,
+        134
+      ]
+    },
+    {
+      "id": "ui/multiplayer-v2/table-combo-badge",
+      "name": "全桌同桌合击徽章底板",
+      "file": "assets/ui/multiplayer-v2/table-combo-badge.png",
+      "category": "ui",
+      "width": 2048,
+      "height": 379,
+      "sha256": "4239c3c4f8e607e9a05642d5e10502511e404099892239f7204065cbcf0f2c65",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/ui/multiplayer-v2/manifest.json",
+      "generationRecord": "assets/ui/multiplayer-v2/table-combo-badge.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        1024.0,
+        189.5
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        2048,
+        379
+      ],
+      "contentRect": [
+        491,
+        128,
+        1643,
+        245
+      ],
+      "sampleDynamicCopy": "同桌 4 人合击 ×1.40",
+      "textFree": true,
+      "renderLayer": "combat_hud",
+      "displaySize": [
+        415,
+        77
+      ]
+    },
+    {
+      "id": "ui/multiplayer-v2/boss-counter-warning",
+      "name": "Boss 反击预警提示牌底板",
+      "file": "assets/ui/multiplayer-v2/boss-counter-warning.png",
+      "category": "ui",
+      "width": 2048,
+      "height": 343,
+      "sha256": "9a841bb78cbcaa0fbe8e8e2cf06bdd784ff9ab1a4015ad9dff3dc48a4c3787b7",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/ui/multiplayer-v2/manifest.json",
+      "generationRecord": "assets/ui/multiplayer-v2/boss-counter-warning.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        1024.0,
+        171.5
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalCanvas": [
+        2048,
+        343
+      ],
+      "contentRect": [
+        492,
+        115,
+        1720,
+        232
+      ],
+      "sampleDynamicCopy": "Boss 反击预警 · 开启护持灵盾",
+      "textFree": true,
+      "renderLayer": "combat_hud",
+      "displaySize": [
+        680,
+        114
+      ]
+    },
+    {
+      "id": "fx/fx-guard-rebound/frame-00",
+      "name": "护持反震·迎击压缩",
+      "file": "assets/fx/fx-guard-rebound/frame-00.png",
+      "category": "fx",
+      "width": 672,
+      "height": 672,
+      "sha256": "504d2f693ab5d6d370373257d1795adecd62a342fe30b83a18f9ab6e3d3d2ccd",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "generationRecord": "assets/fx/fx-guard-rebound/frame-00.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "clipId": "fx-guard-rebound",
+      "frameIndex": 0
+    },
+    {
+      "id": "fx/fx-guard-rebound/frame-01",
+      "name": "护持反震·最大压缩",
+      "file": "assets/fx/fx-guard-rebound/frame-01.png",
+      "category": "fx",
+      "width": 672,
+      "height": 672,
+      "sha256": "fd10913503aa18c8a03fd377325c8908819c597eaa03d11eb7a283f730ee3d41",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "generationRecord": "assets/fx/fx-guard-rebound/frame-01.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "clipId": "fx-guard-rebound",
+      "frameIndex": 1
+    },
+    {
+      "id": "fx/fx-guard-rebound/frame-02",
+      "name": "护持反震·盾面回弹",
+      "file": "assets/fx/fx-guard-rebound/frame-02.png",
+      "category": "fx",
+      "width": 672,
+      "height": 672,
+      "sha256": "b10c3b5c57177d55f694b25569ca3fc0528b6f9a8fbd126cd2bfe369de2f2749",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "generationRecord": "assets/fx/fx-guard-rebound/frame-02.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "clipId": "fx-guard-rebound",
+      "frameIndex": 2
+    },
+    {
+      "id": "fx/fx-guard-rebound/frame-03",
+      "name": "护持反震·金环外扩峰值",
+      "file": "assets/fx/fx-guard-rebound/frame-03.png",
+      "category": "fx",
+      "width": 672,
+      "height": 672,
+      "sha256": "314ffd99d46576580531c925417c8a3d7a3e47f24c28a247f534ac0d1fb1a9aa",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "generationRecord": "assets/fx/fx-guard-rebound/frame-03.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "clipId": "fx-guard-rebound",
+      "frameIndex": 3
+    },
+    {
+      "id": "fx/fx-guard-rebound/frame-04",
+      "name": "护持反震·金环与玉盾分离",
+      "file": "assets/fx/fx-guard-rebound/frame-04.png",
+      "category": "fx",
+      "width": 672,
+      "height": 672,
+      "sha256": "0caf03cadae80a69b9d1478fcd5c0a4e2a4da90738a44480cbaacc5c9546c8f3",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "generationRecord": "assets/fx/fx-guard-rebound/frame-04.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "clipId": "fx-guard-rebound",
+      "frameIndex": 4
+    },
+    {
+      "id": "fx/fx-guard-rebound/frame-05",
+      "name": "护持反震·光弧断开",
+      "file": "assets/fx/fx-guard-rebound/frame-05.png",
+      "category": "fx",
+      "width": 672,
+      "height": 672,
+      "sha256": "849cf6db9dfde04d64ed0557488943cfae12374e47e50b703d6c892d4678a9fd",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "generationRecord": "assets/fx/fx-guard-rebound/frame-05.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "clipId": "fx-guard-rebound",
+      "frameIndex": 5
+    },
+    {
+      "id": "fx/fx-guard-rebound/frame-06",
+      "name": "护持反震·边缘余光",
+      "file": "assets/fx/fx-guard-rebound/frame-06.png",
+      "category": "fx",
+      "width": 672,
+      "height": 672,
+      "sha256": "88428f1991e14cbe6ce326bb5d5ddf82ba55c5abba55e3a0a3c135ed5d377e33",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "generationRecord": "assets/fx/fx-guard-rebound/frame-06.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "clipId": "fx-guard-rebound",
+      "frameIndex": 6
+    },
+    {
+      "id": "fx/fx-guard-rebound/frame-07",
+      "name": "护持反震·消散",
+      "file": "assets/fx/fx-guard-rebound/frame-07.png",
+      "category": "fx",
+      "width": 672,
+      "height": 672,
+      "sha256": "d873cfec0feabfbb904545f2751e5a74349e4d7d4730a2954afa075c67c76380",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "generationRecord": "assets/fx/fx-guard-rebound/frame-07.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "clipId": "fx-guard-rebound",
+      "frameIndex": 7
+    },
+    {
+      "id": "fx/fx-chain-lightning/beam-segment",
+      "name": "紫雷连锁弧段",
+      "file": "assets/fx/fx-chain-lightning/beam-segment.png",
+      "category": "fx",
+      "width": 1774,
+      "height": 288,
+      "sha256": "51489320d08d88932f155e30fd45cc3a9d21aa28aff9c49afa2f9c7cf3155b78",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/fx/fx-chain-lightning/manifest.json",
+      "generationRecord": "assets/fx/fx-chain-lightning/beam-segment.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0,
+        0.5
+      ],
+      "anchorPixels": [
+        0,
+        144
+      ],
+      "displaySize": [
+        192,
+        31
+      ],
+      "tile": {
+        "horizontalWrap": "repeat",
+        "verticalWrap": "clamp",
+        "startAnchorPixels": [
+          0,
+          144
+        ],
+        "endAnchorPixels": [
+          1774,
+          144
+        ],
+        "startAnchorNormalized": [
+          0,
+          0.5
+        ],
+        "endAnchorNormalized": [
+          1,
+          0.5
+        ],
+        "forward": [
+          1,
+          0
+        ],
+        "mirrorForReverse": true,
+        "nonStretchAxis": "y",
+        "suggestedDisplaySize": [
+          192,
+          31
+        ],
+        "suggestedMultipliersForSingleStretchX": [
+          0.68,
+          1.55
+        ],
+        "longerBeams": "沿 X 重复完整弧段，余长分摊至各段或对最后一个完整弧段仅调整 X，保留两端共同半高轴。只裁末段 UV 时，以可见电弧在裁切处的实际高度挂接。",
+        "rightEndpointEdgeCoordinate": 1774,
+        "lastStoredColumn": 1773,
+        "displayScaleNote": "参考尺寸仅用于画面分辨，连接两目标时以端点间距为准。"
+      }
+    },
+    {
+      "id": "characters/classics-v1/guan-yu",
+      "name": "关羽",
+      "file": "assets/characters/classics-v1/guan-yu.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "5e5406c24e1a3a96c91576cad45de7a75933e6de1ed9d0654cb391121a0ca2fc",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/characters/classics-v1/manifest.json",
+      "generationRecord": "assets/characters/classics-v1/guan-yu.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "role": "original_classical_full_body",
+      "work": "三国演义"
+    },
+    {
+      "id": "characters/classics-v1/lu-zhishen",
+      "name": "鲁智深",
+      "file": "assets/characters/classics-v1/lu-zhishen.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "67ed822cb5cb88877e25cb59741031786d7a531ab9faff8af2dc5f1fda3e693e",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/characters/classics-v1/manifest.json",
+      "generationRecord": "assets/characters/classics-v1/lu-zhishen.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "role": "original_classical_full_body",
+      "work": "水浒传"
+    },
+    {
+      "id": "characters/classics-v1/sun-wukong",
+      "name": "孙悟空",
+      "file": "assets/characters/classics-v1/sun-wukong.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "5c36110c409de857f54f4cdc1e55ce25888d87c5c99184e04462ff716e50f12c",
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchorCoordinateSystem": "normalized_top_left",
+      "manifest": "assets/characters/classics-v1/manifest.json",
+      "generationRecord": "assets/characters/classics-v1/sun-wukong.png.generation.json",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false,
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "role": "original_classical_full_body",
+      "work": "西游记"
+    }
+  ],
+  "clips": [
+    {
+      "id": "fx-guard-rebound",
+      "kind": "fx_frames",
+      "manifest": "assets/fx/fx-guard-rebound/manifest.json",
+      "frameCount": 8,
+      "durationMs": 420,
+      "durationsMs": [
+        39,
+        45,
+        47,
+        50,
+        55,
+        55,
+        59,
+        70
+      ],
+      "frames": [
+        "fx/fx-guard-rebound/frame-00",
+        "fx/fx-guard-rebound/frame-01",
+        "fx/fx-guard-rebound/frame-02",
+        "fx/fx-guard-rebound/frame-03",
+        "fx/fx-guard-rebound/frame-04",
+        "fx/fx-guard-rebound/frame-05",
+        "fx/fx-guard-rebound/frame-06",
+        "fx/fx-guard-rebound/frame-07"
+      ],
+      "loop": false,
+      "canvas": [
+        672,
+        672
+      ],
+      "root": [
+        0.5,
+        0.5
+      ],
+      "rootPixels": [
+        336,
+        336
+      ],
+      "forward": [
+        0,
+        -1
+      ],
+      "reviewPreview": "assets-preview/clips/fx-guard-rebound.webp",
+      "status": "candidate_pending_user_visual_review",
+      "releaseReady": false
+    }
+  ]
+}

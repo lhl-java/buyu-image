@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ornaments/multiplayer-v2/halo-chain-lightning",
+  "name": "紫电连锁鱼专属光环",
+  "file": "assets/ornaments/multiplayer-v2/halo-chain-lightning.png",
+  "generationRecord": "assets/ornaments/multiplayer-v2/halo-chain-lightning.png.generation.json",
+  "sha256": "9e79b10530d35a93db1c0472c451fb8d613873072323f6325d17036c245a06d7",
+  "width": 992,
+  "height": 640,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-29T22:35:40-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png",
+      "sha256": "745c049dc2712431e9c80057c914214ff1a8fe6c5544cfa3c9e6a6b1add6c251",
+      "generationRecord": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_optical_center_registration",
+    "sourceRect": [
+      0,
+      112,
+      732,
+      548
+    ],
+    "sourceCenterPixels": [
+      365,
+      351
+    ],
+    "canvasOffset": [
+      131,
+      81
+    ],
+    "sourceSeamAlphaMax": 6,
+    "sourceCoreAlphaMax": 19,
+    "centralLowAlphaFadePx": 20,
+    "cleanup": "Fade only alpha <=12 at the source ownership seam and alpha <=24 at the center; zero alpha <=3.",
+    "resized": false,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    496.0,
+    320.0
+  ],
+  "logicalCanvas": [
+    992,
+    640
+  ],
+  "displaySize": [
+    208,
+    134
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      140,
+      125,
+      859,
+      484
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.13407,
+    "rgbAtAlphaZero": 0
+  },
+  "renderLayer": "fish_underlay",
+  "renderOrderHint": 9,
+  "sourceSubtype": "static",
+  "centerTransparentRect": [
+    371,
+    274,
+    621,
+    366
+  ],
+  "centerAlphaMax": 0,
+  "identification": "紫电折线、分叉电弧、星芒"
+}

@@ -1,0 +1,1223 @@
+{
+  "schemaVersion": 1,
+  "id": "fx-guard-rebound",
+  "name": "护持反震成功",
+  "source": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+  "sourceWidth": 1774,
+  "sourceHeight": 887,
+  "status": "art_qa_pending_user_review",
+  "coordinateSystem": "像素原点在左上，正 X 向右，正 Y 向下。",
+  "output": "assets/fx/fx-guard-rebound",
+  "canvas": [
+    672,
+    672
+  ],
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    336,
+    336
+  ],
+  "displaySize": [
+    256,
+    256
+  ],
+  "animation": {
+    "order": "row-major",
+    "frames": 8,
+    "loop": false,
+    "canvas": [
+      672,
+      672
+    ],
+    "root": [
+      0.5,
+      0.5
+    ],
+    "rootPixels": [
+      336,
+      336
+    ],
+    "frameDurationsMs": [
+      39,
+      45,
+      47,
+      50,
+      55,
+      55,
+      59,
+      70
+    ],
+    "durationMs": 420,
+    "forward": [
+      0,
+      -1
+    ],
+    "files": [
+      "assets/fx/fx-guard-rebound/frame-00.png",
+      "assets/fx/fx-guard-rebound/frame-01.png",
+      "assets/fx/fx-guard-rebound/frame-02.png",
+      "assets/fx/fx-guard-rebound/frame-03.png",
+      "assets/fx/fx-guard-rebound/frame-04.png",
+      "assets/fx/fx-guard-rebound/frame-05.png",
+      "assets/fx/fx-guard-rebound/frame-06.png",
+      "assets/fx/fx-guard-rebound/frame-07.png"
+    ],
+    "attachTo": "承受冲击的炮台护盾中心，与护盾同向，金色主反震弧朝正前方",
+    "trigger": "护持灵盾已成功挡下 Boss 攻击",
+    "phases": [
+      "迎击压缩",
+      "最大压缩",
+      "盾面回弹",
+      "金环外扩峰值",
+      "金环与玉盾分离",
+      "光弧断开",
+      "边缘余光",
+      "消散"
+    ]
+  },
+  "sourceGrid": {
+    "rows": 2,
+    "cols": 4,
+    "cells": [
+      {
+        "frame": 0,
+        "sourceRectLTRB": [
+          0,
+          0,
+          444,
+          444
+        ],
+        "boundsAlphaGt3": [
+          64,
+          140,
+          387,
+          359
+        ],
+        "marginsLTRB": [
+          64,
+          140,
+          57,
+          85
+        ],
+        "marginRatioLTRB": [
+          0.14414,
+          0.31532,
+          0.12838,
+          0.19144
+        ],
+        "edgeMaxAlphaLTRB": [
+          2,
+          1,
+          2,
+          3
+        ],
+        "transparentPixelCount": 45950,
+        "translucentPixelCount": 151186,
+        "maxAlpha": 251
+      },
+      {
+        "frame": 1,
+        "sourceRectLTRB": [
+          444,
+          0,
+          887,
+          444
+        ],
+        "boundsAlphaGt3": [
+          54,
+          154,
+          397,
+          434
+        ],
+        "marginsLTRB": [
+          54,
+          154,
+          46,
+          10
+        ],
+        "marginRatioLTRB": [
+          0.1219,
+          0.34685,
+          0.10384,
+          0.02252
+        ],
+        "edgeMaxAlphaLTRB": [
+          2,
+          1,
+          2,
+          3
+        ],
+        "transparentPixelCount": 34425,
+        "translucentPixelCount": 162267,
+        "maxAlpha": 252
+      },
+      {
+        "frame": 2,
+        "sourceRectLTRB": [
+          887,
+          0,
+          1330,
+          444
+        ],
+        "boundsAlphaGt3": [
+          78,
+          11,
+          391,
+          395
+        ],
+        "marginsLTRB": [
+          78,
+          11,
+          52,
+          49
+        ],
+        "marginRatioLTRB": [
+          0.17607,
+          0.02477,
+          0.11738,
+          0.11036
+        ],
+        "edgeMaxAlphaLTRB": [
+          2,
+          2,
+          3,
+          2
+        ],
+        "transparentPixelCount": 3625,
+        "translucentPixelCount": 193067,
+        "maxAlpha": 252
+      },
+      {
+        "frame": 3,
+        "sourceRectLTRB": [
+          1330,
+          0,
+          1774,
+          444
+        ],
+        "boundsAlphaGt3": [
+          5,
+          44,
+          416,
+          431
+        ],
+        "marginsLTRB": [
+          5,
+          44,
+          28,
+          13
+        ],
+        "marginRatioLTRB": [
+          0.01126,
+          0.0991,
+          0.06306,
+          0.02928
+        ],
+        "edgeMaxAlphaLTRB": [
+          3,
+          2,
+          2,
+          2
+        ],
+        "transparentPixelCount": 2456,
+        "translucentPixelCount": 194680,
+        "maxAlpha": 253
+      },
+      {
+        "frame": 4,
+        "sourceRectLTRB": [
+          0,
+          444,
+          444,
+          887
+        ],
+        "boundsAlphaGt3": [
+          0,
+          19,
+          444,
+          415
+        ],
+        "marginsLTRB": [
+          0,
+          19,
+          0,
+          28
+        ],
+        "marginRatioLTRB": [
+          0.0,
+          0.04289,
+          0.0,
+          0.06321
+        ],
+        "edgeMaxAlphaLTRB": [
+          6,
+          3,
+          5,
+          3
+        ],
+        "transparentPixelCount": 1393,
+        "translucentPixelCount": 195299,
+        "maxAlpha": 252
+      },
+      {
+        "frame": 5,
+        "sourceRectLTRB": [
+          444,
+          444,
+          887,
+          887
+        ],
+        "boundsAlphaGt3": [
+          0,
+          10,
+          411,
+          396
+        ],
+        "marginsLTRB": [
+          0,
+          10,
+          32,
+          47
+        ],
+        "marginRatioLTRB": [
+          0.0,
+          0.02257,
+          0.07223,
+          0.10609
+        ],
+        "edgeMaxAlphaLTRB": [
+          6,
+          3,
+          2,
+          2
+        ],
+        "transparentPixelCount": 5076,
+        "translucentPixelCount": 191173,
+        "maxAlpha": 244
+      },
+      {
+        "frame": 6,
+        "sourceRectLTRB": [
+          887,
+          444,
+          1330,
+          887
+        ],
+        "boundsAlphaGt3": [
+          39,
+          72,
+          401,
+          392
+        ],
+        "marginsLTRB": [
+          39,
+          72,
+          42,
+          51
+        ],
+        "marginRatioLTRB": [
+          0.08804,
+          0.16253,
+          0.09481,
+          0.11512
+        ],
+        "edgeMaxAlphaLTRB": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "transparentPixelCount": 44494,
+        "translucentPixelCount": 151755,
+        "maxAlpha": 239
+      },
+      {
+        "frame": 7,
+        "sourceRectLTRB": [
+          1330,
+          444,
+          1774,
+          887
+        ],
+        "boundsAlphaGt3": [
+          91,
+          99,
+          331,
+          348
+        ],
+        "marginsLTRB": [
+          91,
+          99,
+          113,
+          95
+        ],
+        "marginRatioLTRB": [
+          0.20495,
+          0.22348,
+          0.2545,
+          0.21445
+        ],
+        "edgeMaxAlphaLTRB": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "transparentPixelCount": 116387,
+        "translucentPixelCount": 80305,
+        "maxAlpha": 233
+      }
+    ]
+  },
+  "review": {
+    "minRuntimeMarginRatio": 0.12202,
+    "allOutputEdgeMaxAlpha": 0,
+    "distinctFrameHashes": 8,
+    "visualCenterBoxLTRB": [
+      316,
+      316,
+      356,
+      356
+    ],
+    "visualCenterBoxMaximumAlphaPerFrame": [
+      0,
+      23,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sourceRawMarginReference": 0.12,
+    "sourceMarginWarnings": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "frame-00",
+      "name": "护持反震·迎击压缩",
+      "file": "assets/fx/fx-guard-rebound/frame-00.png",
+      "sha256": "504d2f693ab5d6d370373257d1795adecd62a342fe30b83a18f9ab6e3d3d2ccd",
+      "width": 672,
+      "height": 672,
+      "format": "RGBA PNG",
+      "status": "art_qa_pending_user_review",
+      "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+          "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+          "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "operation": {
+        "type": "native_grid_crop_integer_registration",
+        "sourceRectLTRB": [
+          0,
+          0,
+          444,
+          444
+        ],
+        "nativeCellSize": [
+          444,
+          444
+        ],
+        "anchorInSourceCellPixels": [
+          222,
+          271
+        ],
+        "offsetInOutputPixels": [
+          114,
+          65
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 6,
+          "preserveAtOrAbove": 19,
+          "frameOpacity": 0.95,
+          "zeroRGBAtAlphaZero": true
+        },
+        "resized": false,
+        "upscaled": false
+      },
+      "qa": {
+        "boundsAlphaGt3": [
+          183,
+          221,
+          491,
+          414
+        ],
+        "marginsLTRB": [
+          183,
+          221,
+          181,
+          258
+        ],
+        "marginRatioLTRB": [
+          0.27232,
+          0.32887,
+          0.26935,
+          0.38393
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentPixelCount": 426298,
+        "translucentPixelCount": 25286,
+        "maxAlpha": 238
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "animation": {
+        "loop": false,
+        "frameIndex": 0,
+        "frames": 8,
+        "durationMs": 39,
+        "phase": "迎击压缩",
+        "root": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-01",
+      "name": "护持反震·最大压缩",
+      "file": "assets/fx/fx-guard-rebound/frame-01.png",
+      "sha256": "fd10913503aa18c8a03fd377325c8908819c597eaa03d11eb7a283f730ee3d41",
+      "width": 672,
+      "height": 672,
+      "format": "RGBA PNG",
+      "status": "art_qa_pending_user_review",
+      "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+          "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+          "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "operation": {
+        "type": "native_grid_crop_integer_registration",
+        "sourceRectLTRB": [
+          444,
+          0,
+          887,
+          444
+        ],
+        "nativeCellSize": [
+          443,
+          444
+        ],
+        "anchorInSourceCellPixels": [
+          224,
+          309
+        ],
+        "offsetInOutputPixels": [
+          112,
+          27
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 6,
+          "preserveAtOrAbove": 19,
+          "frameOpacity": 1,
+          "zeroRGBAtAlphaZero": true
+        },
+        "resized": false,
+        "upscaled": false
+      },
+      "qa": {
+        "boundsAlphaGt3": [
+          172,
+          191,
+          498,
+          387
+        ],
+        "marginsLTRB": [
+          172,
+          191,
+          174,
+          285
+        ],
+        "marginRatioLTRB": [
+          0.25595,
+          0.28423,
+          0.25893,
+          0.42411
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentPixelCount": 411083,
+        "translucentPixelCount": 40501,
+        "maxAlpha": 252
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "animation": {
+        "loop": false,
+        "frameIndex": 1,
+        "frames": 8,
+        "durationMs": 45,
+        "phase": "最大压缩",
+        "root": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-02",
+      "name": "护持反震·盾面回弹",
+      "file": "assets/fx/fx-guard-rebound/frame-02.png",
+      "sha256": "b10c3b5c57177d55f694b25569ca3fc0528b6f9a8fbd126cd2bfe369de2f2749",
+      "width": 672,
+      "height": 672,
+      "format": "RGBA PNG",
+      "status": "art_qa_pending_user_review",
+      "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+          "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+          "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "operation": {
+        "type": "native_grid_crop_integer_registration",
+        "sourceRectLTRB": [
+          887,
+          0,
+          1330,
+          444
+        ],
+        "nativeCellSize": [
+          443,
+          444
+        ],
+        "anchorInSourceCellPixels": [
+          226,
+          273
+        ],
+        "offsetInOutputPixels": [
+          110,
+          63
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 6,
+          "preserveAtOrAbove": 19,
+          "frameOpacity": 1,
+          "zeroRGBAtAlphaZero": true
+        },
+        "resized": false,
+        "upscaled": false
+      },
+      "qa": {
+        "boundsAlphaGt3": [
+          195,
+          82,
+          479,
+          447
+        ],
+        "marginsLTRB": [
+          195,
+          82,
+          193,
+          225
+        ],
+        "marginRatioLTRB": [
+          0.29018,
+          0.12202,
+          0.2872,
+          0.33482
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentPixelCount": 391032,
+        "translucentPixelCount": 60552,
+        "maxAlpha": 252
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "animation": {
+        "loop": false,
+        "frameIndex": 2,
+        "frames": 8,
+        "durationMs": 47,
+        "phase": "盾面回弹",
+        "root": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-03",
+      "name": "护持反震·金环外扩峰值",
+      "file": "assets/fx/fx-guard-rebound/frame-03.png",
+      "sha256": "314ffd99d46576580531c925417c8a3d7a3e47f24c28a247f534ac0d1fb1a9aa",
+      "width": 672,
+      "height": 672,
+      "format": "RGBA PNG",
+      "status": "art_qa_pending_user_review",
+      "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+          "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+          "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "operation": {
+        "type": "native_grid_crop_integer_registration",
+        "sourceRectLTRB": [
+          1330,
+          0,
+          1774,
+          444
+        ],
+        "nativeCellSize": [
+          444,
+          444
+        ],
+        "anchorInSourceCellPixels": [
+          216,
+          252
+        ],
+        "offsetInOutputPixels": [
+          120,
+          84
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 6,
+          "preserveAtOrAbove": 19,
+          "frameOpacity": 1,
+          "zeroRGBAtAlphaZero": true
+        },
+        "resized": false,
+        "upscaled": false
+      },
+      "qa": {
+        "boundsAlphaGt3": [
+          141,
+          134,
+          530,
+          499
+        ],
+        "marginsLTRB": [
+          141,
+          134,
+          142,
+          173
+        ],
+        "marginRatioLTRB": [
+          0.20982,
+          0.1994,
+          0.21131,
+          0.25744
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentPixelCount": 367248,
+        "translucentPixelCount": 84336,
+        "maxAlpha": 253
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "animation": {
+        "loop": false,
+        "frameIndex": 3,
+        "frames": 8,
+        "durationMs": 50,
+        "phase": "金环外扩峰值",
+        "root": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-04",
+      "name": "护持反震·金环与玉盾分离",
+      "file": "assets/fx/fx-guard-rebound/frame-04.png",
+      "sha256": "0caf03cadae80a69b9d1478fcd5c0a4e2a4da90738a44480cbaacc5c9546c8f3",
+      "width": 672,
+      "height": 672,
+      "format": "RGBA PNG",
+      "status": "art_qa_pending_user_review",
+      "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+          "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+          "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "operation": {
+        "type": "native_grid_crop_integer_registration",
+        "sourceRectLTRB": [
+          0,
+          444,
+          444,
+          887
+        ],
+        "nativeCellSize": [
+          444,
+          443
+        ],
+        "anchorInSourceCellPixels": [
+          221,
+          225
+        ],
+        "offsetInOutputPixels": [
+          115,
+          111
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 6,
+          "preserveAtOrAbove": 19,
+          "frameOpacity": 0.85,
+          "zeroRGBAtAlphaZero": true
+        },
+        "resized": false,
+        "upscaled": false
+      },
+      "qa": {
+        "boundsAlphaGt3": [
+          130,
+          146,
+          543,
+          514
+        ],
+        "marginsLTRB": [
+          130,
+          146,
+          129,
+          158
+        ],
+        "marginRatioLTRB": [
+          0.19345,
+          0.21726,
+          0.19196,
+          0.23512
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentPixelCount": 369614,
+        "translucentPixelCount": 81970,
+        "maxAlpha": 214
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "animation": {
+        "loop": false,
+        "frameIndex": 4,
+        "frames": 8,
+        "durationMs": 55,
+        "phase": "金环与玉盾分离",
+        "root": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-05",
+      "name": "护持反震·光弧断开",
+      "file": "assets/fx/fx-guard-rebound/frame-05.png",
+      "sha256": "849cf6db9dfde04d64ed0557488943cfae12374e47e50b703d6c892d4678a9fd",
+      "width": 672,
+      "height": 672,
+      "format": "RGBA PNG",
+      "status": "art_qa_pending_user_review",
+      "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+          "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+          "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "operation": {
+        "type": "native_grid_crop_integer_registration",
+        "sourceRectLTRB": [
+          444,
+          444,
+          887,
+          887
+        ],
+        "nativeCellSize": [
+          443,
+          443
+        ],
+        "anchorInSourceCellPixels": [
+          218,
+          218
+        ],
+        "offsetInOutputPixels": [
+          118,
+          118
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 6,
+          "preserveAtOrAbove": 19,
+          "frameOpacity": 0.62,
+          "zeroRGBAtAlphaZero": true
+        },
+        "resized": false,
+        "upscaled": false
+      },
+      "qa": {
+        "boundsAlphaGt3": [
+          146,
+          172,
+          526,
+          507
+        ],
+        "marginsLTRB": [
+          146,
+          172,
+          146,
+          165
+        ],
+        "marginRatioLTRB": [
+          0.21726,
+          0.25595,
+          0.21726,
+          0.24554
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentPixelCount": 415294,
+        "translucentPixelCount": 36290,
+        "maxAlpha": 151
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "animation": {
+        "loop": false,
+        "frameIndex": 5,
+        "frames": 8,
+        "durationMs": 55,
+        "phase": "光弧断开",
+        "root": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-06",
+      "name": "护持反震·边缘余光",
+      "file": "assets/fx/fx-guard-rebound/frame-06.png",
+      "sha256": "88428f1991e14cbe6ce326bb5d5ddf82ba55c5abba55e3a0a3c135ed5d377e33",
+      "width": 672,
+      "height": 672,
+      "format": "RGBA PNG",
+      "status": "art_qa_pending_user_review",
+      "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+          "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+          "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "operation": {
+        "type": "native_grid_crop_integer_registration",
+        "sourceRectLTRB": [
+          887,
+          444,
+          1330,
+          887
+        ],
+        "nativeCellSize": [
+          443,
+          443
+        ],
+        "anchorInSourceCellPixels": [
+          218,
+          223
+        ],
+        "offsetInOutputPixels": [
+          118,
+          113
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 6,
+          "preserveAtOrAbove": 19,
+          "frameOpacity": 0.38,
+          "zeroRGBAtAlphaZero": true
+        },
+        "resized": false,
+        "upscaled": false
+      },
+      "qa": {
+        "boundsAlphaGt3": [
+          163,
+          189,
+          513,
+          498
+        ],
+        "marginsLTRB": [
+          163,
+          189,
+          159,
+          174
+        ],
+        "marginRatioLTRB": [
+          0.24256,
+          0.28125,
+          0.23661,
+          0.25893
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentPixelCount": 442126,
+        "translucentPixelCount": 9458,
+        "maxAlpha": 91
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "animation": {
+        "loop": false,
+        "frameIndex": 6,
+        "frames": 8,
+        "durationMs": 59,
+        "phase": "边缘余光",
+        "root": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frame-07",
+      "name": "护持反震·消散",
+      "file": "assets/fx/fx-guard-rebound/frame-07.png",
+      "sha256": "d873cfec0feabfbb904545f2751e5a74349e4d7d4730a2954afa075c67c76380",
+      "width": 672,
+      "height": 672,
+      "format": "RGBA PNG",
+      "status": "art_qa_pending_user_review",
+      "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "derivedFrom": [
+        {
+          "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+          "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+          "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "operation": {
+        "type": "native_grid_crop_integer_registration",
+        "sourceRectLTRB": [
+          1330,
+          444,
+          1774,
+          887
+        ],
+        "nativeCellSize": [
+          444,
+          443
+        ],
+        "anchorInSourceCellPixels": [
+          213,
+          222
+        ],
+        "offsetInOutputPixels": [
+          123,
+          114
+        ],
+        "alphaCleanup": {
+          "transparentAtOrBelow": 6,
+          "preserveAtOrAbove": 19,
+          "frameOpacity": 0.15,
+          "zeroRGBAtAlphaZero": true
+        },
+        "resized": false,
+        "upscaled": false
+      },
+      "qa": {
+        "boundsAlphaGt3": [
+          222,
+          219,
+          448,
+          457
+        ],
+        "marginsLTRB": [
+          222,
+          219,
+          224,
+          215
+        ],
+        "marginRatioLTRB": [
+          0.33036,
+          0.32589,
+          0.33333,
+          0.31994
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transparentPixelCount": 449754,
+        "translucentPixelCount": 1830,
+        "maxAlpha": 35
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorPixels": [
+        336,
+        336
+      ],
+      "displaySize": [
+        256,
+        256
+      ],
+      "animation": {
+        "loop": false,
+        "frameIndex": 7,
+        "frames": 8,
+        "durationMs": 70,
+        "phase": "消散",
+        "root": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ]
+}

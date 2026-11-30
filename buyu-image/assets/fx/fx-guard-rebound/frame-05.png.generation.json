@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-05",
+  "name": "护持反震·光弧断开",
+  "file": "assets/fx/fx-guard-rebound/frame-05.png",
+  "sha256": "849cf6db9dfde04d64ed0557488943cfae12374e47e50b703d6c892d4678a9fd",
+  "width": 672,
+  "height": 672,
+  "format": "RGBA PNG",
+  "status": "art_qa_pending_user_review",
+  "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+      "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+    }
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": {
+    "type": "native_grid_crop_integer_registration",
+    "sourceRectLTRB": [
+      444,
+      444,
+      887,
+      887
+    ],
+    "nativeCellSize": [
+      443,
+      443
+    ],
+    "anchorInSourceCellPixels": [
+      218,
+      218
+    ],
+    "offsetInOutputPixels": [
+      118,
+      118
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 6,
+      "preserveAtOrAbove": 19,
+      "frameOpacity": 0.62,
+      "zeroRGBAtAlphaZero": true
+    },
+    "resized": false,
+    "upscaled": false
+  },
+  "qa": {
+    "boundsAlphaGt3": [
+      146,
+      172,
+      526,
+      507
+    ],
+    "marginsLTRB": [
+      146,
+      172,
+      146,
+      165
+    ],
+    "marginRatioLTRB": [
+      0.21726,
+      0.25595,
+      0.21726,
+      0.24554
+    ],
+    "edgeMaxAlphaLTRB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "transparentPixelCount": 415294,
+    "translucentPixelCount": 36290,
+    "maxAlpha": 151
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    336,
+    336
+  ],
+  "displaySize": [
+    256,
+    256
+  ],
+  "animation": {
+    "loop": false,
+    "frameIndex": 5,
+    "frames": 8,
+    "durationMs": 55,
+    "phase": "光弧断开",
+    "root": [
+      0.5,
+      0.5
+    ]
+  }
+}

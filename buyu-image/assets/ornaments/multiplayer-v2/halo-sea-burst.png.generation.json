@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ornaments/multiplayer-v2/halo-sea-burst",
+  "name": "灵爆震海鱼专属光环",
+  "file": "assets/ornaments/multiplayer-v2/halo-sea-burst.png",
+  "generationRecord": "assets/ornaments/multiplayer-v2/halo-sea-burst.png.generation.json",
+  "sha256": "ad9341140521a47c838c9498db156b1c750d82c485ffad28e2fe6b2bc0993c2a",
+  "width": 992,
+  "height": 640,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-29T22:35:40-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png",
+      "sha256": "745c049dc2712431e9c80057c914214ff1a8fe6c5544cfa3c9e6a6b1add6c251",
+      "generationRecord": "designs/production-v3/multiplayer-v2/combat-hud/rare-fish-halo-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_integer_optical_center_registration",
+    "sourceRect": [
+      732,
+      112,
+      1463,
+      548
+    ],
+    "sourceCenterPixels": [
+      1086,
+      355
+    ],
+    "canvasOffset": [
+      142,
+      77
+    ],
+    "sourceSeamAlphaMax": 6,
+    "sourceCoreAlphaMax": 11,
+    "centralLowAlphaFadePx": 20,
+    "cleanup": "Fade only alpha <=12 at the source ownership seam and alpha <=24 at the center; zero alpha <=3.",
+    "resized": false,
+    "upscaled": false
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    496.0,
+    320.0
+  ],
+  "logicalCanvas": [
+    992,
+    640
+  ],
+  "displaySize": [
+    208,
+    134
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      146,
+      97,
+      867,
+      492
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.12601,
+    "rgbAtAlphaZero": 0
+  },
+  "renderLayer": "fish_underlay",
+  "renderOrderHint": 9,
+  "sourceSubtype": "static",
+  "centerTransparentRect": [
+    371,
+    274,
+    621,
+    366
+  ],
+  "centerAlphaMax": 0,
+  "identification": "朱砂短弧、三向外扩震焰"
+}

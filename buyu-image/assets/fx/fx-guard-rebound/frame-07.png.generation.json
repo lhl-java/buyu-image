@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-07",
+  "name": "护持反震·消散",
+  "file": "assets/fx/fx-guard-rebound/frame-07.png",
+  "sha256": "d873cfec0feabfbb904545f2751e5a74349e4d7d4730a2954afa075c67c76380",
+  "width": 672,
+  "height": 672,
+  "format": "RGBA PNG",
+  "status": "art_qa_pending_user_review",
+  "nativeSource": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png",
+      "sha256": "3e15fee57929e2b8c6862214e8cd19b6118b33dbfade5a8c9dc6c9daf77a221f",
+      "generationRecord": "designs/production-v3/multiplayer-v2/fx-guard-rebound/fx-guard-rebound.png.generation.json"
+    }
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": {
+    "type": "native_grid_crop_integer_registration",
+    "sourceRectLTRB": [
+      1330,
+      444,
+      1774,
+      887
+    ],
+    "nativeCellSize": [
+      444,
+      443
+    ],
+    "anchorInSourceCellPixels": [
+      213,
+      222
+    ],
+    "offsetInOutputPixels": [
+      123,
+      114
+    ],
+    "alphaCleanup": {
+      "transparentAtOrBelow": 6,
+      "preserveAtOrAbove": 19,
+      "frameOpacity": 0.15,
+      "zeroRGBAtAlphaZero": true
+    },
+    "resized": false,
+    "upscaled": false
+  },
+  "qa": {
+    "boundsAlphaGt3": [
+      222,
+      219,
+      448,
+      457
+    ],
+    "marginsLTRB": [
+      222,
+      219,
+      224,
+      215
+    ],
+    "marginRatioLTRB": [
+      0.33036,
+      0.32589,
+      0.33333,
+      0.31994
+    ],
+    "edgeMaxAlphaLTRB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "transparentPixelCount": 449754,
+    "translucentPixelCount": 1830,
+    "maxAlpha": 35
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorPixels": [
+    336,
+    336
+  ],
+  "displaySize": [
+    256,
+    256
+  ],
+  "animation": {
+    "loop": false,
+    "frameIndex": 7,
+    "frames": 8,
+    "durationMs": 70,
+    "phase": "消散",
+    "root": [
+      0.5,
+      0.5
+    ]
+  }
+}

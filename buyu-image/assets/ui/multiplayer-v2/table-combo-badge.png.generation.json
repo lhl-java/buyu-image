@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "ui/multiplayer-v2/table-combo-badge",
+  "name": "全桌同桌合击徽章底板",
+  "file": "assets/ui/multiplayer-v2/table-combo-badge.png",
+  "generationRecord": "assets/ui/multiplayer-v2/table-combo-badge.png.generation.json",
+  "sha256": "4239c3c4f8e607e9a05642d5e10502511e404099892239f7204065cbcf0f2c65",
+  "width": 2048,
+  "height": 379,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-29T22:35:40-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/production-v3/multiplayer-v2/combat-hud/battle-callout-source.png",
+      "sha256": "65e673f4cc92c6991b999e311059719e1d5244b0b3879d74841cdc533c6893d7",
+      "generationRecord": "designs/production-v3/multiplayer-v2/combat-hud/battle-callout-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "native_ownership_crop_then_downsample",
+    "sourceRect": [
+      0,
+      19,
+      2172,
+      378
+    ],
+    "sourceTrimBBox": [
+      76,
+      30,
+      2095,
+      342
+    ],
+    "padding": [
+      71,
+      44,
+      71,
+      44
+    ],
+    "cleanup": "Zero alpha <=3; keep all meaningful connected components and their 2 px edge fragments.",
+    "resized": true,
+    "upscaled": false,
+    "paddedNativeCanvas": [
+      2161,
+      400
+    ],
+    "exportCanvas": [
+      2048,
+      379
+    ],
+    "resampler": "Pillow RGBA LANCZOS"
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    1024.0,
+    189.5
+  ],
+  "logicalCanvas": [
+    2048,
+    379
+  ],
+  "displaySize": [
+    415,
+    77
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      67,
+      42,
+      1981,
+      338
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.03271,
+    "rgbAtAlphaZero": 0
+  },
+  "textFree": true,
+  "sampleDynamicCopy": "同桌 4 人合击 ×1.40",
+  "contentRect": [
+    491,
+    128,
+    1643,
+    245
+  ],
+  "textAlign": "center",
+  "dynamicContentInsetsCoordinateSystem": "texture_pixels_top_left_exclusive",
+  "renderLayer": "combat_hud",
+  "usage": "局内合击增益播报",
+  "palette": "jade_enamel"
+}
