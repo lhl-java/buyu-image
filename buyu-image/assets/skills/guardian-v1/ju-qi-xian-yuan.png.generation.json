@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "skills/guardian-v1/ju-qi-xian-yuan",
+  "localId": "ju-qi-xian-yuan",
+  "category": "skills",
+  "name": "聚气仙缘",
+  "character": "青云道童",
+  "file": "assets/skills/guardian-v1/ju-qi-xian-yuan.png",
+  "generationRecord": "assets/skills/guardian-v1/ju-qi-xian-yuan.png.generation.json",
+  "sha256": "326d8f8d8d21195e2ac4e18dde022cff32f2082c92d2d4e94acee8df310b4433",
+  "generatedAt": "2026-11-30T02:27:01.013731-05:00",
+  "width": 416,
+  "height": 416,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "nativeSource": "designs/characters/guardian-v1/abilities/ju-qi-xian-yuan.png",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/guardian-v1/abilities/ju-qi-xian-yuan.png",
+      "sha256": "ccb2db2d88342434427389e1d77f787fa9e2fbc729b4905da5447251603de444",
+      "generationRecord": "designs/characters/guardian-v1/abilities/ju-qi-xian-yuan.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "alpha_crop_downsample_and_center",
+    "nativeImageSize": [
+      1254,
+      1254
+    ],
+    "sourceRect": [
+      22,
+      19,
+      1218,
+      1230
+    ],
+    "sourceRectFormat": "left_top_right_bottom_exclusive",
+    "nativeContentSize": [
+      1196,
+      1211
+    ],
+    "drawSize": [
+      395,
+      400
+    ],
+    "drawOffset": [
+      10,
+      8
+    ],
+    "alphaCleanup": "Alpha <=3 set to zero before and after sizing",
+    "resizeFilter": "Pillow RGBA Lanczos",
+    "resized": true,
+    "upscaled": false,
+    "zeroHiddenRgb": true
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "rootPixels": [
+    208,
+    208
+  ],
+  "displaySize": [
+    96,
+    96
+  ],
+  "seatDisplaySize": [
+    42,
+    42
+  ],
+  "registeredAlphaBBox": [
+    10,
+    8,
+    405,
+    408
+  ],
+  "registeredMinMargin": 8,
+  "technicalQa": {
+    "trueAlpha": true,
+    "allFourRuntimeEdgesTransparent": true,
+    "nonzeroAlphaBbox": [
+      10,
+      8,
+      405,
+      408
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "centerAlpha": 253,
+    "hiddenRgbPixelsCleared": 987
+  },
+  "status": "candidate_pending_user_visual_review",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelEvidence": "See source generation record; no new model call for this normalized copy."
+}

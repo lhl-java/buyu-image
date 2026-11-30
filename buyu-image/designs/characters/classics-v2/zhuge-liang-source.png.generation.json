@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/characters/classics-v2/zhuge-liang-source.png",
+  "sha256": "1c1c2f88f3707cf0967c3ed8d3f8f7393139b251d9098062e157c87cfb025b90",
+  "generatedAt": "2026-11-30T02:26:31-05:00",
+  "width": 1312,
+  "height": 1199,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-2a328c10-6dc2-4c24-83cd-0d3b0efbcc64",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-11-30",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/characters/classics-v2/zhuge-liang-source.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "道家 Q 版界面与人物画法"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "道家 Q 版界面与人物画法"
+    },
+    {
+      "file": "assets/characters/classics-v1/guan-yu.png",
+      "role": "首批古典人物的画法与比例"
+    }
+  ],
+  "evidence": {
+    "request": "designs/characters/classics-v2/zhuge-liang-source.request.json",
+    "receipt": "designs/characters/classics-v2/zhuge-liang-source.receipt.json"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

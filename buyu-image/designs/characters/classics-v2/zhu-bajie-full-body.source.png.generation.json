@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/characters/classics-v2/zhu-bajie-full-body.source.png",
+  "sha256": "2280e8038256830986db080611385cf02a36d172221bb05df6cfbcc6429f02b8",
+  "generatedAt": "2026-11-30T02:28:08-05:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-e189ee51-cfbf-4cf0-83d5-5924927a0f2b",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/characters/classics-v2/zhu-bajie-full-body.prompt.txt",
+  "references": [
+    {
+      "file": "assets/characters/classics-v1/sun-wukong.png",
+      "role": "existing classical chibi full-body proportions and paint style"
+    },
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI chibi illustration, materials and palette"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI chibi faces, palette and avatar differentiation"
+    }
+  ],
+  "evidence": {
+    "request": "designs/characters/classics-v2/zhu-bajie-full-body.request.json",
+    "receipt": "designs/characters/classics-v2/zhu-bajie-full-body.receipt.json"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

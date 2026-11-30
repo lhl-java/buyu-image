@@ -1,0 +1,1296 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v2",
+  "status": "candidate_pending_user_visual_review",
+  "illustrationType": "full_body_and_head_and_shoulders",
+  "fullBodyCanvas": [
+    1024,
+    1024
+  ],
+  "fullBodyRoot": [
+    512,
+    856
+  ],
+  "portraitCanvas": [
+    512,
+    512
+  ],
+  "portraitRoot": [
+    256,
+    256
+  ],
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/zhuge-liang",
+      "name": "诸葛亮",
+      "file": "assets/characters/classics-v2/zhuge-liang.png",
+      "generationRecord": "assets/characters/classics-v2/zhuge-liang.png.generation.json",
+      "sha256": "7443863992cc13a961ba1c0c98c984c3a71eb7abec412420f4f062823b0f3df6",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:38:12-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/zhuge-liang-source.png",
+          "sha256": "1c1c2f88f3707cf0967c3ed8d3f8f7393139b251d9098062e157c87cfb025b90",
+          "generationRecord": "designs/characters/classics-v2/zhuge-liang-source.png.generation.json",
+          "nativeSize": [
+            1312,
+            1199
+          ]
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_isotropic_downsample_and_register",
+        "sourceRect": [
+          265,
+          41,
+          1051,
+          1137
+        ],
+        "registeredOffset": [
+          267,
+          156,
+          769,
+          856
+        ],
+        "registeredContentSize": [
+          502,
+          700
+        ],
+        "resampling": "Lanczos",
+        "sourceRoot": [
+          648,
+          1137
+        ],
+        "resized": true,
+        "upscaled": false,
+        "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+      },
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          267,
+          156,
+          769,
+          856
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.15234,
+        "rgbAtAlphaZero": 0
+      },
+      "work": "三国演义",
+      "role": "original_classical_full_body",
+      "identification": "折巾 · 尖髯 · 羽扇",
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "previewDisplaySizes": [
+        [
+          360,
+          360
+        ]
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/zhuge-liang-portrait",
+      "name": "诸葛亮 头像",
+      "file": "assets/characters/classics-v2/zhuge-liang-portrait.png",
+      "generationRecord": "assets/characters/classics-v2/zhuge-liang-portrait.png.generation.json",
+      "sha256": "7d4961a58f3e249de0d9e1f9c85b786b95c18ca38d688ba3f3a5b91896012957",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:38:56-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/zhuge-liang-portrait-source.png",
+          "sha256": "634a94213cb47cefe35802dd0e8380b1d4c01175dcdf9d5d485d9d5c51b4d297",
+          "generationRecord": "designs/characters/classics-v2/zhuge-liang-portrait-source.png.generation.json",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_isotropic_downsample_and_register",
+        "sourceRect": [
+          215,
+          58,
+          1001,
+          1194
+        ],
+        "registeredOffset": [
+          100,
+          31,
+          411,
+          481
+        ],
+        "registeredContentSize": [
+          311,
+          450
+        ],
+        "resampling": "Lanczos",
+        "sourceRoot": [
+          608.0,
+          626.0
+        ],
+        "resized": true,
+        "upscaled": false,
+        "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256,
+        256
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "displaySize": [
+        64,
+        64
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          100,
+          31,
+          411,
+          481
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.06055,
+        "rgbAtAlphaZero": 0,
+        "maxRadiusAtAlpha32": 235.01
+      },
+      "work": "三国演义",
+      "role": "head_and_shoulders_portrait",
+      "identification": "折巾 · 尖髯 · 羽扇",
+      "characterAsset": "assets/characters/classics-v2/zhuge-liang.png",
+      "previewDisplaySizes": [
+        [
+          48,
+          48
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "usage": [
+        "四人渔桌座位头像框",
+        "好友列表",
+        "排行榜"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/zhao-yun",
+      "name": "赵云",
+      "file": "assets/characters/classics-v2/zhao-yun.png",
+      "generationRecord": "assets/characters/classics-v2/zhao-yun.png.generation.json",
+      "sha256": "f4d164411c27615655820b2cb7b9edab79a9444084e9c93323008810e97a3b23",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:38:13-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/zhao-yun-source.png",
+          "sha256": "3713ce9fbddca42af8436e983bf93f34ae58f420a16aa4da93aee1d7730c8fd4",
+          "generationRecord": "designs/characters/classics-v2/zhao-yun-source.png.generation.json",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_isotropic_downsample_and_register",
+        "sourceRect": [
+          229,
+          96,
+          999,
+          1151
+        ],
+        "registeredOffset": [
+          253,
+          156,
+          764,
+          856
+        ],
+        "registeredContentSize": [
+          511,
+          700
+        ],
+        "resampling": "Lanczos",
+        "sourceRoot": [
+          619,
+          1151
+        ],
+        "resized": true,
+        "upscaled": false,
+        "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+      },
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          253,
+          156,
+          764,
+          856
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.15234,
+        "rgbAtAlphaZero": 0
+      },
+      "work": "三国演义",
+      "role": "original_classical_full_body",
+      "identification": "银甲 · 蓝缨 · 银枪",
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "previewDisplaySizes": [
+        [
+          360,
+          360
+        ]
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/zhao-yun-portrait",
+      "name": "赵云 头像",
+      "file": "assets/characters/classics-v2/zhao-yun-portrait.png",
+      "generationRecord": "assets/characters/classics-v2/zhao-yun-portrait.png.generation.json",
+      "sha256": "26e19c88fd8403514dc1d525b71477ed7afbb130a2b1fd98db86e75b006df93f",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:38:56-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/zhao-yun-portrait-source.png",
+          "sha256": "366a8c6ccc86182b55cde42381ccf64ed4b801ace18d384a708a6dd66ad5c663",
+          "generationRecord": "designs/characters/classics-v2/zhao-yun-portrait-source.png.generation.json",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_isotropic_downsample_and_register",
+        "sourceRect": [
+          149,
+          47,
+          1042,
+          1237
+        ],
+        "registeredOffset": [
+          88,
+          32,
+          423,
+          479
+        ],
+        "registeredContentSize": [
+          335,
+          447
+        ],
+        "resampling": "Lanczos",
+        "sourceRoot": [
+          595.5,
+          642.0
+        ],
+        "resized": true,
+        "upscaled": false,
+        "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256,
+        256
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "displaySize": [
+        64,
+        64
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          88,
+          32,
+          423,
+          479
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.0625,
+        "rgbAtAlphaZero": 0,
+        "maxRadiusAtAlpha32": 234.37
+      },
+      "work": "三国演义",
+      "role": "head_and_shoulders_portrait",
+      "identification": "银甲 · 蓝缨 · 银枪",
+      "characterAsset": "assets/characters/classics-v2/zhao-yun.png",
+      "previewDisplaySizes": [
+        [
+          48,
+          48
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "usage": [
+        "四人渔桌座位头像框",
+        "好友列表",
+        "排行榜"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/lin-chong",
+      "name": "林冲",
+      "file": "assets/characters/classics-v2/lin-chong.png",
+      "generationRecord": "assets/characters/classics-v2/lin-chong.png.generation.json",
+      "sha256": "9926bd8591c42e42fcd12101e4a717a160926f6c5658120bf3931e3be3592cca",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:38:13-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/lin-chong-source.png",
+          "sha256": "f354528c59ea54bf7635d3bda98dc42fdb39868c214fe279ddde194d645ab416",
+          "generationRecord": "designs/characters/classics-v2/lin-chong-source.png.generation.json",
+          "nativeSize": [
+            1199,
+            1312
+          ]
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_isotropic_downsample_and_register",
+        "sourceRect": [
+          149,
+          34,
+          902,
+          1279
+        ],
+        "registeredOffset": [
+          252,
+          156,
+          675,
+          856
+        ],
+        "registeredContentSize": [
+          423,
+          700
+        ],
+        "resampling": "Lanczos",
+        "sourceRoot": [
+          611,
+          1279
+        ],
+        "resized": true,
+        "upscaled": false,
+        "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+      },
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          252,
+          156,
+          675,
+          856
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.15234,
+        "rgbAtAlphaZero": 0
+      },
+      "work": "水浒传",
+      "role": "original_classical_full_body",
+      "identification": "风帽 · 毛领 · 长矛",
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "previewDisplaySizes": [
+        [
+          360,
+          360
+        ]
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/lin-chong-portrait",
+      "name": "林冲 头像",
+      "file": "assets/characters/classics-v2/lin-chong-portrait.png",
+      "generationRecord": "assets/characters/classics-v2/lin-chong-portrait.png.generation.json",
+      "sha256": "3082b0efa4a2f24b6758ccfc127b711f7b027cdba672cc0c2f77637711208591",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:40:30-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/lin-chong-portrait-source.png",
+          "sha256": "3375f0f35a70e0f34c72dd3ead9b9a646ddbf823549e271c8797795b000aece5",
+          "generationRecord": "designs/characters/classics-v2/lin-chong-portrait-source.png.generation.json",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_isotropic_downsample_and_register",
+        "sourceRect": [
+          130,
+          14,
+          1101,
+          1253
+        ],
+        "registeredOffset": [
+          76,
+          27,
+          435,
+          485
+        ],
+        "registeredContentSize": [
+          359,
+          458
+        ],
+        "resampling": "Lanczos",
+        "sourceRoot": [
+          615.5,
+          633.5
+        ],
+        "resized": true,
+        "upscaled": false,
+        "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256,
+        256
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "displaySize": [
+        64,
+        64
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          76,
+          27,
+          435,
+          485
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.05273,
+        "rgbAtAlphaZero": 0,
+        "maxRadiusAtAlpha32": 235.38
+      },
+      "work": "水浒传",
+      "role": "head_and_shoulders_portrait",
+      "identification": "风帽 · 毛领 · 长矛",
+      "characterAsset": "assets/characters/classics-v2/lin-chong.png",
+      "previewDisplaySizes": [
+        [
+          48,
+          48
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "usage": [
+        "四人渔桌座位头像框",
+        "好友列表",
+        "排行榜"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/wu-song",
+      "name": "武松",
+      "file": "assets/characters/classics-v2/wu-song.png",
+      "generationRecord": "assets/characters/classics-v2/wu-song.png.generation.json",
+      "sha256": "f455a3c336e0411ede0f0a7204197a41cf39fe43cee45197bed9bb2a35ffbf3d",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:38:13-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/wu-song-source.png",
+          "sha256": "e1c1d58c1889999d288af52a8c0790082923a898ff4fd0b01598bf1a4c01cc99",
+          "generationRecord": "designs/characters/classics-v2/wu-song-source.png.generation.json",
+          "nativeSize": [
+            1199,
+            1312
+          ]
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_isotropic_downsample_and_register",
+        "sourceRect": [
+          216,
+          13,
+          944,
+          1292
+        ],
+        "registeredOffset": [
+          315,
+          156,
+          713,
+          856
+        ],
+        "registeredContentSize": [
+          398,
+          700
+        ],
+        "resampling": "Lanczos",
+        "sourceRoot": [
+          576,
+          1292
+        ],
+        "resized": true,
+        "upscaled": false,
+        "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+      },
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          315,
+          156,
+          713,
+          856
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.15234,
+        "rgbAtAlphaZero": 0
+      },
+      "work": "水浒传",
+      "role": "original_classical_full_body",
+      "identification": "红巾 · 浓眉 · 虎纹",
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "previewDisplaySizes": [
+        [
+          360,
+          360
+        ]
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/wu-song-portrait",
+      "name": "武松 头像",
+      "file": "assets/characters/classics-v2/wu-song-portrait.png",
+      "generationRecord": "assets/characters/classics-v2/wu-song-portrait.png.generation.json",
+      "sha256": "5cc1547934f2c400660e8aae4c32b79e978f80f80fa38d4b3884bdc45a5eadec",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:38:56-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/wu-song-portrait-source.png",
+          "sha256": "01caf643ddb0dd2763e566f0c09a4654d27cfe5993caa1ec443dea31fc9c14ac",
+          "generationRecord": "designs/characters/classics-v2/wu-song-portrait-source.png.generation.json",
+          "nativeSize": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_isotropic_downsample_and_register",
+        "sourceRect": [
+          191,
+          14,
+          1135,
+          1241
+        ],
+        "registeredOffset": [
+          78,
+          25,
+          433,
+          487
+        ],
+        "registeredContentSize": [
+          355,
+          462
+        ],
+        "resampling": "Lanczos",
+        "sourceRoot": [
+          663.0,
+          627.5
+        ],
+        "resized": true,
+        "upscaled": false,
+        "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256,
+        256
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "displaySize": [
+        64,
+        64
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          78,
+          25,
+          433,
+          487
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.04883,
+        "rgbAtAlphaZero": 0,
+        "maxRadiusAtAlpha32": 234.27
+      },
+      "work": "水浒传",
+      "role": "head_and_shoulders_portrait",
+      "identification": "红巾 · 浓眉 · 虎纹",
+      "characterAsset": "assets/characters/classics-v2/wu-song.png",
+      "previewDisplaySizes": [
+        [
+          48,
+          48
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "usage": [
+        "四人渔桌座位头像框",
+        "好友列表",
+        "排行榜"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/zhu-bajie",
+      "name": "猪八戒",
+      "file": "assets/characters/classics-v2/zhu-bajie.png",
+      "generationRecord": "assets/characters/classics-v2/zhu-bajie.png.generation.json",
+      "sha256": "bd0fd01b7606fd9df9a772548639d4657e4063e35f9ee3acd820c6593c69ab84",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:38:50-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/zhu-bajie-full-body-rake-revision-02.source.png",
+          "sha256": "1ac7629356a9f67faaff4a228bf8f3f56b085330a341b34b448b2b81843ad5a2",
+          "generationRecord": "designs/characters/classics-v2/zhu-bajie-full-body-rake-revision-02.source.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "uniform_scale_footing_registration",
+        "nativeSourceSize": [
+          1254,
+          1254
+        ],
+        "sourceAlphaCropRect": [
+          140,
+          114,
+          1066,
+          1167
+        ],
+        "sourceFootingRoot": [
+          651,
+          1167
+        ],
+        "scaledContentSize": [
+          616,
+          700
+        ],
+        "registeredOffset": [
+          172,
+          156
+        ],
+        "resized": true,
+        "upscaled": false,
+        "resampling": "Lanczos",
+        "cleanup": "Set alpha <=3 and disconnected components smaller than 18 px to zero before scaling. Clear rgba for exported alpha <=3."
+      },
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          172,
+          156,
+          788,
+          856
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.15234,
+        "zeroAlphaPixels": 778898,
+        "opaquePixels": 1979,
+        "rgbAtAlphaZero": 0
+      },
+      "work": "西游记",
+      "role": "original_classical_full_body",
+      "identification": "猪鼻 · 僧帽 · 九齿钉耙",
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "previewDisplaySizes": [
+        [
+          360,
+          360
+        ]
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/zhu-bajie-portrait",
+      "name": "猪八戒 头像",
+      "file": "assets/characters/classics-v2/zhu-bajie-portrait.png",
+      "generationRecord": "assets/characters/classics-v2/zhu-bajie-portrait.png.generation.json",
+      "sha256": "9276424cd08fa2ef6b36113dc47cfcf0abcfa03136c24076fba9f61389f10f12",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:32:09-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/zhu-bajie-portrait.source.png",
+          "sha256": "150f84fdbe2dcabcf4c4a981450b4b5b8b8e3a286fc5e832607d1aa37421aa31",
+          "generationRecord": "designs/characters/classics-v2/zhu-bajie-portrait.source.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "uniform_scale_centered_portrait_registration",
+        "nativeSourceSize": [
+          1254,
+          1254
+        ],
+        "sourceAlphaCropRect": [
+          62,
+          96,
+          1202,
+          1197
+        ],
+        "sourceFootingRoot": null,
+        "scaledContentSize": [
+          436,
+          421
+        ],
+        "registeredOffset": [
+          38,
+          45
+        ],
+        "resized": true,
+        "upscaled": false,
+        "resampling": "Lanczos",
+        "cleanup": "Set alpha <=3 and disconnected components smaller than 18 px to zero before scaling. Clear rgba for exported alpha <=3."
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256,
+        256
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "displaySize": [
+        64,
+        64
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          38,
+          45,
+          473,
+          466
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.07422,
+        "zeroAlphaPixels": 144070,
+        "opaquePixels": 1083,
+        "rgbAtAlphaZero": 0
+      },
+      "work": "西游记",
+      "role": "head_and_shoulders_portrait",
+      "identification": "猪鼻 · 僧帽 · 九齿钉耙",
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "previewDisplaySizes": [
+        [
+          48,
+          48
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "characterAsset": "assets/characters/classics-v2/zhu-bajie.png",
+      "usage": [
+        "四人渔桌座位头像框",
+        "好友列表",
+        "排行榜"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/ne-zha",
+      "name": "哪吒",
+      "file": "assets/characters/classics-v2/ne-zha.png",
+      "generationRecord": "assets/characters/classics-v2/ne-zha.png.generation.json",
+      "sha256": "d699c5374e86564f8daca606b8a719ee846a3c58243804e4e7cd433501111221",
+      "width": 1024,
+      "height": 1024,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:29:36-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/ne-zha-full-body.source.png",
+          "sha256": "56bb554823052c6e93da6cb6f2c9581e0cb874e408407902b9a238e9e76d4be7",
+          "generationRecord": "designs/characters/classics-v2/ne-zha-full-body.source.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "uniform_scale_footing_registration",
+        "nativeSourceSize": [
+          1254,
+          1254
+        ],
+        "sourceAlphaCropRect": [
+          240,
+          60,
+          980,
+          1199
+        ],
+        "sourceFootingRoot": [
+          614,
+          1199
+        ],
+        "scaledContentSize": [
+          455,
+          700
+        ],
+        "registeredOffset": [
+          282,
+          156
+        ],
+        "resized": true,
+        "upscaled": false,
+        "resampling": "Lanczos",
+        "cleanup": "Set alpha <=3 and disconnected components smaller than 18 px to zero before scaling. Clear rgba for exported alpha <=3."
+      },
+      "anchor": [
+        0.5,
+        0.8359375
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.1640625
+      ],
+      "logicalRoot": [
+        512,
+        856
+      ],
+      "logicalCanvas": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        360,
+        360
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          282,
+          156,
+          737,
+          856
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.15234,
+        "zeroAlphaPixels": 877637,
+        "opaquePixels": 2151,
+        "rgbAtAlphaZero": 0
+      },
+      "work": "西游记",
+      "role": "original_classical_full_body",
+      "identification": "双髻 · 乾坤圈 · 风火轮",
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "previewDisplaySizes": [
+        [
+          360,
+          360
+        ]
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "characters/classics-v2/ne-zha-portrait",
+      "name": "哪吒 头像",
+      "file": "assets/characters/classics-v2/ne-zha-portrait.png",
+      "generationRecord": "assets/characters/classics-v2/ne-zha-portrait.png.generation.json",
+      "sha256": "a61ba1bc5a06a1d77a9e3cacd7e4bc62bb0999c0d83f1ce41272f823ee9b1361",
+      "width": 512,
+      "height": 512,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "derivedAt": "2026-11-30T02:42:19-05:00",
+      "tool": "Pillow, NumPy, SciPy",
+      "route": "derived_from_builtin_imagegen_source",
+      "actualModel": null,
+      "actualQuality": null,
+      "status": "candidate_pending_user_visual_review",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/classics-v2/ne-zha-portrait.source.png",
+          "sha256": "59364e0c64c786adb8d43a9b057ce126e2e43c588b03e97387b2465d364690e6",
+          "generationRecord": "designs/characters/classics-v2/ne-zha-portrait.source.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "uniform_scale_centered_portrait_registration",
+        "nativeSourceSize": [
+          1254,
+          1254
+        ],
+        "sourceAlphaCropRect": [
+          106,
+          64,
+          1149,
+          1218
+        ],
+        "sourceFootingRoot": null,
+        "scaledContentSize": [
+          369,
+          408
+        ],
+        "registeredOffset": [
+          71,
+          52
+        ],
+        "resized": true,
+        "upscaled": false,
+        "resampling": "Lanczos",
+        "cleanup": "Set alpha <=3 and disconnected components smaller than 18 px to zero before scaling. Clear rgba for exported alpha <=3.",
+        "circularSafeRadius": 235
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "logicalRoot": [
+        256,
+        256
+      ],
+      "logicalCanvas": [
+        512,
+        512
+      ],
+      "displaySize": [
+        64,
+        64
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          71,
+          52,
+          440,
+          460
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.10156,
+        "zeroAlphaPixels": 162439,
+        "opaquePixels": 1441,
+        "rgbAtAlphaZero": 0,
+        "maxRadiusAtAlpha32": 234.72
+      },
+      "work": "西游记",
+      "role": "head_and_shoulders_portrait",
+      "identification": "双髻 · 乾坤圈 · 风火轮",
+      "manifest": "assets/characters/classics-v2/manifest.json",
+      "containsText": false,
+      "previewDisplaySizes": [
+        [
+          48,
+          48
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "characterAsset": "assets/characters/classics-v2/ne-zha.png",
+      "usage": [
+        "四人渔桌座位头像框",
+        "好友列表",
+        "排行榜"
+      ]
+    }
+  ]
+}

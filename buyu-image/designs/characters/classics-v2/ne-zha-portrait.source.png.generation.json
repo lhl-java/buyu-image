@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/characters/classics-v2/ne-zha-portrait.source.png",
+  "sha256": "59364e0c64c786adb8d43a9b057ce126e2e43c588b03e97387b2465d364690e6",
+  "generatedAt": "2026-11-30T02:29:06-05:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-b8c5dfba-7bec-4a6d-a858-5e053b162475",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/characters/classics-v2/ne-zha-portrait.prompt.txt",
+  "references": [
+    {
+      "file": "designs/characters/classics-v2/ne-zha-full-body.source.png",
+      "role": "exact generated Ne Zha full-body identity, costume and pose target"
+    },
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI chibi illustration and warm palette"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI close-up proportions and avatar differentiation"
+    }
+  ],
+  "evidence": {
+    "request": "designs/characters/classics-v2/ne-zha-portrait.request.json",
+    "receipt": "designs/characters/classics-v2/ne-zha-portrait.receipt.json"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

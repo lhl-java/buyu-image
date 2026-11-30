@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "file": "docs/acceptance/guardian-classics-v2/abilities-review.jpg",
+  "sha256": "06e10ee19986b27c431d3b08d3e1696372e987ee9e73c4f07f8d25c30beb7774",
+  "width": 1128,
+  "height": 475,
+  "format": "JPEG",
+  "derivedAt": "2026-11-30T02:42:45-05:00",
+  "tool": "Pillow",
+  "route": "local_review_composite",
+  "derivedFrom": [
+    {
+      "file": "assets/skills/guardian-v1/ju-qi-xian-yuan.png",
+      "sha256": "326d8f8d8d21195e2ac4e18dde022cff32f2082c92d2d4e94acee8df310b4433",
+      "generationRecord": "assets/skills/guardian-v1/ju-qi-xian-yuan.png.generation.json"
+    },
+    {
+      "file": "assets/skills/guardian-v1/qing-long-zhan-wang.png",
+      "sha256": "b048c4d2c9061f7c2945634f19861fb6021a8953de3c6aaabd90dc3165f77b16",
+      "generationRecord": "assets/skills/guardian-v1/qing-long-zhan-wang.png.generation.json"
+    },
+    {
+      "file": "assets/skills/guardian-v1/chan-zhang-po-lang.png",
+      "sha256": "16d599dbe6491c807da88dcdc6e6b8fc9e4fd76f07743b3f69dd131cf541ef01",
+      "generationRecord": "assets/skills/guardian-v1/chan-zhang-po-lang.png.generation.json"
+    },
+    {
+      "file": "assets/skills/guardian-v1/da-sheng-shen-tong.png",
+      "sha256": "634f375622f9ffc89bc0ee94b4acdc05b60191821f061e4876b8e9a51aae3938",
+      "generationRecord": "assets/skills/guardian-v1/da-sheng-shen-tong.png.generation.json"
+    },
+    {
+      "file": "assets/fonts/NotoSerifCJKsc-Regular.otf",
+      "sha256": "2a2eae2628df83556c54018c41e20fa532c1b862c5256ae8b3f23feb918d12ca"
+    },
+    {
+      "file": "assets/fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    }
+  ],
+  "operation": {
+    "type": "static_asset_review_composite",
+    "textInReviewOnly": true,
+    "previewSizes": [
+      96,
+      42
+    ]
+  },
+  "status": "candidate_pending_user_visual_review"
+}

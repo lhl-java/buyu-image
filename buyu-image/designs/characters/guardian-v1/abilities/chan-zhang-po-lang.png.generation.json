@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/characters/guardian-v1/abilities/chan-zhang-po-lang.png",
+  "sha256": "1de9e0ba6f806471e552bddf4ed5f569a11ed86c05747e7ecdf8dcb474cf86f2",
+  "width": 1254,
+  "height": 1254,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-0880a992-46fe-4d02-a0ed-5a37d85d765b",
+  "generatedAt": "2026-11-30T02:35:04.102593-05:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-11-30",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/characters/guardian-v1/abilities/chan-zhang-po-lang.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI rendering, jade and gold paint style"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI material and palette"
+    },
+    {
+      "file": "assets/skills/skill-surge.png",
+      "role": "original skill icon family gold bezel, silhouette scale and brush style"
+    }
+  ],
+  "evidence": {
+    "request": "designs/characters/guardian-v1/abilities/chan-zhang-po-lang.request.json",
+    "receipt": "designs/characters/guardian-v1/abilities/chan-zhang-po-lang.receipt.json"
+  },
+  "technicalQa": {
+    "nativeAlphaRange": [
+      0,
+      255
+    ],
+    "nonzeroAlphaBboxAfterCleanup": [
+      39,
+      42,
+      1198,
+      1213
+    ]
+  },
+  "status": "candidate_pending_user_visual_review"
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v1/guan-yu-portrait",
+  "name": "关羽",
+  "file": "assets/characters/classics-v1/guan-yu-portrait.png",
+  "generationRecord": "assets/characters/classics-v1/guan-yu-portrait.png.generation.json",
+  "sha256": "7f9de8512801b4b4ca010b7ce4e0adec896fee46ad78a39083a18d1c50d141ce",
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:33:59-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v1/portraits/guan-yu-portrait-source.png",
+      "sha256": "38d30c6f2859225babc587af7a1d1271cda275e9368edd38902f73ab7e9b72d1",
+      "generationRecord": "designs/characters/classics-v1/portraits/guan-yu-portrait-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "alpha_trim_downscale_center_on_logical_canvas",
+    "sourceSize": [
+      1254,
+      1254
+    ],
+    "sourceRect": [
+      55,
+      48,
+      1133,
+      1206
+    ],
+    "filter": "Lanczos",
+    "normalizedSize": [
+      405,
+      435
+    ],
+    "registeredOffset": [
+      53,
+      38
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Alpha <=3 set to zero along with its RGB before trim and after resampling."
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "logicalCanvas": [
+    512,
+    512
+  ],
+  "displaySize": [
+    64,
+    64
+  ],
+  "minimumReviewedDisplaySize": [
+    48,
+    48
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      53,
+      38,
+      458,
+      473
+    ],
+    "edgeAlphaMax": 0,
+    "rgbAtAlphaZero": 0,
+    "maxRadiusAtAlpha32": 235.38
+  },
+  "work": "三国演义",
+  "role": "original_classical_head_shoulders_portrait",
+  "identification": "青巾、长髯、金肩甲"
+}

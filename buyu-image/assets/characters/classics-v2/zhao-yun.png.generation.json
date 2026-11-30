@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v2/zhao-yun",
+  "name": "赵云",
+  "file": "assets/characters/classics-v2/zhao-yun.png",
+  "generationRecord": "assets/characters/classics-v2/zhao-yun.png.generation.json",
+  "sha256": "f4d164411c27615655820b2cb7b9edab79a9444084e9c93323008810e97a3b23",
+  "width": 1024,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:38:13-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v2/zhao-yun-source.png",
+      "sha256": "3713ce9fbddca42af8436e983bf93f34ae58f420a16aa4da93aee1d7730c8fd4",
+      "generationRecord": "designs/characters/classics-v2/zhao-yun-source.png.generation.json",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "operation": {
+    "type": "alpha_crop_isotropic_downsample_and_register",
+    "sourceRect": [
+      229,
+      96,
+      999,
+      1151
+    ],
+    "registeredOffset": [
+      253,
+      156,
+      764,
+      856
+    ],
+    "registeredContentSize": [
+      511,
+      700
+    ],
+    "resampling": "Lanczos",
+    "sourceRoot": [
+      619,
+      1151
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+  },
+  "anchor": [
+    0.5,
+    0.8359375
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.1640625
+  ],
+  "logicalRoot": [
+    512,
+    856
+  ],
+  "logicalCanvas": [
+    1024,
+    1024
+  ],
+  "displaySize": [
+    360,
+    360
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      253,
+      156,
+      764,
+      856
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.15234,
+    "rgbAtAlphaZero": 0
+  },
+  "work": "三国演义",
+  "role": "original_classical_full_body",
+  "identification": "银甲、蓝缨、银枪"
+}

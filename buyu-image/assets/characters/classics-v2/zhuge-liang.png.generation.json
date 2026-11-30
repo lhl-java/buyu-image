@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v2/zhuge-liang",
+  "name": "诸葛亮",
+  "file": "assets/characters/classics-v2/zhuge-liang.png",
+  "generationRecord": "assets/characters/classics-v2/zhuge-liang.png.generation.json",
+  "sha256": "7443863992cc13a961ba1c0c98c984c3a71eb7abec412420f4f062823b0f3df6",
+  "width": 1024,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:38:12-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v2/zhuge-liang-source.png",
+      "sha256": "1c1c2f88f3707cf0967c3ed8d3f8f7393139b251d9098062e157c87cfb025b90",
+      "generationRecord": "designs/characters/classics-v2/zhuge-liang-source.png.generation.json",
+      "nativeSize": [
+        1312,
+        1199
+      ]
+    }
+  ],
+  "operation": {
+    "type": "alpha_crop_isotropic_downsample_and_register",
+    "sourceRect": [
+      265,
+      41,
+      1051,
+      1137
+    ],
+    "registeredOffset": [
+      267,
+      156,
+      769,
+      856
+    ],
+    "registeredContentSize": [
+      502,
+      700
+    ],
+    "resampling": "Lanczos",
+    "sourceRoot": [
+      648,
+      1137
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+  },
+  "anchor": [
+    0.5,
+    0.8359375
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.1640625
+  ],
+  "logicalRoot": [
+    512,
+    856
+  ],
+  "logicalCanvas": [
+    1024,
+    1024
+  ],
+  "displaySize": [
+    360,
+    360
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      267,
+      156,
+      769,
+      856
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.15234,
+    "rgbAtAlphaZero": 0
+  },
+  "work": "三国演义",
+  "role": "original_classical_full_body",
+  "identification": "折巾、短尖髯、鹤羽扇"
+}

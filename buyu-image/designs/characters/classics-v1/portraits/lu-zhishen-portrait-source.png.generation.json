@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/characters/classics-v1/portraits/lu-zhishen-portrait-source.png",
+  "sha256": "836e922cd7b5d43ee8ffa7ef1699926b804349374703f93f2f188d8f8c1adfe7",
+  "width": 1254,
+  "height": 1254,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-51e843f9-9a00-4590-b1fc-67b5d6d849f8",
+  "generatedAt": "2026-11-30T02:28:59-05:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-28",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool returned no actual model or quality.",
+  "prompt": "designs/characters/classics-v1/portraits/lu-zhishen-portrait-source.prompt.txt",
+  "references": [
+    {
+      "file": "assets/characters/classics-v1/lu-zhishen.png",
+      "sha256": "67ed822cb5cb88877e25cb59741031786d7a531ab9faff8af2dc5f1fda3e693e",
+      "role": "existing full-body identity, costume, pose and palette"
+    },
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI chibi paint style"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI portrait differentiation and visual style"
+    }
+  ],
+  "evidence": {
+    "hostDirectoryId": "01a22b56-2bed-7773-a12e-beeb0f5af3fd",
+    "resultFile": "exec-51e843f9-9a00-4590-b1fc-67b5d6d849f8.png"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

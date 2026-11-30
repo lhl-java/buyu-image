@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v2/wu-song",
+  "name": "武松",
+  "file": "assets/characters/classics-v2/wu-song.png",
+  "generationRecord": "assets/characters/classics-v2/wu-song.png.generation.json",
+  "sha256": "f455a3c336e0411ede0f0a7204197a41cf39fe43cee45197bed9bb2a35ffbf3d",
+  "width": 1024,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:38:13-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v2/wu-song-source.png",
+      "sha256": "e1c1d58c1889999d288af52a8c0790082923a898ff4fd0b01598bf1a4c01cc99",
+      "generationRecord": "designs/characters/classics-v2/wu-song-source.png.generation.json",
+      "nativeSize": [
+        1199,
+        1312
+      ]
+    }
+  ],
+  "operation": {
+    "type": "alpha_crop_isotropic_downsample_and_register",
+    "sourceRect": [
+      216,
+      13,
+      944,
+      1292
+    ],
+    "registeredOffset": [
+      315,
+      156,
+      713,
+      856
+    ],
+    "registeredContentSize": [
+      398,
+      700
+    ],
+    "resampling": "Lanczos",
+    "sourceRoot": [
+      576,
+      1292
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+  },
+  "anchor": [
+    0.5,
+    0.8359375
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.1640625
+  ],
+  "logicalRoot": [
+    512,
+    856
+  ],
+  "logicalCanvas": [
+    1024,
+    1024
+  ],
+  "displaySize": [
+    360,
+    360
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      315,
+      156,
+      713,
+      856
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.15234,
+    "rgbAtAlphaZero": 0
+  },
+  "work": "水浒传",
+  "role": "original_classical_full_body",
+  "identification": "朱红头带、方脸、虎纹腰饰"
+}

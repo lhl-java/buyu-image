@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v1/sun-wukong-portrait",
+  "name": "孙悟空",
+  "file": "assets/characters/classics-v1/sun-wukong-portrait.png",
+  "generationRecord": "assets/characters/classics-v1/sun-wukong-portrait.png.generation.json",
+  "sha256": "a7d72b61b28aad19412a888b73ab380a9ea56c9af0970a08542e97015be458b2",
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:33:59-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v1/portraits/sun-wukong-portrait-source.png",
+      "sha256": "48cc8cc6145a6954cdd5f4a923095409fe706ffba2b23fb03a6e83f41e02d9ee",
+      "generationRecord": "designs/characters/classics-v1/portraits/sun-wukong-portrait-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "alpha_trim_downscale_center_on_logical_canvas",
+    "sourceSize": [
+      1254,
+      1254
+    ],
+    "sourceRect": [
+      147,
+      50,
+      1094,
+      1215
+    ],
+    "filter": "Lanczos",
+    "normalizedSize": [
+      358,
+      441
+    ],
+    "registeredOffset": [
+      77,
+      35
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Alpha <=3 set to zero along with its RGB before trim and after resampling."
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "logicalCanvas": [
+    512,
+    512
+  ],
+  "displaySize": [
+    64,
+    64
+  ],
+  "minimumReviewedDisplaySize": [
+    48,
+    48
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      77,
+      36,
+      435,
+      475
+    ],
+    "edgeAlphaMax": 0,
+    "rgbAtAlphaZero": 0,
+    "maxRadiusAtAlpha32": 235.81
+  },
+  "work": "西游记",
+  "role": "original_classical_head_shoulders_portrait",
+  "identification": "猴相、金箍、橙色围巾"
+}

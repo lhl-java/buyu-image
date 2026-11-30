@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v2/zhu-bajie",
+  "name": "猪八戒",
+  "file": "assets/characters/classics-v2/zhu-bajie.png",
+  "generationRecord": "assets/characters/classics-v2/zhu-bajie.png.generation.json",
+  "sha256": "bd0fd01b7606fd9df9a772548639d4657e4063e35f9ee3acd820c6593c69ab84",
+  "width": 1024,
+  "height": 1024,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:38:50-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v2/zhu-bajie-full-body-rake-revision-02.source.png",
+      "sha256": "1ac7629356a9f67faaff4a228bf8f3f56b085330a341b34b448b2b81843ad5a2",
+      "generationRecord": "designs/characters/classics-v2/zhu-bajie-full-body-rake-revision-02.source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "uniform_scale_footing_registration",
+    "nativeSourceSize": [
+      1254,
+      1254
+    ],
+    "sourceAlphaCropRect": [
+      140,
+      114,
+      1066,
+      1167
+    ],
+    "sourceFootingRoot": [
+      651,
+      1167
+    ],
+    "scaledContentSize": [
+      616,
+      700
+    ],
+    "registeredOffset": [
+      172,
+      156
+    ],
+    "resized": true,
+    "upscaled": false,
+    "resampling": "Lanczos",
+    "cleanup": "Set alpha <=3 and disconnected components smaller than 18 px to zero before scaling. Clear rgba for exported alpha <=3."
+  },
+  "anchor": [
+    0.5,
+    0.8359375
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.1640625
+  ],
+  "logicalRoot": [
+    512,
+    856
+  ],
+  "logicalCanvas": [
+    1024,
+    1024
+  ],
+  "displaySize": [
+    360,
+    360
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      172,
+      156,
+      788,
+      856
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.15234,
+    "zeroAlphaPixels": 778898,
+    "opaquePixels": 1979,
+    "rgbAtAlphaZero": 0
+  },
+  "work": "西游记",
+  "role": "original_classical_full_body",
+  "identification": "宽耳、粉鼻、蓝灰袍、九齿钉耙"
+}

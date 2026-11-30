@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/characters/classics-v2/zhao-yun-portrait-source.png",
+  "sha256": "366a8c6ccc86182b55cde42381ccf64ed4b801ace18d384a708a6dd66ad5c663",
+  "generatedAt": "2026-11-30T02:35:53-05:00",
+  "width": 1254,
+  "height": 1254,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-ee99d472-8477-4001-850c-97227a896cf2",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-11-30",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/characters/classics-v2/zhao-yun-portrait-source.prompt.txt",
+  "references": [
+    {
+      "file": "designs/characters/classics-v2/zhao-yun-source.png",
+      "role": "同一角色全身设计"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "道家 Q 版界面与人物画法"
+    },
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "道家 Q 版界面与人物画法"
+    }
+  ],
+  "evidence": {
+    "request": "designs/characters/classics-v2/zhao-yun-portrait-source.request.json",
+    "receipt": "designs/characters/classics-v2/zhao-yun-portrait-source.receipt.json"
+  },
+  "status": "candidate_pending_user_visual_review"
+}

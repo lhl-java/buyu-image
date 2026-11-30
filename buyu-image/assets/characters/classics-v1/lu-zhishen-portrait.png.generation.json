@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v1/lu-zhishen-portrait",
+  "name": "鲁智深",
+  "file": "assets/characters/classics-v1/lu-zhishen-portrait.png",
+  "generationRecord": "assets/characters/classics-v1/lu-zhishen-portrait.png.generation.json",
+  "sha256": "3fd596447d2783a78ac7bcb179506f7d8ab61753d9cff66404496746e31a6aae",
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:33:59-05:00",
+  "tool": "Pillow, NumPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v1/portraits/lu-zhishen-portrait-source.png",
+      "sha256": "836e922cd7b5d43ee8ffa7ef1699926b804349374703f93f2f188d8f8c1adfe7",
+      "generationRecord": "designs/characters/classics-v1/portraits/lu-zhishen-portrait-source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "alpha_trim_downscale_center_on_logical_canvas",
+    "sourceSize": [
+      1254,
+      1254
+    ],
+    "sourceRect": [
+      109,
+      203,
+      1145,
+      1153
+    ],
+    "filter": "Lanczos",
+    "normalizedSize": [
+      433,
+      397
+    ],
+    "registeredOffset": [
+      39,
+      57
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Alpha <=3 set to zero along with its RGB before trim and after resampling."
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "logicalCanvas": [
+    512,
+    512
+  ],
+  "displaySize": [
+    64,
+    64
+  ],
+  "minimumReviewedDisplaySize": [
+    48,
+    48
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      39,
+      57,
+      472,
+      453
+    ],
+    "edgeAlphaMax": 0,
+    "rgbAtAlphaZero": 0,
+    "maxRadiusAtAlpha32": 236.12
+  },
+  "work": "水浒传",
+  "role": "original_classical_head_shoulders_portrait",
+  "identification": "光头圆脸、笑眼、木念珠"
+}

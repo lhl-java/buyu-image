@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "id": "skills/guardian-v1",
+  "status": "candidate_pending_user_visual_review",
+  "illustrationType": "guardian_ability_icons",
+  "sharedLogicalCanvas": [
+    416,
+    416
+  ],
+  "sharedLogicalRoot": [
+    208,
+    208
+  ],
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "skills/guardian-v1/ju-qi-xian-yuan",
+      "localId": "ju-qi-xian-yuan",
+      "category": "skills",
+      "name": "聚气仙缘",
+      "character": "青云道童",
+      "file": "assets/skills/guardian-v1/ju-qi-xian-yuan.png",
+      "generationRecord": "assets/skills/guardian-v1/ju-qi-xian-yuan.png.generation.json",
+      "sha256": "326d8f8d8d21195e2ac4e18dde022cff32f2082c92d2d4e94acee8df310b4433",
+      "generatedAt": "2026-11-30T02:27:01.013731-05:00",
+      "width": 416,
+      "height": 416,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/characters/guardian-v1/abilities/ju-qi-xian-yuan.png",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/guardian-v1/abilities/ju-qi-xian-yuan.png",
+          "sha256": "ccb2db2d88342434427389e1d77f787fa9e2fbc729b4905da5447251603de444",
+          "generationRecord": "designs/characters/guardian-v1/abilities/ju-qi-xian-yuan.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_downsample_and_center",
+        "nativeImageSize": [
+          1254,
+          1254
+        ],
+        "sourceRect": [
+          22,
+          19,
+          1218,
+          1230
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          1196,
+          1211
+        ],
+        "drawSize": [
+          395,
+          400
+        ],
+        "drawOffset": [
+          10,
+          8
+        ],
+        "alphaCleanup": "Alpha <=3 set to zero before and after sizing",
+        "resizeFilter": "Pillow RGBA Lanczos",
+        "resized": true,
+        "upscaled": false,
+        "zeroHiddenRgb": true
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        208,
+        208
+      ],
+      "displaySize": [
+        96,
+        96
+      ],
+      "seatDisplaySize": [
+        42,
+        42
+      ],
+      "registeredAlphaBBox": [
+        10,
+        8,
+        405,
+        408
+      ],
+      "registeredMinMargin": 8,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "nonzeroAlphaBbox": [
+          10,
+          8,
+          405,
+          408
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "centerAlpha": 253,
+        "hiddenRgbPixelsCleared": 987
+      },
+      "status": "candidate_pending_user_visual_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "See source generation record; no new model call for this normalized copy.",
+      "manifest": "assets/skills/guardian-v1/manifest.json",
+      "role": "guardian_ability_icon",
+      "containsText": false,
+      "logicalCanvas": [
+        416,
+        416
+      ],
+      "logicalRoot": [
+        208,
+        208
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "previewDisplaySizes": [
+        [
+          42,
+          42
+        ],
+        [
+          96,
+          96
+        ]
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          10,
+          8,
+          405,
+          408
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.01923,
+        "rgbAtAlphaZero": 0
+      },
+      "owner": "青云道童",
+      "characterAsset": "assets/characters/dao-child/dao-child.png",
+      "usage": [
+        "个人资料选角卡",
+        "四人渔桌座位神通标记"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "skills/guardian-v1/qing-long-zhan-wang",
+      "localId": "qing-long-zhan-wang",
+      "category": "skills",
+      "name": "青龙斩王",
+      "character": "关羽",
+      "file": "assets/skills/guardian-v1/qing-long-zhan-wang.png",
+      "generationRecord": "assets/skills/guardian-v1/qing-long-zhan-wang.png.generation.json",
+      "sha256": "b048c4d2c9061f7c2945634f19861fb6021a8953de3c6aaabd90dc3165f77b16",
+      "generatedAt": "2026-11-30T02:30:12.858603-05:00",
+      "width": 416,
+      "height": 416,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/characters/guardian-v1/abilities/qing-long-zhan-wang.png",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/guardian-v1/abilities/qing-long-zhan-wang.png",
+          "sha256": "c8ae8f23aed1df9f3644da50f295fd03163820f90df4e06e69ac97b7dc9021da",
+          "generationRecord": "designs/characters/guardian-v1/abilities/qing-long-zhan-wang.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_downsample_and_center",
+        "nativeImageSize": [
+          1254,
+          1254
+        ],
+        "sourceRect": [
+          41,
+          48,
+          1194,
+          1216
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          1153,
+          1168
+        ],
+        "drawSize": [
+          395,
+          400
+        ],
+        "drawOffset": [
+          10,
+          8
+        ],
+        "alphaCleanup": "Alpha <=3 set to zero before and after sizing",
+        "resizeFilter": "Pillow RGBA Lanczos",
+        "resized": true,
+        "upscaled": false,
+        "zeroHiddenRgb": true
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        208,
+        208
+      ],
+      "displaySize": [
+        96,
+        96
+      ],
+      "seatDisplaySize": [
+        42,
+        42
+      ],
+      "registeredAlphaBBox": [
+        10,
+        8,
+        405,
+        408
+      ],
+      "registeredMinMargin": 8,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "nonzeroAlphaBbox": [
+          10,
+          8,
+          405,
+          408
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "centerAlpha": 253,
+        "hiddenRgbPixelsCleared": 991
+      },
+      "status": "candidate_pending_user_visual_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "See source generation record; no new model call for this normalized copy.",
+      "manifest": "assets/skills/guardian-v1/manifest.json",
+      "role": "guardian_ability_icon",
+      "containsText": false,
+      "logicalCanvas": [
+        416,
+        416
+      ],
+      "logicalRoot": [
+        208,
+        208
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "previewDisplaySizes": [
+        [
+          42,
+          42
+        ],
+        [
+          96,
+          96
+        ]
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          10,
+          8,
+          405,
+          408
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.01923,
+        "rgbAtAlphaZero": 0
+      },
+      "owner": "关羽",
+      "characterAsset": "assets/characters/classics-v1/guan-yu.png",
+      "usage": [
+        "个人资料选角卡",
+        "四人渔桌座位神通标记"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "skills/guardian-v1/chan-zhang-po-lang",
+      "localId": "chan-zhang-po-lang",
+      "category": "skills",
+      "name": "禅杖破浪",
+      "character": "鲁智深",
+      "file": "assets/skills/guardian-v1/chan-zhang-po-lang.png",
+      "generationRecord": "assets/skills/guardian-v1/chan-zhang-po-lang.png.generation.json",
+      "sha256": "16d599dbe6491c807da88dcdc6e6b8fc9e4fd76f07743b3f69dd131cf541ef01",
+      "generatedAt": "2026-11-30T02:35:04.102593-05:00",
+      "width": 416,
+      "height": 416,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/characters/guardian-v1/abilities/chan-zhang-po-lang.png",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/guardian-v1/abilities/chan-zhang-po-lang.png",
+          "sha256": "1de9e0ba6f806471e552bddf4ed5f569a11ed86c05747e7ecdf8dcb474cf86f2",
+          "generationRecord": "designs/characters/guardian-v1/abilities/chan-zhang-po-lang.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_downsample_and_center",
+        "nativeImageSize": [
+          1254,
+          1254
+        ],
+        "sourceRect": [
+          39,
+          42,
+          1198,
+          1213
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          1159,
+          1171
+        ],
+        "drawSize": [
+          396,
+          400
+        ],
+        "drawOffset": [
+          10,
+          8
+        ],
+        "alphaCleanup": "Alpha <=3 set to zero before and after sizing",
+        "resizeFilter": "Pillow RGBA Lanczos",
+        "resized": true,
+        "upscaled": false,
+        "zeroHiddenRgb": true
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        208,
+        208
+      ],
+      "displaySize": [
+        96,
+        96
+      ],
+      "seatDisplaySize": [
+        42,
+        42
+      ],
+      "registeredAlphaBBox": [
+        10,
+        8,
+        406,
+        408
+      ],
+      "registeredMinMargin": 8,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "nonzeroAlphaBbox": [
+          10,
+          8,
+          406,
+          408
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "centerAlpha": 253,
+        "hiddenRgbPixelsCleared": 905
+      },
+      "status": "candidate_pending_user_visual_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "See source generation record; no new model call for this normalized copy.",
+      "manifest": "assets/skills/guardian-v1/manifest.json",
+      "role": "guardian_ability_icon",
+      "containsText": false,
+      "logicalCanvas": [
+        416,
+        416
+      ],
+      "logicalRoot": [
+        208,
+        208
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "previewDisplaySizes": [
+        [
+          42,
+          42
+        ],
+        [
+          96,
+          96
+        ]
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          10,
+          8,
+          406,
+          408
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.01923,
+        "rgbAtAlphaZero": 0
+      },
+      "owner": "鲁智深",
+      "characterAsset": "assets/characters/classics-v1/lu-zhishen.png",
+      "usage": [
+        "个人资料选角卡",
+        "四人渔桌座位神通标记"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "skills/guardian-v1/da-sheng-shen-tong",
+      "localId": "da-sheng-shen-tong",
+      "category": "skills",
+      "name": "大圣神通",
+      "character": "孙悟空",
+      "file": "assets/skills/guardian-v1/da-sheng-shen-tong.png",
+      "generationRecord": "assets/skills/guardian-v1/da-sheng-shen-tong.png.generation.json",
+      "sha256": "634f375622f9ffc89bc0ee94b4acdc05b60191821f061e4876b8e9a51aae3938",
+      "generatedAt": "2026-11-30T02:32:46.056680-05:00",
+      "width": 416,
+      "height": 416,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "nativeSource": "designs/characters/guardian-v1/abilities/da-sheng-shen-tong.png",
+      "derivedFrom": [
+        {
+          "file": "designs/characters/guardian-v1/abilities/da-sheng-shen-tong.png",
+          "sha256": "d949b84ab4a5be5780289b810e5b7ff910fb541be10ef00102fa99a57c6abfe5",
+          "generationRecord": "designs/characters/guardian-v1/abilities/da-sheng-shen-tong.png.generation.json"
+        }
+      ],
+      "operation": {
+        "type": "alpha_crop_downsample_and_center",
+        "nativeImageSize": [
+          1254,
+          1254
+        ],
+        "sourceRect": [
+          37,
+          43,
+          1202,
+          1203
+        ],
+        "sourceRectFormat": "left_top_right_bottom_exclusive",
+        "nativeContentSize": [
+          1165,
+          1160
+        ],
+        "drawSize": [
+          400,
+          398
+        ],
+        "drawOffset": [
+          8,
+          9
+        ],
+        "alphaCleanup": "Alpha <=3 set to zero before and after sizing",
+        "resizeFilter": "Pillow RGBA Lanczos",
+        "resized": true,
+        "upscaled": false,
+        "zeroHiddenRgb": true
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "anchorCoordinateSystem": "normalized_top_left",
+      "rootPixels": [
+        208,
+        208
+      ],
+      "displaySize": [
+        96,
+        96
+      ],
+      "seatDisplaySize": [
+        42,
+        42
+      ],
+      "registeredAlphaBBox": [
+        8,
+        9,
+        408,
+        407
+      ],
+      "registeredMinMargin": 8,
+      "technicalQa": {
+        "trueAlpha": true,
+        "allFourRuntimeEdgesTransparent": true,
+        "nonzeroAlphaBbox": [
+          8,
+          9,
+          408,
+          407
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "centerAlpha": 253,
+        "hiddenRgbPixelsCleared": 1023
+      },
+      "status": "candidate_pending_user_visual_review",
+      "actualModel": null,
+      "actualQuality": null,
+      "modelEvidence": "See source generation record; no new model call for this normalized copy.",
+      "manifest": "assets/skills/guardian-v1/manifest.json",
+      "role": "guardian_ability_icon",
+      "containsText": false,
+      "logicalCanvas": [
+        416,
+        416
+      ],
+      "logicalRoot": [
+        208,
+        208
+      ],
+      "unityPivot": [
+        0.5,
+        0.5
+      ],
+      "previewDisplaySizes": [
+        [
+          42,
+          42
+        ],
+        [
+          96,
+          96
+        ]
+      ],
+      "alphaQA": {
+        "alphaBBox": [
+          8,
+          9,
+          408,
+          407
+        ],
+        "edgeAlphaMax": 0,
+        "transparentMarginRatio": 0.01923,
+        "rgbAtAlphaZero": 0
+      },
+      "owner": "孙悟空",
+      "characterAsset": "assets/characters/classics-v1/sun-wukong.png",
+      "usage": [
+        "个人资料选角卡",
+        "四人渔桌座位神通标记"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v2/zhao-yun-portrait",
+  "name": "赵云 头像",
+  "file": "assets/characters/classics-v2/zhao-yun-portrait.png",
+  "generationRecord": "assets/characters/classics-v2/zhao-yun-portrait.png.generation.json",
+  "sha256": "26e19c88fd8403514dc1d525b71477ed7afbb130a2b1fd98db86e75b006df93f",
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:38:56-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v2/zhao-yun-portrait-source.png",
+      "sha256": "366a8c6ccc86182b55cde42381ccf64ed4b801ace18d384a708a6dd66ad5c663",
+      "generationRecord": "designs/characters/classics-v2/zhao-yun-portrait-source.png.generation.json",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "operation": {
+    "type": "alpha_crop_isotropic_downsample_and_register",
+    "sourceRect": [
+      149,
+      47,
+      1042,
+      1237
+    ],
+    "registeredOffset": [
+      88,
+      32,
+      423,
+      479
+    ],
+    "registeredContentSize": [
+      335,
+      447
+    ],
+    "resampling": "Lanczos",
+    "sourceRoot": [
+      595.5,
+      642.0
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    256,
+    256
+  ],
+  "logicalCanvas": [
+    512,
+    512
+  ],
+  "displaySize": [
+    64,
+    64
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      88,
+      32,
+      423,
+      479
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.0625,
+    "rgbAtAlphaZero": 0,
+    "maxRadiusAtAlpha32": 234.37
+  },
+  "work": "三国演义",
+  "role": "head_and_shoulders_portrait",
+  "identification": "银甲、蓝缨、银枪",
+  "characterAsset": "assets/characters/classics-v2/zhao-yun.png",
+  "previewDisplaySizes": [
+    [
+      48,
+      48
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      128,
+      128
+    ]
+  ]
+}

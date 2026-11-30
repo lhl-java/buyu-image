@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v2/zhu-bajie-portrait",
+  "name": "猪八戒",
+  "file": "assets/characters/classics-v2/zhu-bajie-portrait.png",
+  "generationRecord": "assets/characters/classics-v2/zhu-bajie-portrait.png.generation.json",
+  "sha256": "9276424cd08fa2ef6b36113dc47cfcf0abcfa03136c24076fba9f61389f10f12",
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:32:09-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v2/zhu-bajie-portrait.source.png",
+      "sha256": "150f84fdbe2dcabcf4c4a981450b4b5b8b8e3a286fc5e832607d1aa37421aa31",
+      "generationRecord": "designs/characters/classics-v2/zhu-bajie-portrait.source.png.generation.json"
+    }
+  ],
+  "operation": {
+    "type": "uniform_scale_centered_portrait_registration",
+    "nativeSourceSize": [
+      1254,
+      1254
+    ],
+    "sourceAlphaCropRect": [
+      62,
+      96,
+      1202,
+      1197
+    ],
+    "sourceFootingRoot": null,
+    "scaledContentSize": [
+      436,
+      421
+    ],
+    "registeredOffset": [
+      38,
+      45
+    ],
+    "resized": true,
+    "upscaled": false,
+    "resampling": "Lanczos",
+    "cleanup": "Set alpha <=3 and disconnected components smaller than 18 px to zero before scaling. Clear rgba for exported alpha <=3."
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    256,
+    256
+  ],
+  "logicalCanvas": [
+    512,
+    512
+  ],
+  "displaySize": [
+    64,
+    64
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      38,
+      45,
+      473,
+      466
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.07422,
+    "zeroAlphaPixels": 144070,
+    "opaquePixels": 1083,
+    "rgbAtAlphaZero": 0
+  },
+  "work": "西游记",
+  "role": "original_classical_head_shoulders",
+  "identification": "宽耳、粉鼻、弯眼笑相、靛帽云扣"
+}

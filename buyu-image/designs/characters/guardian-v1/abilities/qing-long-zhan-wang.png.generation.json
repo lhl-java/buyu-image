@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "file": "designs/characters/guardian-v1/abilities/qing-long-zhan-wang.png",
+  "sha256": "c8ae8f23aed1df9f3644da50f295fd03163820f90df4e06e69ac97b7dc9021da",
+  "width": 1254,
+  "height": 1254,
+  "format": "RGBA PNG",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "resultId": "exec-9d56d5d0-b3a8-4a2c-af1b-7a9bd1f29be5",
+  "generatedAt": "2026-11-30T02:30:12.858603-05:00",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "user_selected_gpt_image_2_5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-11-30",
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    },
+    "builtin_evidence": {
+      "model_parameter_exposed": false,
+      "quality_parameter_exposed": false,
+      "actual_model": null,
+      "actual_quality": null,
+      "note": "Configuration targets only; verify actual model and quality per generated image."
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Built-in tool exposes no actual model or quality.",
+  "prompt": "designs/characters/guardian-v1/abilities/qing-long-zhan-wang.prompt.txt",
+  "references": [
+    {
+      "file": "designs/mail-ui-v1/01-mail-event.png",
+      "role": "approved mail UI rendering, jade and gold paint style"
+    },
+    {
+      "file": "designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved team UI material and palette"
+    },
+    {
+      "file": "assets/skills/skill-track.png",
+      "role": "original skill icon family gold bezel, silhouette scale and brush style"
+    }
+  ],
+  "evidence": {
+    "request": "designs/characters/guardian-v1/abilities/qing-long-zhan-wang.request.json",
+    "receipt": "designs/characters/guardian-v1/abilities/qing-long-zhan-wang.receipt.json"
+  },
+  "technicalQa": {
+    "nativeAlphaRange": [
+      0,
+      255
+    ],
+    "nonzeroAlphaBboxAfterCleanup": [
+      41,
+      48,
+      1194,
+      1216
+    ]
+  },
+  "status": "candidate_pending_user_visual_review"
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "characters/classics-v2/wu-song-portrait",
+  "name": "武松 头像",
+  "file": "assets/characters/classics-v2/wu-song-portrait.png",
+  "generationRecord": "assets/characters/classics-v2/wu-song-portrait.png.generation.json",
+  "sha256": "5cc1547934f2c400660e8aae4c32b79e978f80f80fa38d4b3884bdc45a5eadec",
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "alphaMode": "straight",
+  "derivedAt": "2026-11-30T02:38:56-05:00",
+  "tool": "Pillow, NumPy, SciPy",
+  "route": "derived_from_builtin_imagegen_source",
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "candidate_pending_user_visual_review",
+  "derivedFrom": [
+    {
+      "file": "designs/characters/classics-v2/wu-song-portrait-source.png",
+      "sha256": "01caf643ddb0dd2763e566f0c09a4654d27cfe5993caa1ec443dea31fc9c14ac",
+      "generationRecord": "designs/characters/classics-v2/wu-song-portrait-source.png.generation.json",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "operation": {
+    "type": "alpha_crop_isotropic_downsample_and_register",
+    "sourceRect": [
+      191,
+      14,
+      1135,
+      1241
+    ],
+    "registeredOffset": [
+      78,
+      25,
+      433,
+      487
+    ],
+    "registeredContentSize": [
+      355,
+      462
+    ],
+    "resampling": "Lanczos",
+    "sourceRoot": [
+      663.0,
+      627.5
+    ],
+    "resized": true,
+    "upscaled": false,
+    "cleanup": "Clear source alpha <=15 and isolated components under 28 pixels. Clear exported alpha <=3 and isolated components under 8 pixels."
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "anchorCoordinateSystem": "normalized_top_left",
+  "unityPivot": [
+    0.5,
+    0.5
+  ],
+  "logicalRoot": [
+    256,
+    256
+  ],
+  "logicalCanvas": [
+    512,
+    512
+  ],
+  "displaySize": [
+    64,
+    64
+  ],
+  "alphaQA": {
+    "alphaBBox": [
+      78,
+      25,
+      433,
+      487
+    ],
+    "edgeAlphaMax": 0,
+    "transparentMarginRatio": 0.04883,
+    "rgbAtAlphaZero": 0,
+    "maxRadiusAtAlpha32": 234.27
+  },
+  "work": "水浒传",
+  "role": "head_and_shoulders_portrait",
+  "identification": "朱红头带、方脸、虎纹腰饰",
+  "characterAsset": "assets/characters/classics-v2/wu-song.png",
+  "previewDisplaySizes": [
+    [
+      48,
+      48
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      128,
+      128
+    ]
+  ]
+}
