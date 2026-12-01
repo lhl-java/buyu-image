@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "tournament-v1",
+  "project": "灵海仙渔",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "max",
+  "counts": {
+    "rgbaPng": 3,
+    "staticPng": 3,
+    "clips": 0
+  },
+  "assets": [
+    {
+      "id": "icons/tournament-v1/tournament-cup-emblem",
+      "localId": "tournament-cup-emblem",
+      "name": "仙渔公平大奖赛金杯图标",
+      "category": "icon",
+      "file": "assets/icons/tournament-v1/tournament-cup-emblem.png",
+      "generationRecord": "assets/icons/tournament-v1/tournament-cup-emblem.png.generation.json",
+      "sha256": "dc759629e7c2aff6ec966eb2d7243309508ec52c29e83b9db4608ff814602197",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "displaySize": [
+        128,
+        128
+      ],
+      "alphaBounds": [
+        23,
+        8,
+        232,
+        248
+      ],
+      "textFree": true,
+      "status": "accepted_api_image26_max"
+    },
+    {
+      "id": "ui/tournament-v1/advance-seal-badge",
+      "localId": "advance-seal-badge",
+      "name": "晋级赛鲤跃龙门玉印徽章",
+      "category": "ui",
+      "file": "assets/ui/tournament-v1/advance-seal-badge.png",
+      "generationRecord": "assets/ui/tournament-v1/advance-seal-badge.png.generation.json",
+      "sha256": "c7162746b6f8b7eee64122414d5ead6e07d214feb38edfe8fbcfade1194963fb",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "displaySize": [
+        128,
+        128
+      ],
+      "alphaBounds": [
+        8,
+        13,
+        248,
+        243
+      ],
+      "textFree": true,
+      "status": "accepted_api_image26_max"
+    },
+    {
+      "id": "ui/tournament-v1/champion-podium-crest",
+      "localId": "champion-podium-crest",
+      "name": "总冠军荣耀龙纹冠冕纹章",
+      "category": "ui",
+      "file": "assets/ui/tournament-v1/champion-podium-crest.png",
+      "generationRecord": "assets/ui/tournament-v1/champion-podium-crest.png.generation.json",
+      "sha256": "d52a1bdb33434ce06f01b1893d17054f8bc7a1b3f5d36043b6d2d59b35db3f90",
+      "width": 512,
+      "height": 256,
+      "format": "RGBA PNG",
+      "alphaMode": "straight",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "displaySize": [
+        360,
+        180
+      ],
+      "alphaBounds": [
+        8,
+        19,
+        504,
+        236
+      ],
+      "textFree": true,
+      "status": "accepted_api_image26_max"
+    }
+  ],
+  "clips": []
+}

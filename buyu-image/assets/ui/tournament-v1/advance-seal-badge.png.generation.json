@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "reference_basenames": [
+    "approved-guild-reference.png",
+    "01-mail-event.png",
+    "team-ui-v2.png"
+  ],
+  "derived_from_source": "designs/production-v3/tournament-v1/advance-seal-badge-source.png",
+  "source_sha256": "1daab6e3709b5ea1d77061ca63f8f8fe51906c00deb912ad8fb586b475752f1e",
+  "output_relative_path": "assets/ui/tournament-v1/advance-seal-badge.png",
+  "width": 256,
+  "height": 256,
+  "alpha_bounds": [
+    8,
+    13,
+    248,
+    243
+  ],
+  "sha256": "c7162746b6f8b7eee64122414d5ead6e07d214feb38edfe8fbcfade1194963fb",
+  "created_utc": "2026-12-01T12:55:13Z"
+}

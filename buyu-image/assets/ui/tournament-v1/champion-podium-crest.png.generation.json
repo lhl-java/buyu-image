@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "reference_basenames": [
+    "approved-guild-reference.png",
+    "01-mail-event.png",
+    "team-ui-v2.png"
+  ],
+  "derived_from_source": "designs/production-v3/tournament-v1/champion-podium-crest-source.png",
+  "source_sha256": "4ef1513705ef398bf6de596ab43502eb12f381fb7f297e7a4e9e5ef155801eb4",
+  "output_relative_path": "assets/ui/tournament-v1/champion-podium-crest.png",
+  "width": 512,
+  "height": 256,
+  "alpha_bounds": [
+    8,
+    19,
+    504,
+    236
+  ],
+  "sha256": "d52a1bdb33434ce06f01b1893d17054f8bc7a1b3f5d36043b6d2d59b35db3f90",
+  "created_utc": "2026-12-01T12:55:27Z"
+}
