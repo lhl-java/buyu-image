@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "reference_basenames": [
+    "sword-launch-btn-normal-source.png",
+    "approved-guild-reference.png"
+  ],
+  "derived_from_source": "designs/production-v3/spring-festival-v1/sword-launch-btn-pressed-source.png",
+  "source_sha256": "5c0785262a3fc425eeff6d84409b0d586f733747f6ceb3402ac2bf5800e17ac6",
+  "output_relative_path": "assets/ui/spring-festival-v1/sword-launch-btn-pressed.png",
+  "width": 640,
+  "height": 160,
+  "alpha_bounds": [
+    67,
+    4,
+    573,
+    156
+  ],
+  "sha256": "267b705a96c9eb88d1562fb6a342f9cbdb9160c1663053ce16d24dc1f318f527",
+  "created_utc": "2026-12-01T08:05:54Z"
+}

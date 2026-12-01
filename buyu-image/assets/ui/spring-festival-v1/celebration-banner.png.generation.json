@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "reference_basenames": [
+    "approved-guild-reference.png",
+    "01-mail-event.png",
+    "team-ui-v2.png",
+    "banner-shoal-arrival.png"
+  ],
+  "derived_from_source": "designs/production-v3/spring-festival-v1/celebration-banner-source.png",
+  "source_sha256": "9f2d8945ae87bebc3c2faaf1b4632c0072dbef4ce991a55e1ea2a546fedaaea4",
+  "output_relative_path": "assets/ui/spring-festival-v1/celebration-banner.png",
+  "width": 1280,
+  "height": 280,
+  "alpha_bounds": [
+    208,
+    4,
+    1072,
+    276
+  ],
+  "sha256": "562eb075342363902f1e96ee83d51b3bf4fd285ad5591bb0e4d66a0e92730c0e",
+  "created_utc": "2026-12-01T08:03:36Z"
+}

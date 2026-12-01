@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "reference_basenames": [
+    "approved-guild-reference.png",
+    "01-mail-event.png",
+    "team-ui-v2.png"
+  ],
+  "derived_from_source": "designs/production-v3/spring-festival-v1/harbor-festive-garland-source.png",
+  "source_sha256": "32e67d07443c95e96fbfacb414e1da6ece3e0e1c8643f65a6f5a36fd0d70318c",
+  "output_relative_path": "assets/ui/spring-festival-v1/harbor-festive-garland.png",
+  "width": 1920,
+  "height": 220,
+  "alpha_bounds": [
+    445,
+    0,
+    1475,
+    216
+  ],
+  "sha256": "7f5492920c81e08d7dec43218f0439cc59d50dde34b8b4f0fe7debcec7decca3",
+  "created_utc": "2026-12-01T08:03:07Z"
+}
