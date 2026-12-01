@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "reference_basenames": [
+    "approved-guild-reference.png",
+    "01-mail-event.png",
+    "team-ui-v2.png"
+  ],
+  "derived_from_source": "designs/production-v3/monetization-v1/ad-free-card-source.png",
+  "source_sha256": "26cfda7004903ed1ce80aca453dc065bf3de4c178266c9e2a1d2b8674ef1d4a1",
+  "output_relative_path": "assets/icons/monetization-v1/ad-free-card.png",
+  "width": 256,
+  "height": 256,
+  "alpha_bounds": [
+    49,
+    8,
+    206,
+    248
+  ],
+  "sha256": "9b044d86b695654e724de133bd53eb0b91f02ffe60acede8247babaf0f974fe4",
+  "created_utc": "2026-12-01T12:34:49Z"
+}

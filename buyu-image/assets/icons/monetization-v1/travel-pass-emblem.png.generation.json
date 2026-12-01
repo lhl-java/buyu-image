@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "reference_basenames": [
+    "approved-guild-reference.png",
+    "01-mail-event.png",
+    "team-ui-v2.png"
+  ],
+  "derived_from_source": "designs/production-v3/monetization-v1/travel-pass-emblem-source.png",
+  "source_sha256": "74126a3b88fa7ebb66049ccb4fcc0d7e47fab5eca9793b8eb0150fea9785351e",
+  "output_relative_path": "assets/icons/monetization-v1/travel-pass-emblem.png",
+  "width": 256,
+  "height": 256,
+  "alpha_bounds": [
+    8,
+    19,
+    248,
+    236
+  ],
+  "sha256": "35de054c698cda99ff4179aeba02cccb4bf1455badf06b99d8c3c1e221f4dcb8",
+  "created_utc": "2026-12-01T12:34:50Z"
+}
