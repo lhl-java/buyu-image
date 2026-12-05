@@ -1,0 +1,22 @@
+Create a flagship 2D hand-painted Chinese Daoist Q-style game HUD chrome master sheet on a 100% PURE TRANSPARENT BACKGROUND (RGBA alpha=0 everywhere outside the top bar and bottom dock).
+
+CANVAS & SEPARATION LAYOUT (1920x1088):
+- The entire middle region from y=180 to y=910 MUST be 100% empty pure transparent space (NO ocean, NO water, NO fish, NO cannons, NO scene background, NO shadows in the center).
+- TOP REGION (strictly inside y=4..164, full width x=16..1904): ONE cohesive, sculpted Daoist jade-gold-parchment Top HUD Header Ribbon closely matching the architecture, material luxury, carved gold cloud trim, emerald jade accents, and soft daylight hand-painted craft of the reference image's top bar:
+  * Far left (x=24..116): ornate carved circular emerald-jade back button socket with gold cloud bezel (blank jade circle center, or subtle gold left-arrow embossed inside).
+  * Left-inner (x=126..450): integrated cream parchment player profile strip with a circular gold-jade avatar bezel on its left and a clean blank cream rectangle to its right for dynamic player name & thin status bar.
+  * Top-center (x=720..1200): grand sculpted emerald-jade Taiji top crest with hanging miniature red silk tassels on left & right shoulders and a WIDE COMPLETELY BLANK dark emerald-jade title plaque center (ZERO text inside!), plus a smaller separate hanging dark-jade subtitle plaque centered right below it (y=98..136, completely blank dark jade center, ZERO text!).
+  * Right-inner (x=1240..1760): two crisp recessed warm-cream currency pill bezels side-by-side (left for Coins, right for Jade), each with clean blank cream interior (NO numbers, NO text, NO icons baked inside) and a small round gold-trimmed emerald `+` socket on each pill's right edge.
+  * Far right (x=1804..1896): ornate carved circular emerald-jade settings button socket with matching gold cloud bezel.
+  * Subtle festive Chinese New Year accents: tiny red silk knots and delicate miniature gold auspicious coins/ingots tucked neatly on the outer top-left and top-right corners only — NEVER overlapping any interior text box or button socket.
+
+- BOTTOM REGION (strictly inside y=928..1080, horizontally centered x=420..1500, width ~1080px, leaving x=0..410 and x=1510..1920 100% transparent empty space for multiplayer side cannon seats):
+  * ONE cohesive, sculpted Daoist cloud-scroll & cream-parchment Bottom Control Dock matching the bottom dock craft of the reference image, with ornate curved golden cloud-scroll wings and small red silk tassels at both left and right ends, thick carved gold-and-emerald trim, and warm cream parchment deck:
+  * Left half of dock (x=470..990): a clean horizontal recessed parchment deck strip (smooth flat warm cream interior with delicate gold inner hairline border) ready for 6 evenly spaced dynamic skill buttons.
+  * Center-right of dock (x=1010..1240): a slightly elevated ornate gold-and-jade central multiplier console panel with circular green jade sockets on left & right (for - and +) flanking a clean blank cream pill center (NO numbers, NO text!).
+  * Right end of dock (x=1260..1450): a clean flat cream parchment extension strip ready for 2 action buttons.
+
+REFERENCE USAGE RULE:
+- Match the exact Daoist Q-style emerald jade (#1E6B52), warm antique satin gold (#DFB256), and luminous warm ivory parchment (#F8F0DC) aesthetic, line weight, and soft hand-painted shading of the reference image, elevated to flagship commercial thickness and crispness.
+- CRITICAL: ZERO TEXT, ZERO CHINESE CHARACTERS, ZERO NUMBERS, ZERO LETTERS ANYWHERE IN THE ENTIRE IMAGE. Every plaque, bar, pill, and panel interior MUST be 100% blank and clean for runtime UI text.
+- Bright soft daylight hand-painted 2D game UI art, satin/matte finish, zero neon glow, zero HDR bloom, zero 3D plastic CGI, clean sharp transparent edges.

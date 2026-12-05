@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1920x1088",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "fishing-main-v1.png"
+  ],
+  "source_master": "designs/ui/table-hud-v2/table-hud-chrome-master.png",
+  "source_master_sha256": "e9ed35a60f44cf9f10b60a5c0417eb13540827ac11aeff8a41bd24376cba7e01",
+  "output_path": "assets/ui/table-hud-v2/top-header-bar.png",
+  "sha256": "af70b4051d71fb9a0137143d2ebd4e6d99588a72f6be392d7470fb39b65c19f5",
+  "bytes": 345899,
+  "created_utc": "2026-12-05T11:06:08Z",
+  "slice_note": "Cropped top HUD bar (16,2,1904,218), cleared progress trough, Lanczos3 1548x178 + alpha cleanup."
+}

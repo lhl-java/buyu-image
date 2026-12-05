@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1680x944",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "shell_master_1672x941.png"
+  ],
+  "source_master": "designs/ui/table-hud-v2/modal-window-shell-1680x944.png",
+  "source_master_sha256": "fc1befc9209d613e229ebb93a0bb7da5a5b03338431ddea01b29c25e9e2fca95",
+  "output_path": "assets/ui/table-hud-v2/modal-window-shell-1680x944.png",
+  "sha256": "0c4b419656b8ed513c5064809d2228afe5d2e827161999f6ce6abb3b6c3a28de",
+  "bytes": 1525704,
+  "created_utc": "2026-12-05T11:23:48Z",
+  "slice_note": "Native 1680x944 1:1 modal shell + alpha cleanup."
+}

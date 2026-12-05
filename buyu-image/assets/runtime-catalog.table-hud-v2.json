@@ -1,0 +1,79 @@
+{
+  "packId": "table-hud-v2",
+  "description": "1:1 integer-pixel Daoist Q-style flagship HUD, modal, and lobby sea card shells generated via gpt-image-2.6-sunburst (max).",
+  "assets": [
+    {
+      "id": "ui/table-hud-v2/top-header-bar",
+      "name": "捕鱼桌顶部统一导航横幅 (1:1)",
+      "category": "ui",
+      "status": "approved_v2_1to1",
+      "file": "assets/ui/table-hud-v2/top-header-bar.png",
+      "width": 1548,
+      "height": 178,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "displaySize": [
+        1548,
+        178
+      ],
+      "sha256": "af70b4051d71fb9a0137143d2ebd4e6d99588a72f6be392d7470fb39b65c19f5"
+    },
+    {
+      "id": "ui/table-hud-v2/bottom-control-dock",
+      "name": "捕鱼桌底部技能炮台控制坞 (1:1)",
+      "category": "ui",
+      "status": "approved_v2_1to1",
+      "file": "assets/ui/table-hud-v2/bottom-control-dock.png",
+      "width": 980,
+      "height": 170,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "displaySize": [
+        980,
+        170
+      ],
+      "sha256": "bcf70c627f9c44e007a41a04c4258980c38f2760280ec1dcee69a329ccdc008f"
+    },
+    {
+      "id": "ui/table-hud-v2/modal-window-shell-1680x944",
+      "name": "道家Q版旗舰全屏弹窗外壳 (1:1)",
+      "category": "ui",
+      "status": "approved_v2_1to1",
+      "file": "assets/ui/table-hud-v2/modal-window-shell-1680x944.png",
+      "width": 1680,
+      "height": 944,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "displaySize": [
+        1680,
+        944
+      ],
+      "sha256": "0c4b419656b8ed513c5064809d2228afe5d2e827161999f6ce6abb3b6c3a28de"
+    },
+    {
+      "id": "ui/table-hud-v2/lobby-sea-card-shell",
+      "name": "仙港大厅海域透空框卡牌外壳 (1:1)",
+      "category": "ui",
+      "status": "approved_v2_1to1",
+      "file": "assets/ui/table-hud-v2/lobby-sea-card-shell.png",
+      "width": 332,
+      "height": 464,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "displaySize": [
+        332,
+        464
+      ],
+      "sha256": "124ee44ddd3a1845b79bf1453f07413dfe6e420fb22878562d7e077d9f1c44a7"
+    }
+  ],
+  "clips": []
+}
