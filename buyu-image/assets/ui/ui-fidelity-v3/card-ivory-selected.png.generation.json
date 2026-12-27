@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "used_openai_api_key": false,
+  "used_local_codex": true,
+  "route": "local_codex_cli",
+  "codex_login": "Logged in using ChatGPT",
+  "codex_model": "gpt-6.3-astra",
+  "codex_reasoning_effort": "ultra",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "references": [
+    "18-shop.png",
+    "09-encyclopedia.png",
+    "24-settings.png"
+  ],
+  "source_master": "designs/ui/ui-fidelity-v3/modal-inner-kit-master.png",
+  "source_master_sha256": "c41b610db7d824e5974c8a0d269a8061543fdf29da32dba17c9267dccb316a4b",
+  "output_path": "assets/ui/ui-fidelity-v3/card-ivory-selected.png",
+  "sha256": "adae120980b0a20699527436363e4a990a73dd99b1f27aa2391cb963816c09b4",
+  "bytes": 140641,
+  "created_utc": "2026-12-27T15:03:31Z",
+  "slice_note": "Homologous slice from modal-inner-kit-master.png crop=(416, 32, 752, 388) -> 336x356 RGBA + alpha cleanup (<=3->0, >=248->255)"
+}

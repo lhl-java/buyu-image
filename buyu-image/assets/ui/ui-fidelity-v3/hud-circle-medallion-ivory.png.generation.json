@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "used_openai_api_key": false,
+  "used_local_codex": true,
+  "route": "local_codex_cli",
+  "codex_login": "Logged in using ChatGPT",
+  "codex_model": "gpt-6.3-astra",
+  "codex_reasoning_effort": "ultra",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "references": [
+    "fishing-main-v1.png",
+    "top-header-bar.png"
+  ],
+  "source_master": "designs/ui/ui-fidelity-v3/table-widgets-master.png",
+  "source_master_sha256": "5b9722ed2414698ad391769ae381203f24e7fc82f967b6fd0d46c59dd2f8c4d2",
+  "output_path": "assets/ui/ui-fidelity-v3/hud-circle-medallion-ivory.png",
+  "sha256": "777322c3e4cd4ecfe814b50cf09a0d82d68438f5f372c225645287595067f559",
+  "bytes": 9888,
+  "created_utc": "2026-12-27T15:11:18Z",
+  "slice_note": "Homologous slice from table-widgets-master.png crop=(546, 66, 702, 222) -> 72x72 RGBA + alpha cleanup (<=3->0, >=248->255)"
+}

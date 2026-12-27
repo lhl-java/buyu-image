@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "used_openai_api_key": false,
+  "used_local_codex": true,
+  "route": "local_codex_cli",
+  "codex_login": "Logged in using ChatGPT",
+  "codex_model": "gpt-6.3-astra",
+  "codex_reasoning_effort": "ultra",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "references": [
+    "03-lobby.png"
+  ],
+  "source_master": "designs/ui/ui-fidelity-v3/lobby-sea-card-frame.png",
+  "source_master_sha256": "195c8d588ee20a6558083f72393e570152411c17350bac77bc079b4a5e3b7975",
+  "output_path": "assets/ui/ui-fidelity-v3/lobby-sea-card-frame.png",
+  "sha256": "f63c50cfc1bc83de05b06af689279ddc694902aff75f5bb93772470f0908c80f",
+  "bytes": 90402,
+  "created_utc": "2026-12-27T15:00:37Z",
+  "slice_note": "Homologous slice from lobby-sea-card-frame.png crop=(21, 18, 491, 746) -> 380x588 RGBA + alpha cleanup (<=3->0, >=248->255)"
+}

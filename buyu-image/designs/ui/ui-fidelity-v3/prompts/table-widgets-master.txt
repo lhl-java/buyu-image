@@ -1,0 +1,32 @@
+Create a flagship 2D hand-painted Chinese Daoist Q-style Fishing Table HUD Widgets Sprite Sheet on a 100% PURE TRANSPARENT BACKGROUND (RGBA alpha=0 everywhere outside the widgets, generous 48px+ transparent gutters separating every widget so each piece crops cleanly).
+
+REFERENCE USAGE RULE:
+- Match the EXACT visual craft, emerald jade (#1E6B52), burnished antique gold (#DFB256), luminous warm ivory parchment (#F8F0DC), soft cloud-scroll sculpting, and bright sunlit 2D hand-painted finish of the attached reference images (fishing-main-v1.png and top-header-bar.png).
+- CRITICAL: ZERO TEXT, ZERO CHINESE CHARACTERS, ZERO NUMBERS, ZERO LETTERS, ZERO SAMPLE ICONS OR AVATARS ANYWHERE! Every medallion, nameplate, pill, and rail MUST be 100% blank inside for runtime UI overlay.
+
+STRICT SEPARATED LAYOUT ON 1536x1024 TRANSPARENT CANVAS (6 cleanly separated widgets):
+
+TOP ROW (y=48..240):
+1. `hud-circle-medallion-normal` (strictly inside x=64..224, y=64..224):
+   - ONE ornate circular Emerald-Jade & Gold Action Medallion closely matching the circular green-gold medallions inside the bottom dock of fishing-main-v1.png: smooth rich emerald-jade circular disc inside a refined circular gold-bezel ring with subtle top/bottom cloud notches (100% blank green center, NO icon inside).
+2. `hud-circle-medallion-active` (strictly inside x=304..464, y=64..224):
+   - Same exact size circular medallion in ACTIVE / SELECTED state: brighter radiant warm-gold double bezel with luminous jade-turquoise jewel center and soft golden crown rim (100% blank center, zero neon glare).
+3. `hud-circle-medallion-ivory` (strictly inside x=544..704, y=64..224):
+   - Same exact size circular medallion in CLEAN IVORY-GOLD style (ideal for colorful skill icons & emote icons so colorful icons pop cleanly on cream!): warm luminous ivory disc with faint cloud filigree and crisp antique-gold circular ring bezel (100% blank center).
+4. `table-pill-jade-v3` (strictly inside x=800..1248, y=104..184):
+   - ONE sleek, refined horizontal Dark-Jade & Gold Pill Plaque (slim smooth rounded capsule with thin burnished gold frame and tiny discreet gold corner beads — NO oversized bulbous side knobs!), 100% blank dark emerald-jade center for crisp cream/gold single-line labels.
+
+MIDDLE ROW (y=320..520):
+5. `seat-plate-ivory-v3` (strictly inside x=64..544, y=340..484):
+   - ONE sculpted horizontal Multiplayer Cannon Seat Nameplate matching the exact luxury of top-header-bar.png & fishing-main-v1.png:
+   - Left end: ornate circular gold-and-jade portrait bezel ring (100% blank ivory circle interior, NO face!).
+   - Right body: sleek warm ivory parchment capsule with delicate antique-gold trim and subtle cloud flourish at the right tip (100% blank cream body for player name & coin readout — slim, refined, ZERO clunky oversized green end-blobs).
+6. `seat-plate-local-v3` (strictly inside x=640..1120, y=340..484):
+   - Same exact geometry & proportions as #5 for the LOCAL PLAYER SEAT: brighter luminous antique-gold highlight rim and subtle warm jade-gold cloud crest on the portrait ring to distinguish self seat effortlessly (100% blank interior).
+
+BOTTOM ROW (y=592..944):
+7. `right-tactical-dock-v3` (strictly inside x=1240..1440, y=56..968):
+   - ONE slender vertical Daoist Ivory-Gold Cloud-Scroll Side Dock Strip (~136px wide, ~860px tall): delicate warm semi-ivory parchment vertical strip framed in slender antique gold trim with graceful sculpted cloud-scroll caps at top and bottom ends, completely clean flat interior ready to house compact circular tactical & emote buttons neatly along the right screen edge.
+
+STYLE GUARDRAILS:
+- Bright sunlit daylight 2D hand-painted finish, crisp dark-warm inked outlines, clean sharp transparent edges, zero white halo, zero neon glare, zero 3D plastic CGI.

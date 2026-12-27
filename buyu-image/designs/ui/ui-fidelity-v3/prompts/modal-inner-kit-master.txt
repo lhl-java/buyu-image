@@ -1,0 +1,30 @@
+Create a flagship 2D hand-painted Chinese Daoist Q-style Modal Inner UI Component Sprite Sheet on a 100% PURE TRANSPARENT BACKGROUND (RGBA alpha=0 everywhere outside the components, generous 40px+ transparent gutters separating EVERY component so each piece crops cleanly).
+
+REFERENCE USAGE RULE:
+- Match the EXACT visual polish, warm ivory parchment (#F8F0DC), emerald jade (#1E6B52), burnished antique gold (#DFB256), delicate double-hairline gold borders, corner auspicious scroll flourishes, inked outline crispness, and bright sunlit daylight 2D hand-painted craft of the attached reference images (18-shop.png, 09-encyclopedia.png, 24-settings.png).
+- CRITICAL: ZERO TEXT, ZERO CHINESE CHARACTERS, ZERO NUMBERS, ZERO LETTERS, ZERO SAMPLE ICONS, ZERO SAMPLE FISH OR ITEMS ANYWHERE IN THE IMAGE! Every card, tab, medallion, panel, and row bar MUST be 100% blank and clean for runtime UI content.
+
+STRICT SEPARATED LAYOUT ON 1920x1088 TRANSPARENT CANVAS (7 cleanly separated UI components):
+
+TOP ROW (y=32..392):
+1. `card-ivory-normal` (strictly inside x=32..368, y=32..388):
+   - ONE clean vertical rectangular warm-ivory Product / Encyclopedia / Cannon Grid Card matching the cards in 18-shop.png & 09-encyclopedia.png: smooth warm ivory-cream fill, fine double gold hairline outer border with tiny delicate corner auspicious curl flourishes, subtle warm cream inner glow (NO icon, NO text, NO button inside).
+2. `card-ivory-selected` (strictly inside x=416..752, y=32..388):
+   - Same exact size & proportions as card 1, in SELECTED state matching the highlighted card in 09-encyclopedia.png & 06-cannons.png: luminous pale jade-mint top wash blending into warm ivory below, radiant burnished golden double frame with soft warm golden rim glow (NO neon flare, NO text).
+3. `item-medallion-gold` (strictly inside x=816..1040, y=80..304):
+   - ONE circular warm-ivory & antique-gold Showcase Medallion Frame closely matching the circular item frames inside the cards of 18-shop.png & 11-bag.png: smooth warm cream circular disc with very faint auspicious cloud filigree, ringed by a crisp sculpted golden circular rim (100% blank center, NO item inside).
+4. `sidebar-tab-normal` (strictly inside x=1120..1424, y=64..168):
+   - ONE clean horizontal rounded-rectangle Left Sidebar Tab (unselected) closely matching the Material/Appearance tabs on the left of 18-shop.png & 24-settings.png: warm ivory fill, fine antique-gold rounded frame with delicate inner hairline (100% blank interior).
+5. `sidebar-tab-selected` (strictly inside x=1120..1440, y=224..336):
+   - ONE sculpted Emerald-Jade Left Sidebar Tab (selected) closely matching the active green tab on the left of 18-shop.png & 24-settings.png: rich deep emerald-jade fill with subtle cloud watermark, carved golden border, and a crisp gold diamond pointer chevron on the left outer edge (100% blank interior).
+
+BOTTOM ROW (y=448..1056):
+6. `detail-panel-ivory` (strictly inside x=32..640, y=448..1040):
+   - ONE clean tall right-column Detail / Showcase Container Panel closely matching the right-side detail pane of 09-encyclopedia.png, 04-rooms.png & 11-bag.png: warm luminous ivory parchment interior with very soft faint cloud-scroll watermarks near top & bottom corners only, crisp fine double antique-gold frame with subtle corner ornaments (100% blank interior, ZERO text, ZERO artwork inside).
+7. `row-clean-ivory` (strictly inside x=720..1860, y=496..608):
+   - ONE sleek, slim, wide rounded-rectangle Horizontal Setting / Ranking / List Row Bar closely matching the clean ivory rows of 24-settings.png & 22-ranking.png: smooth warm ivory parchment interior, whisper-thin double gold rounded border, ZERO bulky side knobs or green gems, clean straight middle span ideal for 9-slice horizontal stretching (100% blank interior).
+8. `row-clean-selected` (strictly inside x=720..1860, y=672..784):
+   - Same exact slim rounded row geometry as #7, in SELECTED / HIGHLIGHTED state (matching the highlighted rank-5 row in 22-ranking.png and selected room card in 04-rooms.png): soft mint-jade tinted cream interior, brighter antique gold border, crisp left golden diamond indicator caret (100% blank interior).
+
+STYLE GUARDRAILS:
+- Bright sunlit daylight 2D hand-painted Chinese Daoist Q-style finish, crisp inked outlines, clean sharp alpha edges (alpha=0 outside each component), zero white halos, zero neon glow, zero 3D plastic CGI.

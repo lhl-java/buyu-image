@@ -1,0 +1,33 @@
+Create a flagship 2D hand-painted Chinese Daoist Q-style Lobby UI chrome sprite sheet on a 100% PURE TRANSPARENT BACKGROUND (RGBA alpha=0 everywhere outside the UI components, NO scene background, NO water, NO buildings, NO shadows bleeding across zones).
+
+REFERENCE USAGE RULE:
+- Match the EXACT visual craft, emerald jade (#1E6B52), burnished antique gold (#DFB256), warm luminous ivory parchment (#F8F0DC), soft cloud-scroll sculpting, inked outline weight, and bright sunlit daylight 2D hand-painted finish of the attached reference image (03-lobby.png).
+- CRITICAL: ZERO TEXT, ZERO CHINESE CHARACTERS, ZERO NUMBERS, ZERO LETTERS, ZERO SAMPLE ICONS INSIDE ANY COMPONENT. Every plaque, pill, avatar ring, and dock surface MUST be 100% blank and clean for runtime UI overlay.
+
+STRICT SEPARATED LAYOUT ON 1920x1088 TRANSPARENT CANVAS (leave generous 40px+ pure transparent empty space between every component so each piece crops cleanly):
+
+1. TOP-LEFT ZONE (strictly inside x=32..624, y=24..168):
+   - ONE sculpted Daoist ivory-parchment & gold cloud-scroll Player Profile Ribbon closely matching the top-left profile bar of 03-lobby.png:
+   - Left end: ornate circular gold-and-jade avatar ring bezel (100% blank ivory circle interior, NO character face!).
+   - Right body: smooth curved warm-ivory parchment ribbon with delicate gold cloud trim and subtle cream cloud watermark, plus a sleek horizontal recessed empty progress-bar trough near the bottom-left of the ribbon (blank empty trough, NO green fill, NO text).
+
+2. TOP-CENTER ZONE (strictly inside x=680..980, y=40..124):
+   - ONE sleek slim horizontal Currency Pill Bezel closely matching the coin/jade pills in 03-lobby.png:
+   - Warm ivory-cream pill body with thin carved gold rim, 100% blank cream center (NO coin icon, NO text, NO numbers), and a crisp circular emerald-jade `+` medallion neatly integrated on the right end.
+
+3. TOP-RIGHT ZONE (strictly inside x=1040..1200, y=24..168):
+   - ONE ornate circular Emerald-Jade & Gold Icon Medallion Button Frame closely matching the Mail/Settings round buttons at the top-right of 03-lobby.png:
+   - Deep emerald-jade glossy circular disc framed in carved gold clouds with two tiny hanging red silk tassels at the lower left & right edges, COMPLETELY BLANK jade center (NO envelope or gear icon inside, NO text below).
+
+4. MIDDLE ZONE (strictly inside x=320..760, y=260..420):
+   - TWO cleanly separated circular Bottom-Dock Icon Pedestal Frames side-by-side (at least 80px transparent gap between them):
+     * Left pedestal (x=340..468, y=276..404): warm ivory-gold circular cloud-rimmed icon pedestal base (normal state, blank center).
+     * Right pedestal (x=560..688, y=276..404): radiant emerald-jade & burnished gold circular cloud-rimmed icon pedestal base (featured/selected state, blank center).
+
+5. BOTTOM ZONE (strictly inside x=96..1824, y=820..1040):
+   - ONE grand full-width sculpted Daoist Cloud-Scroll Bottom Navigation Dock closely matching the bottom bar of 03-lobby.png:
+   - Wide horizontal warm-ivory parchment deck framed in rich carved antique gold trim, jade inlays, and graceful symmetrical curling golden cloud-scroll wings at both left and right ends.
+   - Completely smooth, flat, clean warm-ivory interior along the entire horizontal span (NO icons, NO labels, NO dividers baked inside — ready for runtime dock pedestals and crisp dark-ink Chinese labels).
+
+STYLE GUARDRAILS:
+- Bright soft daylight hand-painted 2D game UI art, matte/satin finish, crisp dark-warm inked outlines, sharp clean transparent edges (zero white halo, zero gray haze, zero neon glow, zero 3D plastic CGI).

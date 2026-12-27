@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "used_openai_api_key": false,
+  "used_local_codex": true,
+  "route": "local_codex_cli",
+  "codex_login": "Logged in using ChatGPT",
+  "codex_model": "gpt-6.3-astra",
+  "codex_reasoning_effort": "ultra",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "references": [
+    "03-lobby.png"
+  ],
+  "source_master": "designs/ui/ui-fidelity-v3/lobby-chrome-master.png",
+  "source_master_sha256": "1f82bc3d70925a6fb2bebf88c979550cb145f315a5adb3044d57c9ee6595a981",
+  "output_path": "assets/ui/ui-fidelity-v3/lobby-dock-pedestal-featured.png",
+  "sha256": "7fd83cbd4054f4a6dbfc64b1b6a941983e898579ae1d390ef275ac25d16b0c8d",
+  "bytes": 11371,
+  "created_utc": "2026-12-27T14:59:13Z",
+  "slice_note": "Homologous slice from lobby-chrome-master.png crop=(562, 278, 686, 402) -> 76x76 RGBA + alpha cleanup (<=3->0, >=248->255)"
+}
